@@ -8,14 +8,15 @@ import {
   Badge,
   type BadgeVariant,
   Button,
+  Card,
   inputBaseClass,
 } from '@/components/ui/Primitives';
 import { INDUSTRIES, KP2_LOCALITIES, SURVEY_STATUSES } from '@/types/lem';
 
 function getIndustryVariant(industry: string): BadgeVariant {
-  if (industry.includes('Healthcare')) return 'emerald';
-  if (industry.includes('Printing')) return 'violet';
-  if (industry.includes('Hospitality')) return 'amber';
+  if (industry.includes('Healthcare')) return 'mint';
+  if (industry.includes('Printing')) return 'lime';
+  if (industry.includes('Hospitality')) return 'warning';
   if (industry.includes('IT') || industry.includes('Coaching')) return 'blue';
   return 'teal';
 }
@@ -67,10 +68,8 @@ export function BusinessesPage() {
     <div className="space-y-4">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
-            Business Directory
-          </h1>
-          <p className="text-xs text-zinc-500 dark:text-zinc-400">
+          <h1 className="text-xl font-bold tracking-tight">Business Directory</h1>
+          <p className="text-xs text-zinc-500 dark:text-[#9ca396]">
             Showing {filtered.length} of {businesses.length} enterprises
           </p>
         </div>
@@ -81,31 +80,31 @@ export function BusinessesPage() {
             size="sm"
             onClick={() => exportBusinessesToExcel(businesses, surveys, problems, 'csv')}
           >
-            <Download className="h-3.5 w-3.5 text-teal-600" />
+            <Download className="h-3.5 w-3.5" />
             CSV
           </Button>
           <Button
-            variant="secondary"
+            variant="mint"
             size="sm"
             onClick={() => exportBusinessesToExcel(businesses, surveys, problems, 'xlsx')}
           >
-            <Download className="h-3.5 w-3.5 text-emerald-600" />
+            <Download className="h-3.5 w-3.5" />
             Excel
           </Button>
           <Button size="sm" variant="accent" onClick={() => navigate('/survey/new')}>
-            <Plus className="h-3.5 w-3.5" />
+            <Plus className="h-3.5 w-3.5 stroke-[2.5]" />
             Add Business
           </Button>
         </div>
       </div>
 
-      {/* Filter Toolbar */}
+      {/* Filters */}
       <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative">
-          <Search className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-zinc-400" />
+          <Search className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-zinc-400" />
           <input
             type="search"
-            className={`${inputBaseClass} pl-9`}
+            className={`${inputBaseClass} pl-10`}
             placeholder="Search name, ID, phone..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -153,65 +152,63 @@ export function BusinessesPage() {
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-xl border border-stone-200 bg-white py-12 text-center text-sm text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900/90">
+        <Card className="py-12 text-center text-sm text-zinc-500">
           No businesses match your current search or filters.
-        </div>
+        </Card>
       ) : (
-        <div className="overflow-hidden rounded-xl border border-stone-200/90 bg-white shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90">
+        <Card className="p-0 overflow-hidden">
           {/* Desktop Table */}
           <div className="hidden overflow-x-auto md:block">
             <table className="w-full border-collapse text-left text-[13px]">
               <thead>
-                <tr className="border-b border-stone-200 bg-stone-50/90 text-[11px] font-bold uppercase tracking-wider text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-                  <th className="px-4 py-3">Business</th>
-                  <th className="px-4 py-3">Industry</th>
-                  <th className="px-4 py-3">Locality</th>
-                  <th className="px-4 py-3">Contact</th>
-                  <th className="px-4 py-3 text-right">Problems</th>
-                  <th className="px-4 py-3">Last Survey</th>
-                  <th className="px-4 py-3">Status</th>
+                <tr className="border-b border-black/10 bg-black/[0.03] text-[11px] font-bold uppercase tracking-wider text-zinc-500 dark:border-white/10 dark:bg-white/[0.03] dark:text-[#9ca396]">
+                  <th className="px-5 py-3">Business</th>
+                  <th className="px-5 py-3">Industry</th>
+                  <th className="px-5 py-3">Locality</th>
+                  <th className="px-5 py-3">Contact</th>
+                  <th className="px-5 py-3 text-right">Problems</th>
+                  <th className="px-5 py-3">Last Survey</th>
+                  <th className="px-5 py-3">Status</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-stone-100 dark:divide-zinc-800">
+              <tbody className="divide-y divide-black/6 dark:divide-white/8">
                 {filtered.map(({ business, latestStatus, lastSurveyDate, problemCount }) => (
                   <tr
                     key={business.id}
                     onClick={() => navigate(`/businesses/${business.id}`)}
-                    className="cursor-pointer transition-colors hover:bg-blue-50/40 dark:hover:bg-zinc-800/40"
+                    className="cursor-pointer transition-colors hover:bg-[#CCF033]/10"
                   >
-                    <td className="px-4 py-3">
-                      <div className="font-semibold text-zinc-900 dark:text-zinc-100">
-                        {business.business_name}
-                      </div>
-                      <div className="text-[11px] font-medium text-blue-600 dark:text-blue-400">
+                    <td className="px-5 py-3.5">
+                      <div className="font-bold">{business.business_name}</div>
+                      <div className="text-[11px] font-semibold text-[#CBE6D4]">
                         {business.business_code}
                       </div>
                     </td>
-                    <td className="px-4 py-3">
-                      <Badge variant={getIndustryVariant(business.industry)} dot={false}>
+                    <td className="px-5 py-3.5">
+                      <Badge variant={getIndustryVariant(business.industry)}>
                         {business.industry}
                       </Badge>
                     </td>
-                    <td className="px-4 py-3 text-zinc-600 dark:text-zinc-300">
+                    <td className="px-5 py-3.5 text-zinc-500 dark:text-[#9ca396]">
                       {business.locality}
                     </td>
-                    <td className="px-4 py-3 tabular-nums text-zinc-600 dark:text-zinc-300">
+                    <td className="px-5 py-3.5 tabular-nums text-zinc-500 dark:text-[#9ca396]">
                       {business.contact_number}
                     </td>
-                    <td className="px-4 py-3 text-right tabular-nums font-bold text-zinc-900 dark:text-zinc-100">
+                    <td className="px-5 py-3.5 text-right tabular-nums font-bold">
                       {problemCount}
                     </td>
-                    <td className="px-4 py-3 tabular-nums text-zinc-500 dark:text-zinc-400">
+                    <td className="px-5 py-3.5 tabular-nums text-zinc-500 dark:text-[#9ca396]">
                       {formatDateShort(lastSurveyDate)}
                     </td>
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-3.5">
                       <Badge
                         variant={
                           latestStatus === 'Completed'
-                            ? 'emerald'
+                            ? 'mint'
                             : latestStatus === 'Follow-up Required'
-                              ? 'amber'
-                              : 'blue'
+                              ? 'warning'
+                              : 'neutral'
                         }
                       >
                         {latestStatus}
@@ -224,38 +221,40 @@ export function BusinessesPage() {
           </div>
 
           {/* Mobile List */}
-          <div className="divide-y divide-stone-100 md:hidden dark:divide-zinc-800">
+          <div className="divide-y divide-black/6 md:hidden dark:divide-white/8">
             {filtered.map(({ business, latestStatus, lastSurveyDate, problemCount }) => (
               <div
                 key={business.id}
                 onClick={() => navigate(`/businesses/${business.id}`)}
-                className="cursor-pointer px-4 py-3.5 active:bg-stone-50 dark:active:bg-zinc-800/40"
+                className="cursor-pointer px-4 py-3.5 active:bg-white/5"
               >
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
-                    <div className="truncate text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+                    <div className="truncate text-sm font-bold">
                       {business.business_name}
                     </div>
                     <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                      <Badge variant={getIndustryVariant(business.industry)} dot={false}>
+                      <Badge variant={getIndustryVariant(business.industry)}>
                         {business.industry}
                       </Badge>
-                      <span className="text-xs text-zinc-500">{business.locality}</span>
+                      <span className="text-xs text-zinc-500 dark:text-[#9ca396]">
+                        {business.locality}
+                      </span>
                     </div>
                   </div>
                   <Badge
                     variant={
                       latestStatus === 'Completed'
-                        ? 'emerald'
+                        ? 'mint'
                         : latestStatus === 'Follow-up Required'
-                          ? 'amber'
-                          : 'blue'
+                          ? 'warning'
+                          : 'neutral'
                     }
                   >
                     {latestStatus}
                   </Badge>
                 </div>
-                <div className="mt-2 flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400">
+                <div className="mt-2 flex items-center justify-between text-xs text-zinc-500 dark:text-[#9ca396]">
                   <span className="tabular-nums">{business.contact_number}</span>
                   <span className="tabular-nums">
                     {problemCount} problem{problemCount === 1 ? '' : 's'} ·{' '}
@@ -265,7 +264,7 @@ export function BusinessesPage() {
               </div>
             ))}
           </div>
-        </div>
+        </Card>
       )}
     </div>
   );

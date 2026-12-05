@@ -18,6 +18,7 @@ import {
   flushSyncQueue,
   getSyncState,
   pullFromSupabase,
+  subscribeToRealtimeChanges,
 } from '@/services/syncService';
 import type {
   Business,
@@ -227,6 +228,15 @@ export function LemProvider({ children }: { children: React.ReactNode }) {
       window.removeEventListener('offline', handleOffline);
     };
   }, [refreshData, triggerSync]);
+
+  // Subscribe to Supabase Realtime when authenticated & online
+  useEffect(() => {
+    if (!supabaseConfigured || !user || !isOnline) return;
+    const unsubscribe = subscribeToRealtimeChanges(() => {
+      void refreshData();
+    });
+    return unsubscribe;
+  }, [supabaseConfigured, user, isOnline, refreshData]);
 
   const toggleTheme = useCallback(() => {
     setTheme((prev) => {

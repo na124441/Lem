@@ -69,10 +69,8 @@ export function SettingsPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div>
-        <h1 className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-zinc-50">
-          Settings & Sync
-        </h1>
-        <p className="text-xs text-zinc-500 dark:text-zinc-400">
+        <h1 className="text-xl font-bold tracking-tight">Settings & Sync</h1>
+        <p className="text-xs text-zinc-500 dark:text-[#9ca396]">
           Manage appearance, Supabase authentication, offline sync, and data exports.
         </p>
       </div>
@@ -80,23 +78,21 @@ export function SettingsPage() {
       {/* Appearance */}
       <Card className="flex items-center justify-between gap-3">
         <div>
-          <div className="text-sm font-medium text-zinc-900 dark:text-zinc-100">
-            Appearance
-          </div>
-          <div className="text-xs text-zinc-500 dark:text-zinc-400">
-            Light mode is tuned for outdoor readability; switch to dark charcoal anytime.
+          <div className="text-sm font-bold">Studio Theme</div>
+          <div className="text-xs text-zinc-500 dark:text-[#9ca396]">
+            Matte obsidian studio (default) or light daylight canvas.
           </div>
         </div>
-        <Button variant="secondary" size="sm" onClick={toggleTheme}>
+        <Button variant="mint" size="sm" onClick={toggleTheme}>
           {theme === 'dark' ? (
             <>
               <Sun className="h-3.5 w-3.5" />
-              Light
+              Light Mode
             </>
           ) : (
             <>
               <Moon className="h-3.5 w-3.5" />
-              Dark
+              Obsidian Mode
             </>
           )}
         </Button>
@@ -106,16 +102,14 @@ export function SettingsPage() {
       <Card className="space-y-4">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <div className="text-sm font-medium text-zinc-900 dark:text-zinc-100">
-              Supabase Cloud Sync & Auth
-            </div>
-            <div className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">
+            <div className="text-sm font-bold">Supabase Cloud Sync & Auth</div>
+            <div className="mt-0.5 text-xs text-zinc-500 dark:text-[#9ca396]">
               {supabaseConfigured
                 ? 'Connected to Supabase project.'
                 : 'Running in Local IndexedDB mode. Add VITE_SUPABASE_URL & VITE_SUPABASE_ANON_KEY to .env to enable cloud sync.'}
             </div>
           </div>
-          <Badge variant={supabaseConfigured ? 'success' : 'neutral'}>
+          <Badge variant={supabaseConfigured ? 'lime' : 'mint'}>
             {syncState}
             {pendingSyncCount > 0 ? ` (${pendingSyncCount})` : ''}
           </Badge>
@@ -124,16 +118,16 @@ export function SettingsPage() {
         {supabaseConfigured && (
           <>
             {user ? (
-              <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-zinc-200 bg-zinc-50 px-3 py-2.5 text-xs dark:border-zinc-800 dark:bg-zinc-950">
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-black/10 bg-black/5 px-4 py-3 text-xs dark:border-white/10 dark:bg-[#0D0F0B]">
                 <div>
                   Signed in as <strong>{user.email}</strong>
                 </div>
                 <div className="flex gap-2">
-                  <Button size="sm" variant="secondary" onClick={() => void triggerSync()}>
+                  <Button size="sm" variant="accent" onClick={() => void triggerSync()}>
                     <RefreshCw className="h-3.5 w-3.5" />
                     Sync Now
                   </Button>
-                  <Button size="sm" variant="ghost" onClick={() => void signOut()}>
+                  <Button size="sm" variant="secondary" onClick={() => void signOut()}>
                     <LogOut className="h-3.5 w-3.5" />
                     Sign Out
                   </Button>
@@ -145,7 +139,7 @@ export function SettingsPage() {
                   e.preventDefault();
                   void handleAuth('signin');
                 }}
-                className="space-y-3 border-t border-zinc-100 pt-3 dark:border-zinc-800"
+                className="space-y-3 border-t border-black/8 pt-3 dark:border-white/8"
               >
                 <div className="grid gap-3 sm:grid-cols-2">
                   <div>
@@ -170,10 +164,10 @@ export function SettingsPage() {
                   </div>
                 </div>
                 {authMsg && (
-                  <p className="text-xs text-blue-600 dark:text-blue-400">{authMsg}</p>
+                  <p className="text-xs font-semibold text-[#CCF033]">{authMsg}</p>
                 )}
                 <div className="flex gap-2">
-                  <Button type="submit" size="sm" disabled={authLoading}>
+                  <Button type="submit" size="sm" variant="accent" disabled={authLoading}>
                     <LogIn className="h-3.5 w-3.5" />
                     Sign In
                   </Button>
@@ -194,22 +188,20 @@ export function SettingsPage() {
       </Card>
 
       {/* Data Export */}
-      <Card className="space-y-3">
-        <div className="text-sm font-medium text-zinc-900 dark:text-zinc-100">
-          Export Field Data
-        </div>
+      <Card tone="white" className="space-y-3">
+        <div className="text-sm font-bold text-[#111310]">Export Field Data</div>
         <div className="flex flex-wrap gap-2">
           <Button
             size="sm"
-            variant="secondary"
+            variant="mint"
             onClick={() => exportBusinessesToExcel(businesses, surveys, problems, 'xlsx')}
           >
-            <Download className="h-3.5 w-3.5 text-emerald-600" />
+            <Download className="h-3.5 w-3.5" />
             Businesses (.xlsx)
           </Button>
           <Button
             size="sm"
-            variant="secondary"
+            variant="accent"
             onClick={() =>
               exportProblemsAndOpportunities(
                 businesses,
@@ -222,7 +214,7 @@ export function SettingsPage() {
               )
             }
           >
-            <Download className="h-3.5 w-3.5 text-blue-600" />
+            <Download className="h-3.5 w-3.5" />
             Problems & Opportunities (.xlsx)
           </Button>
           <Button
@@ -240,7 +232,7 @@ export function SettingsPage() {
               )
             }
           >
-            <Download className="h-3.5 w-3.5 text-teal-600" />
+            <Download className="h-3.5 w-3.5" />
             Problems (.csv)
           </Button>
         </div>
@@ -249,10 +241,8 @@ export function SettingsPage() {
       {/* Local Data Management */}
       <Card className="space-y-3">
         <div>
-          <div className="text-sm font-medium text-zinc-900 dark:text-zinc-100">
-            Local Storage Utilities
-          </div>
-          <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">
+          <div className="text-sm font-bold">Local Storage Utilities</div>
+          <p className="mt-0.5 text-xs text-zinc-500 dark:text-[#9ca396]">
             Load sample Knowledge Park 2 enterprises for evaluation or reset IndexedDB.
           </p>
         </div>

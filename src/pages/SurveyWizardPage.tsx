@@ -202,26 +202,26 @@ export function SurveyWizardPage() {
   return (
     <div className="mx-auto max-w-2xl pb-24">
       {/* Sticky Wizard Header */}
-      <div className="sticky top-14 z-20 -mx-4 mb-5 border-b border-zinc-200 bg-white/95 backdrop-blur-sm dark:border-zinc-800 dark:bg-zinc-950/95">
+      <div className="sticky top-15 z-20 -mx-4 mb-5 border-b border-black/10 bg-white/95 backdrop-blur-md dark:border-white/10 dark:bg-[#0D0F0B]/95">
         <div className="px-4 py-3">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">
               <button
                 type="button"
                 onClick={() => navigate(-1)}
-                className="rounded-md p-1.5 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                className="rounded-full p-1.5 text-zinc-500 hover:bg-black/5 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white"
                 aria-label="Exit wizard"
               >
                 <X className="h-4 w-4" />
               </button>
               <div>
-                <div className="flex items-center gap-2 text-xs font-medium text-zinc-900 dark:text-zinc-100">
-                  <span className="tabular-nums text-zinc-500 dark:text-zinc-400">
+                <div className="flex items-center gap-2 text-xs font-bold">
+                  <span className="rounded-full bg-[#CBE6D4] px-2 py-0.5 text-[10px] text-[#111310] tabular-nums">
                     {draft.currentStep + 1}/{STEPS.length}
                   </span>
                   <span>{STEPS[draft.currentStep]}</span>
                 </div>
-                <div className="text-[11px] text-zinc-400">{savingLabel}</div>
+                <div className="mt-0.5 text-[11px] text-zinc-400">{savingLabel}</div>
               </div>
             </div>
 
@@ -236,8 +236,8 @@ export function SurveyWizardPage() {
             </Button>
           </div>
 
-          {/* Step Tabs */}
-          <div className="no-scrollbar mt-2.5 flex gap-1 overflow-x-auto">
+          {/* Step Pills */}
+          <div className="no-scrollbar mt-2.5 flex gap-1.5 overflow-x-auto">
             {STEPS.map((label, idx) => {
               const active = idx === draft.currentStep;
               const done = idx < draft.currentStep;
@@ -250,12 +250,12 @@ export function SurveyWizardPage() {
                     updateDraft({ currentStep: idx });
                   }}
                   className={cn(
-                    'shrink-0 rounded-full px-3 py-1 text-[11px] font-semibold transition-colors',
+                    'shrink-0 rounded-full px-3 py-1 text-[11px] font-bold transition-colors',
                     active
-                      ? 'bg-blue-600 text-white shadow-xs'
+                      ? 'bg-[#CCF033] text-[#111310]'
                       : done
-                        ? 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-950/50 dark:text-emerald-300'
-                        : 'text-zinc-500 hover:bg-stone-100 hover:text-zinc-800 dark:text-zinc-400 dark:hover:bg-zinc-900'
+                        ? 'bg-[#CBE6D4] text-[#111310]'
+                        : 'bg-black/5 text-zinc-500 hover:text-zinc-900 dark:bg-white/8 dark:text-zinc-400 dark:hover:text-white'
                   )}
                 >
                   {idx + 1}. {label}
@@ -265,9 +265,10 @@ export function SurveyWizardPage() {
           </div>
         </div>
 
-        <div className="h-[3px] w-full bg-stone-100 dark:bg-zinc-800">
+        {/* Lime-to-Mint Progress Track */}
+        <div className="h-[3px] w-full bg-black/5 dark:bg-white/8">
           <div
-            className="h-full bg-gradient-to-r from-blue-600 via-teal-500 to-emerald-500 transition-all duration-200"
+            className="h-full bg-gradient-to-r from-[#CCF033] via-[#CBE6D4] to-[#22C55E] transition-all duration-200"
             style={{ width: `${progressPct}%` }}
           />
         </div>
@@ -331,7 +332,7 @@ export function SurveyWizardPage() {
       {draft.currentStep === 7 && <StepReview draft={draft} />}
 
       {/* Sticky Bottom Navigation Bar */}
-      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-zinc-200 bg-white/95 px-4 py-3 backdrop-blur-md md:left-60 dark:border-zinc-800 dark:bg-zinc-950/95 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-black/10 bg-white/95 px-4 py-3 backdrop-blur-md md:left-60 dark:border-white/10 dark:bg-[#111310]/95 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
         <div className="mx-auto flex max-w-2xl items-center justify-between gap-3">
           <Button
             type="button"

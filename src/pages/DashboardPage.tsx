@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { useLem } from '@/context/LemContext';
 import { formatDateShort } from '@/lib/utils';
-import { Badge, Button } from '@/components/ui/Primitives';
+import { Badge, Button, Card } from '@/components/ui/Primitives';
 
 export function DashboardPage() {
   const navigate = useNavigate();
@@ -21,82 +21,22 @@ export function DashboardPage() {
 
   if (loading) {
     return (
-      <div className="py-12 text-center text-sm text-zinc-500">
-        Loading field records...
+      <div className="py-12 text-center text-sm text-zinc-400">
+        Loading field workspace...
       </div>
     );
   }
 
-  const statItems = [
-    {
-      label: 'Businesses surveyed',
-      value: metrics.totalBusinesses,
-      icon: Building2,
-      iconBg: 'bg-blue-50 text-blue-600 dark:bg-blue-950/60 dark:text-blue-400',
-      borderTop: 'border-t-blue-500',
-    },
-    {
-      label: 'Surveyed today',
-      value: metrics.surveyedToday,
-      icon: CalendarCheck,
-      iconBg: 'bg-teal-50 text-teal-600 dark:bg-teal-950/60 dark:text-teal-400',
-      borderTop: 'border-t-teal-500',
-    },
-    {
-      label: 'Operational problems',
-      value: metrics.totalProblems,
-      icon: AlertTriangle,
-      iconBg: 'bg-amber-50 text-amber-600 dark:bg-amber-950/60 dark:text-amber-400',
-      borderTop: 'border-t-amber-500',
-    },
-    {
-      label: 'High / Critical priority',
-      value: metrics.highPriorityProblems,
-      icon: Flame,
-      iconBg: 'bg-rose-50 text-rose-600 dark:bg-rose-950/60 dark:text-rose-400',
-      borderTop: 'border-t-rose-500',
-    },
-    {
-      label: 'Engineering opportunities',
-      value: metrics.potentialOpportunities,
-      icon: Lightbulb,
-      iconBg: 'bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-400',
-      borderTop: 'border-t-violet-500',
-    },
-    {
-      label: 'Proposal interest',
-      value: metrics.interestedInProposals,
-      icon: FileText,
-      iconBg: 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/60 dark:text-emerald-400',
-      borderTop: 'border-t-emerald-500',
-    },
-    {
-      label: 'Open follow-ups',
-      value: metrics.pendingFollowups,
-      icon: Clock,
-      iconBg: 'bg-orange-50 text-orange-600 dark:bg-orange-950/60 dark:text-orange-400',
-      borderTop: 'border-t-orange-500',
-    },
-    {
-      label: 'Completion rate',
-      value: `${metrics.completionRate}%`,
-      note: `${metrics.completedSurveys} of ${metrics.totalSurveys}`,
-      icon: CheckCircle2,
-      iconBg: 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/60 dark:text-emerald-400',
-      borderTop: 'border-t-emerald-500',
-    },
-  ];
-
   return (
     <div className="space-y-6">
-      {/* Header */}
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      {/* Hero Header */}
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-2xl">
-            Field Research Overview
+          <h1 className="text-xl font-bold tracking-tight sm:text-2xl">
+            Field Research Studio
           </h1>
-          <p className="mt-0.5 text-[13px] text-zinc-500 dark:text-zinc-400">
-            Live BTNA metrics persisted across Knowledge Park 2, Greater Noida.
+          <p className="mt-0.5 text-xs text-zinc-500 dark:text-[#9ca396]">
+            Knowledge Park 2 (KP2), Greater Noida · Live BTNA intelligence
           </p>
         </div>
 
@@ -106,26 +46,26 @@ export function DashboardPage() {
           onClick={() => navigate('/survey/new')}
           className="w-full sm:w-auto"
         >
-          <Plus className="h-4 w-4" />
+          <Plus className="h-4 w-4 stroke-[2.5]" />
           Start New BTNA
         </Button>
       </div>
 
-      {/* Draft Resume Strip */}
+      {/* Unfinished Drafts Banner */}
       {drafts.length > 0 && (
-        <div className="flex flex-col gap-2 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3 sm:flex-row sm:items-center sm:justify-between dark:border-amber-900/50 dark:bg-amber-950/30">
+        <div className="flex flex-col gap-2 rounded-[22px] border border-[#FACC15]/40 bg-[#FACC15]/15 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
           <div className="text-[13px]">
-            <span className="font-bold text-amber-900 dark:text-amber-200">
-              {drafts.length} draft assessment{drafts.length > 1 ? 's' : ''} in progress
+            <span className="font-bold text-amber-900 dark:text-[#FACC15]">
+              {drafts.length} draft assessment{drafts.length > 1 ? 's' : ''} saved
             </span>
-            <span className="ml-2 text-amber-800/80 dark:text-amber-300/80">
+            <span className="ml-2 text-amber-800/80 dark:text-zinc-300">
               {drafts[0].businessName || 'Untitled Business'} — Step{' '}
               {drafts[0].currentStep + 1} of 8
             </span>
           </div>
           <Button
             size="sm"
-            variant="secondary"
+            variant="accent"
             onClick={() => navigate(`/survey/draft/${drafts[0].id}`)}
           >
             Resume draft
@@ -134,77 +74,184 @@ export function DashboardPage() {
         </div>
       )}
 
-      {/* Color-Accented KPI Cards */}
+      {/* Bento 8-Metric Grid (Crisp White + Soft Mint + Matte Obsidian) */}
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        {statItems.map((item) => {
-          const Icon = item.icon;
-          return (
-            <div
-              key={item.label}
-              className={`rounded-xl border border-stone-200/90 border-t-2 ${item.borderTop} bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90`}
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-semibold text-zinc-500 dark:text-zinc-400">
-                  {item.label}
-                </span>
-                <span
-                  className={`inline-flex h-7 w-7 items-center justify-center rounded-lg ${item.iconBg}`}
-                >
-                  <Icon className="h-3.5 w-3.5" />
-                </span>
-              </div>
-              <div className="mt-2 flex items-baseline gap-2">
-                <span className="tabular-nums text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
-                  {item.value}
-                </span>
-                {item.note && (
-                  <span className="tabular-nums text-xs text-zinc-500 dark:text-zinc-400">
-                    ({item.note})
-                  </span>
-                )}
-              </div>
-            </div>
-          );
-        })}
+        {/* Hero White Card */}
+        <Card tone="white" className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-zinc-600">Businesses Surveyed</span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#111310] text-[#CCF033]">
+              <Building2 className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline justify-between">
+            <span className="tabular-nums text-3xl font-bold tracking-tight text-[#111310]">
+              {metrics.totalBusinesses}
+            </span>
+            <Badge variant="lime">Directory</Badge>
+          </div>
+        </Card>
+
+        {/* Soft Mint Card */}
+        <Card tone="mint" className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-[#111310]/80">Surveyed Today</span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#111310]">
+              <CalendarCheck className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline justify-between">
+            <span className="tabular-nums text-3xl font-bold tracking-tight text-[#111310]">
+              {metrics.surveyedToday}
+            </span>
+            <span className="text-[11px] font-bold text-[#111310]/70">Today</span>
+          </div>
+        </Card>
+
+        {/* Matte Obsidian Card - Problems */}
+        <Card className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-zinc-500 dark:text-[#9ca396]">
+              Operational Problems
+            </span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FACC15]/20 text-[#FACC15]">
+              <AlertTriangle className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline justify-between">
+            <span className="tabular-nums text-3xl font-bold tracking-tight">
+              {metrics.totalProblems}
+            </span>
+            <Badge variant="warning">Captured</Badge>
+          </div>
+        </Card>
+
+        {/* Matte Obsidian Card - High Priority */}
+        <Card className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-zinc-500 dark:text-[#9ca396]">
+              High / Critical
+            </span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EF4444]/20 text-[#EF4444]">
+              <Flame className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline justify-between">
+            <span className="tabular-nums text-3xl font-bold tracking-tight">
+              {metrics.highPriorityProblems}
+            </span>
+            <Badge variant="rose">Urgent</Badge>
+          </div>
+        </Card>
+
+        {/* Opportunities */}
+        <Card className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-zinc-500 dark:text-[#9ca396]">
+              Opportunities
+            </span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#CCF033]/20 text-[#CCF033]">
+              <Lightbulb className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline gap-2">
+            <span className="tabular-nums text-2xl font-bold tracking-tight">
+              {metrics.potentialOpportunities}
+            </span>
+            <span className="text-[11px] text-zinc-500 dark:text-[#9ca396]">feasible</span>
+          </div>
+        </Card>
+
+        {/* Proposal Interest */}
+        <Card className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-zinc-500 dark:text-[#9ca396]">
+              Proposal Interest
+            </span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#CBE6D4]/20 text-[#CBE6D4]">
+              <FileText className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline gap-2">
+            <span className="tabular-nums text-2xl font-bold tracking-tight">
+              {metrics.interestedInProposals}
+            </span>
+            <span className="text-[11px] text-zinc-500 dark:text-[#9ca396]">warm leads</span>
+          </div>
+        </Card>
+
+        {/* Follow-up Tasks */}
+        <Card className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-zinc-500 dark:text-[#9ca396]">
+              Follow-up Tasks
+            </span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FACC15]/20 text-[#FACC15]">
+              <Clock className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline gap-2">
+            <span className="tabular-nums text-2xl font-bold tracking-tight">
+              {metrics.pendingFollowups}
+            </span>
+            <span className="text-[11px] text-zinc-500 dark:text-[#9ca396]">pending</span>
+          </div>
+        </Card>
+
+        {/* Completion Rate */}
+        <Card tone="lime" className="flex flex-col justify-between">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold text-[#111310]/80">Completion Rate</span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#111310] text-[#CCF033]">
+              <CheckCircle2 className="h-4 w-4" />
+            </span>
+          </div>
+          <div className="mt-3 flex items-baseline justify-between">
+            <span className="tabular-nums text-2xl font-bold tracking-tight text-[#111310]">
+              {metrics.completionRate}%
+            </span>
+            <span className="tabular-nums text-[11px] font-bold text-[#111310]/75">
+              {metrics.completedSurveys}/{metrics.totalSurveys}
+            </span>
+          </div>
+        </Card>
       </div>
 
-      {/* Recent Activity */}
-      <div className="grid gap-5 lg:grid-cols-2">
+      {/* Recent Activity Bento */}
+      <div className="grid gap-4 lg:grid-cols-2">
         {/* Recent Surveys */}
-        <section className="overflow-hidden rounded-xl border border-stone-200/90 bg-white shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90">
-          <div className="flex items-center justify-between border-b border-stone-200 bg-blue-50/40 px-4 py-3 dark:border-zinc-800 dark:bg-blue-950/20">
-            <h2 className="text-[13px] font-bold text-zinc-900 dark:text-zinc-100">
-              Recent Surveys
-            </h2>
+        <Card className="p-0 overflow-hidden">
+          <div className="flex items-center justify-between border-b border-black/8 px-5 py-3.5 dark:border-white/8">
+            <h2 className="text-sm font-bold">Recent Surveys</h2>
             <button
               type="button"
               onClick={() => navigate('/history')}
-              className="text-xs font-semibold text-blue-600 hover:underline dark:text-blue-400"
+              className="rounded-full bg-[#CBE6D4] px-3 py-1 text-[11px] font-bold text-[#111310] hover:bg-[#bdddca]"
             >
               View all →
             </button>
           </div>
 
           {surveys.length === 0 ? (
-            <div className="px-4 py-10 text-center text-xs text-zinc-500">
-              No surveys recorded yet. Start your first BTNA above.
+            <div className="px-5 py-10 text-center text-xs text-zinc-500">
+              No surveys recorded yet. Tap Start New BTNA above.
             </div>
           ) : (
-            <div className="divide-y divide-stone-100 dark:divide-zinc-800">
-              {surveys.slice(0, 6).map((s) => {
+            <div className="divide-y divide-black/6 dark:divide-white/8">
+              {surveys.slice(0, 5).map((s) => {
                 const biz = businesses.find((b) => b.id === s.business_id);
                 const pCount = problems.filter((p) => p.survey_id === s.id).length;
                 return (
                   <div
                     key={s.id}
                     onClick={() => biz && navigate(`/businesses/${biz.id}`)}
-                    className="flex cursor-pointer items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-stone-50/80 dark:hover:bg-zinc-800/40"
+                    className="flex cursor-pointer items-center justify-between gap-3 px-5 py-3.5 transition-colors hover:bg-black/[0.03] dark:hover:bg-white/[0.04]"
                   >
                     <div className="min-w-0">
-                      <div className="truncate text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">
+                      <div className="truncate text-[13px] font-bold">
                         {biz?.business_name ?? 'Unknown Business'}
                       </div>
-                      <div className="mt-0.5 flex items-center gap-2 text-xs text-zinc-500 dark:text-zinc-400">
+                      <div className="mt-0.5 flex items-center gap-2 text-xs text-zinc-500 dark:text-[#9ca396]">
                         <span className="tabular-nums">{formatDateShort(s.survey_date)}</span>
                         <span>·</span>
                         <span>
@@ -215,10 +262,10 @@ export function DashboardPage() {
                     <Badge
                       variant={
                         s.status === 'Completed'
-                          ? 'emerald'
+                          ? 'mint'
                           : s.status === 'Follow-up Required'
-                            ? 'amber'
-                            : 'blue'
+                            ? 'warning'
+                            : 'neutral'
                       }
                     >
                       {s.status}
@@ -228,47 +275,43 @@ export function DashboardPage() {
               })}
             </div>
           )}
-        </section>
+        </Card>
 
         {/* Latest Problems */}
-        <section className="overflow-hidden rounded-xl border border-stone-200/90 bg-white shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90">
-          <div className="flex items-center justify-between border-b border-stone-200 bg-rose-50/40 px-4 py-3 dark:border-zinc-800 dark:bg-rose-950/20">
-            <h2 className="text-[13px] font-bold text-zinc-900 dark:text-zinc-100">
-              Identified Operational Problems
-            </h2>
+        <Card className="p-0 overflow-hidden">
+          <div className="flex items-center justify-between border-b border-black/8 px-5 py-3.5 dark:border-white/8">
+            <h2 className="text-sm font-bold">My Last Problems</h2>
             <button
               type="button"
               onClick={() => navigate('/problems')}
-              className="text-xs font-semibold text-rose-600 hover:underline dark:text-rose-400"
+              className="rounded-full bg-[#CCF033] px-3 py-1 text-[11px] font-bold text-[#111310] hover:bg-[#d8f654]"
             >
               Browse all →
             </button>
           </div>
 
           {problems.length === 0 ? (
-            <div className="px-4 py-10 text-center text-xs text-zinc-500">
+            <div className="px-5 py-10 text-center text-xs text-zinc-500">
               No operational problems captured yet.
             </div>
           ) : (
-            <div className="divide-y divide-stone-100 dark:divide-zinc-800">
-              {problems.slice(0, 6).map((p) => {
+            <div className="divide-y divide-black/6 dark:divide-white/8">
+              {problems.slice(0, 5).map((p) => {
                 const biz = businesses.find((b) => b.id === p.business_id);
                 return (
                   <div
                     key={p.id}
                     onClick={() => navigate('/problems')}
-                    className="flex cursor-pointer items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-stone-50/80 dark:hover:bg-zinc-800/40"
+                    className="flex cursor-pointer items-center justify-between gap-3 px-5 py-3.5 transition-colors hover:bg-black/[0.03] dark:hover:bg-white/[0.04]"
                   >
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className="rounded bg-stone-100 px-1.5 py-0.5 text-[10px] font-bold text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
+                        <span className="rounded-full bg-black/8 px-2 py-0.5 text-[10px] font-bold text-zinc-600 dark:bg-white/10 dark:text-[#CBE6D4]">
                           {p.problem_code}
                         </span>
-                        <span className="truncate text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">
-                          {p.title}
-                        </span>
+                        <span className="truncate text-[13px] font-bold">{p.title}</span>
                       </div>
-                      <div className="mt-0.5 truncate text-xs text-zinc-500 dark:text-zinc-400">
+                      <div className="mt-0.5 truncate text-xs text-zinc-500 dark:text-[#9ca396]">
                         {biz?.business_name ?? '—'} · {p.frequency}
                       </div>
                     </div>
@@ -277,10 +320,10 @@ export function DashboardPage() {
                         p.priority === 'Critical'
                           ? 'rose'
                           : p.priority === 'High'
-                            ? 'amber'
+                            ? 'warning'
                             : p.priority === 'Medium'
-                              ? 'blue'
-                              : 'emerald'
+                              ? 'mint'
+                              : 'lime'
                       }
                     >
                       {p.priority}
@@ -290,7 +333,7 @@ export function DashboardPage() {
               })}
             </div>
           )}
-        </section>
+        </Card>
       </div>
     </div>
   );

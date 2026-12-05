@@ -186,3 +186,54 @@ export async function pullFromSupabase(): Promise<boolean> {
     return false;
   }
 }
+
+type RealtimeStoreName =
+  | 'businesses'
+  | 'contacts'
+  | 'surveys'
+  | 'problems'
+  | 'problem_financials'
+  | 'opportunities'
+  | 'followups';
+
+const REALTIME_TABLES: RealtimeStoreName[] = [
+  'businesses',
+  'contacts',
+  'surveys',
+  'problems',
+  'problem_financials',
+  'opportunities',
+  'followups',
+];
+
+export function subscribeToRealtimeChanges(onRemoteChange: () => void): () => void {
+  const supabase = getSupabaseClient();
+  if (!supabase) return () => {};
+
+  const channel = supabase.channel('lem-realtime-sync');
+
+  for (const table of REALTIME_TABLES) {
+    channel.on(
+      'postgres_changes',
+      { event: '*', schema: 'public', table },
+      async (payload) => {
+        const db = await getDb();
+        if (payload.eventType === 'DELETE') {
+          const oldId = (payload.old as { id?: string } | null)?.id;
+          if (oldId) {
+            await db.delete(table, oldId);
+          }
+        } else if (payload.new) {
+          await db.put(table, payload.new as never);
+        }
+        onRemoteChange();
+      }
+    );
+  }
+
+  channel.subscribe();
+
+  return () => {
+    void supabase.removeChannel(channel);
+  };
+}
