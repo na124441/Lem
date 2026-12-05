@@ -99,6 +99,10 @@ html.light .cad-grid-bg {
   font-family: "Comfortaa", sans-serif;
 }
 
+.leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(20%);
+}
+
 .leaflet-control-zoom {
   border: 1px solid rgba(255, 255, 255, 0.12) !important;
   border-radius: 14px !important;
