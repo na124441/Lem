@@ -10,6 +10,7 @@ import {
   ExternalLink,
   Info,
   MapPin,
+  Navigation,
   Search,
   ShieldCheck,
   SlidersHorizontal,
@@ -68,15 +69,19 @@ function escapeHtml(text: string): string {
     .replace(/'/g, '&#39;');
 }
 
-function distanceKmFromKp2(lat: number | null, lng: number | null): number {
+function distanceKmBetween(
+  from: [number, number],
+  lat: number | null,
+  lng: number | null
+): number {
   if (lat === null || lng === null) return 999;
   const toRad = (deg: number) => (deg * Math.PI) / 180;
   const R = 6371;
-  const dLat = toRad(lat - KP2_CENTER[0]);
-  const dLng = toRad(lng - KP2_CENTER[1]);
+  const dLat = toRad(lat - from[0]);
+  const dLng = toRad(lng - from[1]);
   const a =
     Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-    Math.cos(toRad(KP2_CENTER[0])) *
+    Math.cos(toRad(from[0])) *
       Math.cos(toRad(lat)) *
       Math.sin(dLng / 2) *
       Math.sin(dLng / 2);
@@ -99,6 +104,13 @@ export function BusinessLocationMapPage() {
   const [infoOpen, setInfoOpen] = useState(false);
   const [mobileTab, setMobileTab] = useState<'map' | 'list'>('map');
   const [selected, setSelected] = useState<MapBusiness | null>(null);
+  const [userLocation, setUserLocation] = useState<[number, number] | null>(null);
+  const [routeMeta, setRouteMeta] = useState<{
+    distanceKm: number;
+    durationMin: number;
+  } | null>(null);
+
+  const origin: [number, number] = userLocation ?? KP2_CENTER;
 
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
@@ -174,8 +186,8 @@ export function BusinessLocationMapPage() {
       .sort((a, b) => {
         if (sortBy === 'nearest') {
           return (
-            distanceKmFromKp2(a.latitude, a.longitude) -
-            distanceKmFromKp2(b.latitude, b.longitude)
+            distanceKmBetween(origin, a.latitude, a.longitude) -
+            distanceKmBetween(origin, b.latitude, b.longitude)
           );
         }
         if (sortBy === 'priority') {
@@ -183,7 +195,7 @@ export function BusinessLocationMapPage() {
         }
         return (b.founder_field_score ?? 0) - (a.founder_field_score ?? 0);
       });
-  }, [businesses, query, suitabilityFilter, tierFilter, categoryFilter, sortBy]);
+  }, [businesses, query, suitabilityFilter, tierFilter, categoryFilter, sortBy, origin]);
 
   const activeFilterCount =
     (suitabilityFilter ? 1 : 0) + (tierFilter ? 1 : 0) + (categoryFilter ? 1 : 0);
@@ -221,19 +233,20 @@ export function BusinessLocationMapPage() {
     if (!layer) return;
     layer.clearLayers();
 
-    // KP2 Base Hub Marker
+    // Origin Hub Marker (User GPS or KP2 Hub)
+    const hubLabel = userLocation ? 'YOU' : 'KP2 HUB';
     const hubIcon = L.divIcon({
       className: 'lem-hub-pin',
       html: `
         <div style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-50%);">
           <div style="width:18px;height:18px;border-radius:9999px;background:#4ADE80;border:3px solid #141416;box-shadow:0 0 16px rgba(74,222,128,0.85);"></div>
-          <div style="margin-top:3px;padding:1px 6px;border-radius:9999px;background:#141416;color:#4ADE80;font-size:9px;font-weight:800;border:1px solid rgba(74,222,128,0.4);white-space:nowrap;">KP2 HUB</div>
+          <div style="margin-top:3px;padding:1px 6px;border-radius:9999px;background:#141416;color:#4ADE80;font-size:9px;font-weight:800;border:1px solid rgba(74,222,128,0.4);white-space:nowrap;">${hubLabel}</div>
         </div>
       `,
       iconSize: [52, 36],
       iconAnchor: [26, 18],
     });
-    L.marker(KP2_CENTER, { icon: hubIcon, interactive: false }).addTo(layer);
+    L.marker(origin, { icon: hubIcon, interactive: false }).addTo(layer);
 
     filtered.forEach((b) => {
       if (b.latitude === null || b.longitude === null) return;
@@ -291,37 +304,91 @@ export function BusinessLocationMapPage() {
     }
   }, [mobileTab]);
 
-  // Draw glowing mint connector line & pan map on selection
+  // Draw street-following OSRM route & pan map on selection
   useEffect(() => {
     const map = mapRef.current;
     const routeLayer = routeLayerRef.current;
     if (!map || !routeLayer) return;
     routeLayer.clearLayers();
+    setRouteMeta(null);
 
-    if (selected && selected.latitude !== null && selected.longitude !== null) {
-      const target: [number, number] = [selected.latitude, selected.longitude];
-      map.flyTo(target, 14, { duration: 0.6 });
-
-      // Two-layer glow matching outletbuddy connector
-      L.polyline([KP2_CENTER, target], {
-        color: '#4ADE80',
-        weight: 10,
-        opacity: 0.22,
-      }).addTo(routeLayer);
-      L.polyline([KP2_CENTER, target], {
-        color: '#4ADE80',
-        weight: 3,
-        opacity: 0.96,
-      }).addTo(routeLayer);
+    if (!selected || selected.latitude === null || selected.longitude === null) {
+      return;
     }
-  }, [selected]);
+
+    const target: [number, number] = [selected.latitude, selected.longitude];
+    map.flyTo(target, 14, { duration: 0.6 });
+
+    const controller = new AbortController();
+    const url = `https://router.project-osrm.org/route/v1/driving/${origin[1]},${origin[0]};${target[1]},${target[0]}?overview=full&geometries=geojson`;
+
+    fetch(url, { signal: controller.signal })
+      .then((res) => res.json())
+      .then((data) => {
+        if (controller.signal.aborted) return;
+        const route = data?.routes?.[0];
+        const coords: [number, number][] = route?.geometry?.coordinates
+          ? route.geometry.coordinates.map(([lng, lat]: [number, number]) => [lat, lng])
+          : [origin, target];
+
+        routeLayer.clearLayers();
+        L.polyline(coords, {
+          color: '#4ADE80',
+          weight: 10,
+          opacity: 0.22,
+        }).addTo(routeLayer);
+        L.polyline(coords, {
+          color: '#4ADE80',
+          weight: 3.5,
+          opacity: 0.96,
+        }).addTo(routeLayer);
+
+        if (typeof route?.distance === 'number' && typeof route?.duration === 'number') {
+          setRouteMeta({
+            distanceKm: route.distance / 1000,
+            durationMin: Math.max(1, Math.round(route.duration / 60)),
+          });
+        }
+      })
+      .catch(() => {
+        if (controller.signal.aborted) return;
+        routeLayer.clearLayers();
+        L.polyline([origin, target], {
+          color: '#4ADE80',
+          weight: 10,
+          opacity: 0.22,
+        }).addTo(routeLayer);
+        L.polyline([origin, target], {
+          color: '#4ADE80',
+          weight: 3,
+          opacity: 0.96,
+        }).addTo(routeLayer);
+      });
+
+    return () => controller.abort();
+  }, [selected, origin]);
 
   const selectedAvatarColor = selected
     ? colorMap.get(selected.business_id) ?? '#FFFFFF'
     : '#FFFFFF';
   const selectedDistKm = selected
-    ? distanceKmFromKp2(selected.latitude, selected.longitude).toFixed(1)
+    ? (routeMeta?.distanceKm ?? distanceKmBetween(origin, selected.latitude, selected.longitude)).toFixed(1)
     : null;
+
+  const requestMyLocation = () => {
+    if (!navigator.geolocation) return;
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const coords: [number, number] = [pos.coords.latitude, pos.coords.longitude];
+        setUserLocation(coords);
+        mapRef.current?.flyTo(coords, 14, { duration: 0.6 });
+      },
+      () => {
+        mapRef.current?.flyTo(KP2_CENTER, 13, { duration: 0.6 });
+      },
+      { enableHighAccuracy: true, timeout: 8000 }
+    );
+  };
 
   return (
     <div className="h-[100dvh] w-full bg-[#09090B] text-zinc-100 md:h-screen md:p-3">
@@ -559,7 +626,7 @@ export function BusinessLocationMapPage() {
               filtered.map((b) => {
                 const active = selected?.business_id === b.business_id;
                 const bg = colorMap.get(b.business_id) ?? '#FFFFFF';
-                const dist = distanceKmFromKp2(b.latitude, b.longitude).toFixed(1);
+                const dist = distanceKmBetween(origin, b.latitude, b.longitude).toFixed(1);
                 return (
                   <button
                     key={b.business_id}
@@ -634,16 +701,26 @@ export function BusinessLocationMapPage() {
               <span className="text-zinc-400">KP2 &amp; Noida</span>
             </div>
 
-            <button
-              type="button"
-              onClick={() => {
-                mapRef.current?.flyTo(KP2_CENTER, 13, { duration: 0.6 });
-              }}
-              className="pointer-events-auto inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-[#18181B]/90 px-3 py-1.5 text-[11px] font-bold text-zinc-200 shadow-lg backdrop-blur-md transition-colors hover:border-[#4ADE80]/60 hover:text-white"
-            >
-              <Crosshair className="h-3.5 w-3.5 text-[#4ADE80]" />
-              Recenter KP2
-            </button>
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={requestMyLocation}
+                className="pointer-events-auto inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-[#18181B]/90 px-3 py-1.5 text-[11px] font-bold text-zinc-200 shadow-lg backdrop-blur-md transition-colors hover:border-[#4ADE80]/60 hover:text-white"
+              >
+                <Navigation className="h-3.5 w-3.5 text-[#4ADE80]" />
+                {userLocation ? 'My GPS' : 'Use My Location'}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  mapRef.current?.flyTo(KP2_CENTER, 13, { duration: 0.6 });
+                }}
+                className="pointer-events-auto inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-[#18181B]/90 px-3 py-1.5 text-[11px] font-bold text-zinc-200 shadow-lg backdrop-blur-md transition-colors hover:border-[#4ADE80]/60 hover:text-white"
+              >
+                <Crosshair className="h-3.5 w-3.5 text-[#4ADE80]" />
+                KP2
+              </button>
+            </div>
           </div>
 
           {/* Floating Dark Detail Card */}
@@ -671,7 +748,9 @@ export function BusinessLocationMapPage() {
                     </button>
                   </div>
                   <div className="mt-0.5 flex items-center gap-1.5 text-[11px]">
-                    <span className="text-zinc-400">{selectedDistKm} km from KP2</span>
+                    <span className="text-zinc-400">
+                      {selectedDistKm} km{routeMeta ? ` · ${routeMeta.durationMin} min` : ''}
+                    </span>
                     <span className="text-zinc-600">&bull;</span>
                     <span className="truncate font-medium text-[#4ADE80]">
                       {selected.locality} &middot; {selected.lem_suitability ?? 'Qualified'}
