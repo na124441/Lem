@@ -35,6 +35,7 @@ import { SurveyHistoryPage } from '@/pages/SurveyHistoryPage';
 import { SettingsPage } from '@/pages/SettingsPage';
 import { PublishQueuePage } from '@/pages/studio/PublishQueuePage';
 import { ProspectIntelligencePage } from '@/pages/studio/ProspectIntelligencePage';
+import { BusinessLocationMapPage } from '@/pages/studio/BusinessLocationMapPage';
 
 function StudioRoutes() {
   return (
@@ -79,6 +80,9 @@ export function App() {
       <LemProvider>
         <BrowserRouter>
           <Routes>
+            {/* Full-screen Admin Business Location Map */}
+            <Route path="/studio/map" element={<BusinessLocationMapPage />} />
+
             {/* Internal BTNA Surveying Studio */}
             <Route path="/studio/*" element={<StudioRoutes />} />
 

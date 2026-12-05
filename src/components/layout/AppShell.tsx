@@ -31,6 +31,7 @@ const NAV_ITEMS = [
   { to: '/studio/opportunities', label: 'Opportunities', icon: Lightbulb },
   { to: '/studio/publish', label: 'Publish Queue', icon: Send },
   { to: '/studio/intelligence', label: 'Prospect Intel', icon: Radar, adminOnly: true },
+  { to: '/studio/map', label: 'Business Map', icon: Globe, adminOnly: true },
   { to: '/studio/history', label: 'Survey History', icon: History },
   { to: '/studio/settings', label: 'Settings', icon: Settings },
   { to: '/', label: 'Public Marketplace', icon: Globe },
