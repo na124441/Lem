@@ -4,6 +4,7 @@ import {
   AlertCircle,
   Building2,
   ClipboardPlus,
+  Globe,
   History,
   LayoutDashboard,
   Lightbulb,
@@ -12,6 +13,7 @@ import {
   PanelLeftOpen,
   Plus,
   RefreshCw,
+  Send,
   Settings,
   Sun,
 } from 'lucide-react';
@@ -20,23 +22,26 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Primitives';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Overview', icon: LayoutDashboard },
-  { to: '/businesses', label: 'Businesses', icon: Building2 },
-  { to: '/survey/new', label: 'New Survey', icon: ClipboardPlus },
-  { to: '/problems', label: 'Problems', icon: AlertCircle },
-  { to: '/opportunities', label: 'Opportunities', icon: Lightbulb },
-  { to: '/history', label: 'Survey History', icon: History },
-  { to: '/settings', label: 'Settings', icon: Settings },
+  { to: '/studio', label: 'Studio Overview', icon: LayoutDashboard },
+  { to: '/studio/businesses', label: 'Businesses', icon: Building2 },
+  { to: '/studio/survey/new', label: 'New Survey', icon: ClipboardPlus },
+  { to: '/studio/problems', label: 'Problems', icon: AlertCircle },
+  { to: '/studio/opportunities', label: 'Opportunities', icon: Lightbulb },
+  { to: '/studio/publish', label: 'Publish Queue', icon: Send },
+  { to: '/studio/history', label: 'Survey History', icon: History },
+  { to: '/studio/settings', label: 'Settings', icon: Settings },
+  { to: '/', label: 'Public Marketplace', icon: Globe },
 ];
 
 const ROUTE_TITLES: Record<string, string> = {
-  '/': 'LEM Studio',
-  '/businesses': 'Businesses',
-  '/survey/new': 'New BTNA',
-  '/problems': 'Problems',
-  '/opportunities': 'Opportunities',
-  '/history': 'History & Drafts',
-  '/settings': 'Settings',
+  '/studio': 'BTNA Studio',
+  '/studio/businesses': 'Businesses',
+  '/studio/survey/new': 'New BTNA',
+  '/studio/problems': 'Problems',
+  '/studio/opportunities': 'Opportunities',
+  '/studio/publish': 'Publish Queue',
+  '/studio/history': 'History & Drafts',
+  '/studio/settings': 'Settings',
 };
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -231,9 +236,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="fixed bottom-3 left-3 right-3 z-40 mx-auto max-w-md md:hidden pb-[env(safe-area-inset-bottom)]">
             <nav className="flex items-center justify-between rounded-full border border-white/12 bg-[#161814]/95 px-2.5 py-1.5 shadow-2xl backdrop-blur-md">
               <NavLink
-                to="/"
+                to="/studio"
                 end
-                aria-label="Overview"
+                aria-label="Studio Overview"
                 className={({ isActive }) =>
                   cn(
                     'flex h-10 w-10 items-center justify-center rounded-full transition-colors',
@@ -247,7 +252,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </NavLink>
 
               <NavLink
-                to="/businesses"
+                to="/studio/businesses"
                 aria-label="Businesses"
                 className={({ isActive }) =>
                   cn(
@@ -265,15 +270,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <button
                 type="button"
                 aria-label="Start New BTNA"
-                onClick={() => navigate('/survey/new')}
+                onClick={() => navigate('/studio/survey/new')}
                 className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-[#111310] shadow-md transition-transform active:scale-95"
               >
                 <Plus className="h-5 w-5 stroke-[2.5]" />
               </button>
 
               <NavLink
-                to="/problems"
-                aria-label="Problems"
+                to="/studio/publish"
+                aria-label="Publish Queue"
                 className={({ isActive }) =>
                   cn(
                     'flex h-10 w-10 items-center justify-center rounded-full transition-colors',
@@ -283,11 +288,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   )
                 }
               >
-                <AlertCircle className="h-4 w-4" />
+                <Send className="h-4 w-4" />
               </NavLink>
 
               <NavLink
-                to="/settings"
+                to="/studio/settings"
                 aria-label="Settings"
                 className={({ isActive }) =>
                   cn(
