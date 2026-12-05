@@ -27,6 +27,7 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
   const navLinks = !authUser
     ? [
         { to: '/gigs', label: 'Explore Gigs' },
+        { to: '/studio/map', label: 'Live Map' },
         { to: '/talent', label: 'Engineering Talent' },
         { to: '/how-it-works', label: 'How It Works' },
         { to: '/about', label: 'About LEM' },
@@ -34,6 +35,7 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
     : role === 'engineer'
       ? [
           { to: '/gigs', label: 'Discover' },
+          { to: '/studio/map', label: 'Live Map' },
           { to: '/engineer/dashboard', label: 'Dashboard' },
           { to: '/engineer/saved', label: 'Saved Gigs' },
           { to: '/engineer/applications', label: 'My Applications' },
@@ -44,6 +46,7 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
       : role === 'business'
         ? [
             { to: '/business/dashboard', label: 'Dashboard' },
+            { to: '/studio/map', label: 'Live Map' },
             { to: '/business/gigs', label: 'My Gigs & Apps' },
             { to: '/projects', label: 'Projects' },
             { to: '/talent', label: 'Find Engineers' },
@@ -56,7 +59,8 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
             { to: '/engineer/dashboard', label: 'Engineer View' },
             { to: '/business/dashboard', label: 'Business View' },
             { to: '/studio', label: 'BTNA Studio' },
-            { to: '/studio/publish', label: 'Publish Queue' },
+            { to: '/studio/intelligence', label: 'Intel' },
+            { to: '/studio/map', label: 'Live Map' },
             { to: '/projects', label: 'Projects' },
           ];
 

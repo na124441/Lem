@@ -132,20 +132,20 @@ export function HomePage() {
   };
 
   return (
-    <div className="space-y-20 pb-12">
+    <div className="space-y-20 pb-16 sm:space-y-24">
       {/* 1. SPLIT HERO: Copy + Search Left, Mobile Device Mockup Right */}
-      <section className="grid items-center gap-10 pt-2 lg:grid-cols-12">
+      <section className="grid items-center gap-10 pt-4 lg:grid-cols-12">
         <div className="space-y-5 lg:col-span-6">
-          <div className="inline-flex items-center gap-2 rounded-full bg-[#CBE6D4] px-3.5 py-1 text-xs font-bold text-[#111310]">
+          <div className="inline-flex items-center gap-2 rounded-full bg-[#CBE6D4] px-3.5 py-1 text-xs font-bold text-[#111310] shadow-xs">
             <MapPin className="h-3.5 w-3.5" />
-            Greater Noida & Noida · BTNA-Verified
+            Greater Noida &amp; Noida · BTNA-Verified
           </div>
 
-          <h1 className="text-3xl font-bold tracking-tight sm:text-5xl sm:leading-[1.12]">
+          <h1 className="text-3xl font-bold tracking-tight sm:text-5xl sm:leading-[1.1]">
             Real Business Problems. Solved by Local Engineers.
           </h1>
 
-          <p className="text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-[#9ca396]">
+          <p className="max-w-xl text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-[#9ca396]">
             Discover genuine technical challenges from local businesses. Build practical
             solutions, gain experience, and earn through engineering work.
           </p>
@@ -167,7 +167,7 @@ export function HomePage() {
           {/* Real Search Form */}
           <form
             onSubmit={handleSearch}
-            className="grid gap-2 rounded-[22px] border border-black/10 bg-white p-3 shadow-xs sm:grid-cols-3 dark:border-white/10 dark:bg-[#151713]"
+            className="grid gap-2 rounded-[24px] border border-black/10 bg-white p-3.5 shadow-sm sm:grid-cols-3 dark:border-white/10 dark:bg-[#151713]"
           >
             <div className="relative sm:col-span-1">
               <Search className="pointer-events-none absolute left-3 top-3.5 h-4 w-4 text-zinc-400" />
@@ -203,54 +203,73 @@ export function HomePage() {
 
         {/* Right: Phone Frame Preview with Soft Glows */}
         <div className="relative flex justify-center lg:col-span-6">
-          <div className="pointer-events-none absolute -top-6 right-8 h-48 w-48 rounded-full bg-[#CBE6D4]/25 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-6 left-8 h-48 w-48 rounded-full bg-[#CCF033]/20 blur-3xl" />
+          <div className="pointer-events-none absolute -top-8 right-10 h-56 w-56 rounded-full bg-[#CBE6D4]/25 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-8 left-10 h-56 w-56 rounded-full bg-[#CCF033]/20 blur-3xl" />
 
-          <div className="relative w-full max-w-[330px] rounded-[36px] border-4 border-zinc-800 bg-[#111310] p-3.5 text-[#f5f6f2] shadow-2xl">
-            <div className="mx-auto mb-3 h-1.5 w-14 rounded-full bg-zinc-700" />
-            <div className="space-y-3">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-[#CCF033]">LEM · KP2 Feed</span>
-                <span className="rounded-full bg-[#CBE6D4] px-2 py-0.5 text-[10px] font-bold text-[#111310]">
-                  Live DB
-                </span>
+          <div className="relative w-full max-w-[340px] rounded-[42px] border-[5px] border-zinc-800 bg-[#0D0F0B] p-3 text-[#f5f6f2] shadow-[0_24px_60px_rgba(0,0,0,0.45)] ring-1 ring-white/10">
+            <div className="cad-grid-bg rounded-[32px] border border-white/10 bg-[#121410] p-4">
+              {/* Status Bar + Dynamic Island */}
+              <div className="mb-4 flex items-center justify-between px-1 text-[10px] font-bold text-zinc-400">
+                <span>9:41</span>
+                <div className="flex h-4 w-20 items-center justify-end rounded-full bg-[#090A08] px-2 ring-1 ring-white/10">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#4ADE80]" />
+                </div>
+                <span className="text-[#CBE6D4]">5G</span>
               </div>
 
-              <div className="rounded-2xl bg-white p-3.5 text-[#111310]">
-                <div className="flex items-center justify-between text-[10px] font-bold">
-                  <span className="rounded-full bg-[#CCF033] px-2 py-0.5">
-                    Field Assessed
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold text-[#CCF033]">LEM · KP2 Feed</span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#CBE6D4] px-2.5 py-0.5 text-[10px] font-bold text-[#111310]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#16A34A]" />
+                    Live DB
                   </span>
-                  <span className="text-zinc-500">KP2, Greater Noida</span>
                 </div>
-                <div className="mt-2 text-sm font-bold leading-snug">
-                  {featuredGigs[0]?.published_title ??
-                    'Automate Inventory & Stock Tracking'}
-                </div>
-                <p className="mt-1 line-clamp-2 text-[11px] text-zinc-600">
-                  {featuredGigs[0]?.published_description ??
-                    'Approved BTNA problems appear here once sanitized and published.'}
-                </p>
-              </div>
 
-              <div className="grid grid-cols-2 gap-2">
-                <div className="rounded-2xl bg-[#CBE6D4] p-3 text-[#111310]">
-                  <div className="text-[10px] font-bold opacity-75">Categories</div>
-                  <div className="mt-1 text-base font-bold">10 Domains</div>
+                <div className="rounded-2xl bg-white p-3.5 text-[#111310] shadow-md">
+                  <div className="flex items-center justify-between text-[10px] font-bold">
+                    <span className="rounded-full bg-[#CCF033] px-2 py-0.5">
+                      Field Assessed
+                    </span>
+                    <span className="text-zinc-500">KP2, Greater Noida</span>
+                  </div>
+                  <div className="mt-2.5 text-sm font-bold leading-snug">
+                    {featuredGigs[0]?.published_title ??
+                      'Automate Inventory & Stock Tracking'}
+                  </div>
+                  <p className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-zinc-600">
+                    {featuredGigs[0]?.published_description ??
+                      'Approved BTNA problems appear here once sanitized and published.'}
+                  </p>
                 </div>
-                <div className="rounded-2xl bg-[#1D201B] p-3 border border-white/10">
-                  <div className="text-[10px] font-bold text-zinc-400">Open Gigs</div>
-                  <div className="mt-1 text-base font-bold text-[#CCF033] tabular-nums">
-                    {featuredGigs.length} Live
+
+                <div className="grid grid-cols-2 gap-2.5">
+                  <div className="rounded-2xl bg-[#CBE6D4] p-3 text-[#111310]">
+                    <div className="text-[10px] font-bold opacity-75">Categories</div>
+                    <div className="mt-1 text-base font-bold">10 Domains</div>
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-[#1B1E19] p-3">
+                    <div className="text-[10px] font-bold text-zinc-400">Open Gigs</div>
+                    <div className="mt-1 text-base font-bold text-[#CCF033] tabular-nums">
+                      {featuredGigs.length} Live
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="flex items-center justify-between rounded-full bg-[#1B1E19] px-3 py-2 text-[11px] font-bold border border-white/10">
-                <span className="text-[#CBE6D4]">Sanitized & Verified</span>
-                <span className="rounded-full bg-[#CCF033] px-2.5 py-0.5 text-[#111310]">
-                  Apply →
-                </span>
+                <button
+                  type="button"
+                  onClick={() =>
+                    navigate(
+                      featuredGigs[0] ? `/gigs/${featuredGigs[0].id}` : '/gigs'
+                    )
+                  }
+                  className="flex w-full items-center justify-between rounded-full border border-white/12 bg-[#1A1D18] px-3.5 py-2.5 text-[11px] font-bold transition-colors hover:border-[#CCF033]/50"
+                >
+                  <span className="text-[#CBE6D4]">Sanitized &amp; Verified</span>
+                  <span className="rounded-full bg-[#CCF033] px-3 py-0.5 text-[#111310]">
+                    Apply →
+                  </span>
+                </button>
               </div>
             </div>
           </div>

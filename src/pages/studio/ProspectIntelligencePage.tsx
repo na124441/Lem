@@ -4,6 +4,7 @@ import {
   ClipboardPlus,
   ExternalLink,
   Lock,
+  MapPin,
   Search,
   ShieldCheck,
   Upload,
@@ -324,17 +325,27 @@ export function ProspectIntelligencePage() {
           </p>
         </div>
 
-        <label className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#CBE6D4] px-4 py-2 text-xs font-bold text-[#111310] hover:bg-[#bdddca]">
-          <Upload className="h-3.5 w-3.5" />
-          {importing ? 'Importing...' : 'Import Research JSON'}
-          <input
-            type="file"
-            multiple
-            accept=".json"
-            className="hidden"
-            onChange={(e) => void handleJsonImport(e)}
-          />
-        </label>
+        <div className="flex flex-wrap items-center gap-2">
+          <Button
+            variant="accent"
+            size="sm"
+            onClick={() => navigate('/studio/map')}
+          >
+            <MapPin className="h-3.5 w-3.5" />
+            Open Live Map
+          </Button>
+          <label className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#CBE6D4] px-4 py-2 text-xs font-bold text-[#111310] hover:bg-[#bdddca]">
+            <Upload className="h-3.5 w-3.5" />
+            {importing ? 'Importing...' : 'Import Research JSON'}
+            <input
+              type="file"
+              multiple
+              accept=".json"
+              className="hidden"
+              onChange={(e) => void handleJsonImport(e)}
+            />
+          </label>
+        </div>
       </div>
 
       {importMsg && (
