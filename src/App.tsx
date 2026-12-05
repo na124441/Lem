@@ -1,3 +1,4 @@
+import { Suspense, lazy } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import { AuthProvider } from '@/context/AuthContext';
 import { LemProvider } from '@/context/LemContext';
@@ -35,7 +36,11 @@ import { SurveyHistoryPage } from '@/pages/SurveyHistoryPage';
 import { SettingsPage } from '@/pages/SettingsPage';
 import { PublishQueuePage } from '@/pages/studio/PublishQueuePage';
 import { ProspectIntelligencePage } from '@/pages/studio/ProspectIntelligencePage';
-import { BusinessLocationMapPage } from '@/pages/studio/BusinessLocationMapPage';
+const BusinessLocationMapPage = lazy(() =>
+  import('@/pages/studio/BusinessLocationMapPage').then((m) => ({
+    default: m.BusinessLocationMapPage,
+  }))
+);
 
 function StudioRoutes() {
   return (
@@ -80,8 +85,21 @@ export function App() {
       <LemProvider>
         <BrowserRouter>
           <Routes>
-            {/* Full-screen Admin Business Location Map */}
-            <Route path="/studio/map" element={<BusinessLocationMapPage />} />
+            {/* Full-screen Business Location Map (lazy-loaded client chunk) */}
+            <Route
+              path="/studio/map"
+              element={
+                <Suspense
+                  fallback={
+                    <div className="flex h-screen items-center justify-center bg-[#09090B] text-xs text-zinc-400">
+                      Loading live map...
+                    </div>
+                  }
+                >
+                  <BusinessLocationMapPage />
+                </Suspense>
+              }
+            />
 
             {/* Internal BTNA Surveying Studio */}
             <Route path="/studio/*" element={<StudioRoutes />} />

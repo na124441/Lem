@@ -208,6 +208,7 @@ export function BusinessLocationMapPage() {
       center: KP2_CENTER,
       zoom: 13,
       zoomControl: false,
+      preferCanvas: true,
     });
 
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -259,10 +260,10 @@ export function BusinessLocationMapPage() {
         className: 'lem-custom-pin',
         html: `
           <div style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-50%);cursor:pointer;">
-            <div style="width:${isSelected ? 42 : 34}px;height:${isSelected ? 42 : 34}px;border-radius:9999px;background:${color};color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:${isSelected ? 12 : 10}px;border:${isSelected ? '3px solid #4ADE80' : '2px solid #18181B'};box-shadow:${isSelected ? '0 0 22px rgba(74,222,128,0.45), 0 6px 14px rgba(0,0,0,0.65)' : '0 4px 12px rgba(0,0,0,0.55)'};transition:all 150ms ease;">
+            <div style="width:${isSelected ? 42 : 34}px;height:${isSelected ? 42 : 34}px;border-radius:9999px;background:${color};color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:${isSelected ? 12 : 10}px;border:${isSelected ? '3px solid #4ADE80' : '2px solid #18181B'};${isSelected ? 'box-shadow:0 0 18px rgba(74,222,128,0.45);' : ''}">
               ${initials}
             </div>
-            <div style="margin-top:4px;display:inline-flex;align-items:center;gap:3px;padding:1px 7px;border-radius:9999px;background:${isSelected ? '#FFFFFF' : '#18181B'};color:${isSelected ? '#111113' : '#E4E4E7'};font-size:10px;font-weight:700;border:1px solid ${isSelected ? '#FFFFFF' : 'rgba(255,255,255,0.14)'};white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,0.45);">
+            <div style="margin-top:4px;display:inline-flex;align-items:center;gap:3px;padding:1px 7px;border-radius:9999px;background:${isSelected ? '#FFFFFF' : '#18181B'};color:${isSelected ? '#111113' : '#E4E4E7'};font-size:10px;font-weight:700;border:1px solid ${isSelected ? '#FFFFFF' : 'rgba(255,255,255,0.14)'};white-space:nowrap;">
               ${score}
             </div>
           </div>
