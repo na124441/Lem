@@ -34,6 +34,7 @@ import { ProblemsOpportunitiesPage } from '@/pages/ProblemsOpportunitiesPage';
 import { SurveyHistoryPage } from '@/pages/SurveyHistoryPage';
 import { SettingsPage } from '@/pages/SettingsPage';
 import { PublishQueuePage } from '@/pages/studio/PublishQueuePage';
+import { ProspectIntelligencePage } from '@/pages/studio/ProspectIntelligencePage';
 
 function StudioRoutes() {
   return (
@@ -53,6 +54,7 @@ function StudioRoutes() {
           element={<ProblemsOpportunitiesPage mode="opportunities" />}
         />
         <Route path="/publish" element={<PublishQueuePage />} />
+        <Route path="/intelligence" element={<ProspectIntelligencePage />} />
         <Route path="/history" element={<SurveyHistoryPage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="*" element={<Navigate to="/studio" replace />} />

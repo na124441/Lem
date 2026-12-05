@@ -58,14 +58,23 @@ export function SurveyWizardPage() {
         ? businesses.find((b) => b.id === businessIdParam)
         : undefined;
       if (active) {
-        setDraft(createEmptySurveyDraft(linkedBiz, businesses.length));
+        const initial = createEmptySurveyDraft(linkedBiz, businesses.length);
+        const pName = searchParams.get('prospectName');
+        if (!linkedBiz && pName) {
+          initial.businessName = pName;
+          initial.address = searchParams.get('prospectAddress') ?? '';
+          initial.locality = searchParams.get('prospectLocality') ?? initial.locality;
+          initial.contactNumber = searchParams.get('prospectPhone') ?? '';
+          initial.website = searchParams.get('prospectWebsite') ?? '';
+        }
+        setDraft(initial);
       }
     }
     void load();
     return () => {
       active = false;
     };
-  }, [draftId, businessIdParam, businesses]);
+  }, [draftId, businessIdParam, businesses, searchParams]);
 
   useEffect(() => {
     if (!draft) return;

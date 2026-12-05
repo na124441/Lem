@@ -12,11 +12,13 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Plus,
+  Radar,
   RefreshCw,
   Send,
   Settings,
   Sun,
 } from 'lucide-react';
+import { useAuth } from '@/context/AuthContext';
 import { useLem } from '@/context/LemContext';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Primitives';
@@ -28,6 +30,7 @@ const NAV_ITEMS = [
   { to: '/studio/problems', label: 'Problems', icon: AlertCircle },
   { to: '/studio/opportunities', label: 'Opportunities', icon: Lightbulb },
   { to: '/studio/publish', label: 'Publish Queue', icon: Send },
+  { to: '/studio/intelligence', label: 'Prospect Intel', icon: Radar, adminOnly: true },
   { to: '/studio/history', label: 'Survey History', icon: History },
   { to: '/studio/settings', label: 'Settings', icon: Settings },
   { to: '/', label: 'Public Marketplace', icon: Globe },
@@ -40,12 +43,14 @@ const ROUTE_TITLES: Record<string, string> = {
   '/studio/problems': 'Problems',
   '/studio/opportunities': 'Opportunities',
   '/studio/publish': 'Publish Queue',
+  '/studio/intelligence': 'Private Prospect Intel',
   '/studio/history': 'History & Drafts',
   '/studio/settings': 'Settings',
 };
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const [collapsed, setCollapsed] = useState(false);
+  const { profile } = useAuth();
   const { syncState, pendingSyncCount, isOnline, triggerSync, drafts, theme, toggleTheme } =
     useLem();
   const navigate = useNavigate();
@@ -149,7 +154,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
 
         <nav className="flex-1 space-y-1 p-2.5">
-          {NAV_ITEMS.map((item) => {
+          {NAV_ITEMS.filter(
+            (item) => !item.adminOnly || profile?.role === 'survey_admin'
+          ).map((item) => {
             const Icon = item.icon;
             return (
               <NavLink

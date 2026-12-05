@@ -1,0 +1,4267 @@
+{
+  "generated_at": "2026-12-05",
+  "total_verified_businesses": 100,
+  "total_candidate_problems": 400,
+  "by_problem_probability": [
+    {
+      "rank": 1,
+      "business_id": "LEM-PROS-010",
+      "business_name": "Jubilant Generics Limited (KP2 Unit)",
+      "locality": "Knowledge Park II",
+      "score": 0.82
+    },
+    {
+      "rank": 2,
+      "business_id": "LEM-PROS-026",
+      "business_name": "Clanbridge Living",
+      "locality": "Knowledge Park III",
+      "score": 0.82
+    },
+    {
+      "rank": 3,
+      "business_id": "LEM-PROS-027",
+      "business_name": "SNH Residency",
+      "locality": "Knowledge Park III",
+      "score": 0.82
+    },
+    {
+      "rank": 4,
+      "business_id": "LEM-PROS-028",
+      "business_name": "Annapurna Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.82
+    },
+    {
+      "rank": 5,
+      "business_id": "LEM-PROS-029",
+      "business_name": "Saraswati Niwas Group of Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.82
+    },
+    {
+      "rank": 6,
+      "business_id": "LEM-PROS-030",
+      "business_name": "Shiv Boys Hostel",
+      "locality": "Knowledge Park III",
+      "score": 0.82
+    },
+    {
+      "rank": 7,
+      "business_id": "LEM-PROS-031",
+      "business_name": "EzStays (Knowledge Park 2 & 3)",
+      "locality": "Knowledge Park II & III",
+      "score": 0.82
+    },
+    {
+      "rank": 8,
+      "business_id": "LEM-PROS-032",
+      "business_name": "Stanza Living (Chicago / Adelaide / Paris / Athens Houses)",
+      "locality": "Knowledge Park III",
+      "score": 0.82
+    },
+    {
+      "rank": 9,
+      "business_id": "LEM-PROS-066",
+      "business_name": "3I Tech Engineers",
+      "locality": "Ecotech III",
+      "score": 0.82
+    },
+    {
+      "rank": 10,
+      "business_id": "LEM-PROS-067",
+      "business_name": "Ecotech Instruments",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.82
+    },
+    {
+      "rank": 11,
+      "business_id": "LEM-PROS-068",
+      "business_name": "Ecotech Industries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.82
+    },
+    {
+      "rank": 12,
+      "business_id": "LEM-PROS-069",
+      "business_name": "Ecotech Machineries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.82
+    },
+    {
+      "rank": 13,
+      "business_id": "LEM-PROS-070",
+      "business_name": "EPACK Prefab",
+      "locality": "Ecotech I Extension",
+      "score": 0.82
+    },
+    {
+      "rank": 14,
+      "business_id": "LEM-PROS-073",
+      "business_name": "Delhi Plastic Works",
+      "locality": "Ecotech II & III",
+      "score": 0.82
+    },
+    {
+      "rank": 15,
+      "business_id": "LEM-PROS-077",
+      "business_name": "Authentic Designers",
+      "locality": "Ecotech XII",
+      "score": 0.82
+    },
+    {
+      "rank": 16,
+      "business_id": "LEM-PROS-078",
+      "business_name": "Vedanshi Industries (PEB)",
+      "locality": "Surajpur Site C",
+      "score": 0.82
+    },
+    {
+      "rank": 17,
+      "business_id": "LEM-PROS-080",
+      "business_name": "Inno Color & Compounds Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.82
+    },
+    {
+      "rank": 18,
+      "business_id": "LEM-PROS-081",
+      "business_name": "S.P. Wiretech India Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.82
+    },
+    {
+      "rank": 19,
+      "business_id": "LEM-PROS-082",
+      "business_name": "Swap India Mobility Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.82
+    },
+    {
+      "rank": 20,
+      "business_id": "LEM-PROS-095",
+      "business_name": "Precision Electronics Limited (PEL)",
+      "locality": "Sector 3",
+      "score": 0.82
+    },
+    {
+      "rank": 21,
+      "business_id": "LEM-PROS-097",
+      "business_name": "Vaishnu Engineers Pvt Ltd",
+      "locality": "Sector 2",
+      "score": 0.82
+    },
+    {
+      "rank": 22,
+      "business_id": "LEM-PROS-099",
+      "business_name": "Veekay Industries",
+      "locality": "Sector 6",
+      "score": 0.82
+    },
+    {
+      "rank": 23,
+      "business_id": "LEM-PROS-100",
+      "business_name": "DB Engineering Solutions LLP",
+      "locality": "Sector 6",
+      "score": 0.82
+    },
+    {
+      "rank": 24,
+      "business_id": "LEM-PROS-048",
+      "business_name": "Sarojini Stationery & Snack Shop",
+      "locality": "Knowledge Park III",
+      "score": 0.8
+    },
+    {
+      "rank": 25,
+      "business_id": "LEM-PROS-071",
+      "business_name": "Reliable Packaging (Unit 2)",
+      "locality": "Ecotech I Extension",
+      "score": 0.8
+    },
+    {
+      "rank": 26,
+      "business_id": "LEM-PROS-072",
+      "business_name": "Kesho Packaging Pvt. Ltd.",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.8
+    },
+    {
+      "rank": 27,
+      "business_id": "LEM-PROS-074",
+      "business_name": "Greno Packaging Industries",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.8
+    },
+    {
+      "rank": 28,
+      "business_id": "LEM-PROS-075",
+      "business_name": "Unipack Packaging Pvt. Ltd.",
+      "locality": "Ecotech III",
+      "score": 0.8
+    },
+    {
+      "rank": 29,
+      "business_id": "LEM-PROS-076",
+      "business_name": "The Packaging Solutions",
+      "locality": "Ecotech III / Udyog Kendra",
+      "score": 0.8
+    },
+    {
+      "rank": 30,
+      "business_id": "LEM-PROS-079",
+      "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.8
+    },
+    {
+      "rank": 31,
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.8
+    },
+    {
+      "rank": 32,
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "locality": "Sector 63",
+      "score": 0.8
+    },
+    {
+      "rank": 33,
+      "business_id": "LEM-PROS-085",
+      "business_name": "Pack Care India Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.8
+    },
+    {
+      "rank": 34,
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "locality": "Sector 63",
+      "score": 0.8
+    },
+    {
+      "rank": 35,
+      "business_id": "LEM-PROS-087",
+      "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.8
+    },
+    {
+      "rank": 36,
+      "business_id": "LEM-PROS-096",
+      "business_name": "Anand Packaging Pvt. Ltd.",
+      "locality": "Sector 3",
+      "score": 0.8
+    },
+    {
+      "rank": 37,
+      "business_id": "LEM-PROS-098",
+      "business_name": "Vandana Graphics Pvt. Ltd.",
+      "locality": "Sector 6",
+      "score": 0.8
+    },
+    {
+      "rank": 38,
+      "business_id": "LEM-PROS-001",
+      "business_name": "Ratan Medicos Pvt. Ltd.",
+      "locality": "Knowledge Park II",
+      "score": 0.78
+    },
+    {
+      "rank": 39,
+      "business_id": "LEM-PROS-002",
+      "business_name": "Natures Pharmacy & Clinic",
+      "locality": "Knowledge Park II",
+      "score": 0.78
+    },
+    {
+      "rank": 40,
+      "business_id": "LEM-PROS-018",
+      "business_name": "Kailash Hospital Greater Noida",
+      "locality": "Knowledge Park I",
+      "score": 0.78
+    },
+    {
+      "rank": 41,
+      "business_id": "LEM-PROS-019",
+      "business_name": "Cloudnine Hospital / Fertility Centre (KP1)",
+      "locality": "Knowledge Park I",
+      "score": 0.78
+    },
+    {
+      "rank": 42,
+      "business_id": "LEM-PROS-021",
+      "business_name": "Sharda Hospital",
+      "locality": "Knowledge Park III",
+      "score": 0.78
+    },
+    {
+      "rank": 43,
+      "business_id": "LEM-PROS-022",
+      "business_name": "Sharda Hospital's Blood Bank",
+      "locality": "Knowledge Park III",
+      "score": 0.78
+    },
+    {
+      "rank": 44,
+      "business_id": "LEM-PROS-023",
+      "business_name": "Dr Sandeep Nagar Clinic (Rheumatology)",
+      "locality": "Knowledge Park III",
+      "score": 0.78
+    },
+    {
+      "rank": 45,
+      "business_id": "LEM-PROS-024",
+      "business_name": "I.T.S. Dental Hospital & Research Centre",
+      "locality": "Knowledge Park III",
+      "score": 0.78
+    },
+    {
+      "rank": 46,
+      "business_id": "LEM-PROS-025",
+      "business_name": "Surya Hospital (Vedansh Medicare)",
+      "locality": "Knowledge Park III",
+      "score": 0.78
+    },
+    {
+      "rank": 47,
+      "business_id": "LEM-PROS-055",
+      "business_name": "BabyBloom Hospital (KP5)",
+      "locality": "Knowledge Park V",
+      "score": 0.78
+    },
+    {
+      "rank": 48,
+      "business_id": "LEM-PROS-057",
+      "business_name": "MANYACARE HealthCity",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.78
+    },
+    {
+      "rank": 49,
+      "business_id": "LEM-PROS-058",
+      "business_name": "360 Diagnostic & Health Services",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.78
+    },
+    {
+      "rank": 50,
+      "business_id": "LEM-PROS-059",
+      "business_name": "Dr Lal PathLabs (Omega II)",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.78
+    },
+    {
+      "rank": 51,
+      "business_id": "LEM-PROS-060",
+      "business_name": "Navin Hospital & Multispecialty Clinic",
+      "locality": "Alpha 2",
+      "score": 0.78
+    },
+    {
+      "rank": 52,
+      "business_id": "LEM-PROS-061",
+      "business_name": "City Medical Center (Alpha 1)",
+      "locality": "Alpha 1",
+      "score": 0.78
+    },
+    {
+      "rank": 53,
+      "business_id": "LEM-PROS-062",
+      "business_name": "Davaindia Generic Pharmacy (Beta 1)",
+      "locality": "Beta 1",
+      "score": 0.78
+    },
+    {
+      "rank": 54,
+      "business_id": "LEM-PROS-063",
+      "business_name": "Aashirwad Diagnostics (Jagat Farm)",
+      "locality": "Jagat Farm / Gamma 1",
+      "score": 0.78
+    },
+    {
+      "rank": 55,
+      "business_id": "LEM-PROS-088",
+      "business_name": "Candour Print Solutions",
+      "locality": "Sector 63",
+      "score": 0.78
+    },
+    {
+      "rank": 56,
+      "business_id": "LEM-PROS-089",
+      "business_name": "Redcliffe Labs (Sector 63 Lab & HQ)",
+      "locality": "Sector 63",
+      "score": 0.78
+    },
+    {
+      "rank": 57,
+      "business_id": "LEM-PROS-092",
+      "business_name": "House of Diagnostics (HOD Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.78
+    },
+    {
+      "rank": 58,
+      "business_id": "LEM-PROS-006",
+      "business_name": "Propenzyme Realty Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.72
+    },
+    {
+      "rank": 59,
+      "business_id": "LEM-PROS-007",
+      "business_name": "India Expo Centre & Mart (IEML)",
+      "locality": "Knowledge Park II",
+      "score": 0.72
+    },
+    {
+      "rank": 60,
+      "business_id": "LEM-PROS-008",
+      "business_name": "The Stellar Gymkhana",
+      "locality": "Knowledge Park II",
+      "score": 0.72
+    },
+    {
+      "rank": 61,
+      "business_id": "LEM-PROS-009",
+      "business_name": "ExpoInn Greater Noida",
+      "locality": "Knowledge Park II",
+      "score": 0.72
+    },
+    {
+      "rank": 62,
+      "business_id": "LEM-PROS-047",
+      "business_name": "Vision Spaces Coworking",
+      "locality": "Knowledge Park III",
+      "score": 0.72
+    },
+    {
+      "rank": 63,
+      "business_id": "LEM-PROS-049",
+      "business_name": "Sangvi Palace Hotel",
+      "locality": "Knowledge Park III",
+      "score": 0.72
+    },
+    {
+      "rank": 64,
+      "business_id": "LEM-PROS-050",
+      "business_name": "Ashira Inn",
+      "locality": "Knowledge Park III",
+      "score": 0.72
+    },
+    {
+      "rank": 65,
+      "business_id": "LEM-PROS-051",
+      "business_name": "Holiday Inn Express Greater Noida Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.72
+    },
+    {
+      "rank": 66,
+      "business_id": "LEM-PROS-052",
+      "business_name": "Globus IT Park",
+      "locality": "Knowledge Park III",
+      "score": 0.72
+    },
+    {
+      "rank": 67,
+      "business_id": "LEM-PROS-054",
+      "business_name": "Wipro Technologies (KP4 Campus)",
+      "locality": "Knowledge Park IV",
+      "score": 0.72
+    },
+    {
+      "rank": 68,
+      "business_id": "LEM-PROS-056",
+      "business_name": "Galactic City (KP5 Commercial IT Hub)",
+      "locality": "Knowledge Park V",
+      "score": 0.72
+    },
+    {
+      "rank": 69,
+      "business_id": "LEM-PROS-090",
+      "business_name": "HLL EMC-EMI Testing Lab",
+      "locality": "Sector 62",
+      "score": 0.72
+    },
+    {
+      "rank": 70,
+      "business_id": "LEM-PROS-091",
+      "business_name": "CPRI Regional Testing Laboratory",
+      "locality": "Sector 62",
+      "score": 0.72
+    },
+    {
+      "rank": 71,
+      "business_id": "LEM-PROS-094",
+      "business_name": "Technanosoft Technologies",
+      "locality": "Sector 62",
+      "score": 0.72
+    },
+    {
+      "rank": 72,
+      "business_id": "LEM-PROS-003",
+      "business_name": "Burger Singh (Knowledge Park 2)",
+      "locality": "Knowledge Park II",
+      "score": 0.7
+    },
+    {
+      "rank": 73,
+      "business_id": "LEM-PROS-004",
+      "business_name": "Burger King (Expo Plaza)",
+      "locality": "Knowledge Park II",
+      "score": 0.7
+    },
+    {
+      "rank": 74,
+      "business_id": "LEM-PROS-005",
+      "business_name": "ASUS Exclusive Store - Park Network Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.7
+    },
+    {
+      "rank": 75,
+      "business_id": "LEM-PROS-017",
+      "business_name": "Mother Dairy Kiosk (Near NIET Old Campus)",
+      "locality": "Knowledge Park II",
+      "score": 0.7
+    },
+    {
+      "rank": 76,
+      "business_id": "LEM-PROS-020",
+      "business_name": "Fusion By Stellar",
+      "locality": "Knowledge Park I / Tugalpur Border",
+      "score": 0.7
+    },
+    {
+      "rank": 77,
+      "business_id": "LEM-PROS-039",
+      "business_name": "Cafe Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 78,
+      "business_id": "LEM-PROS-040",
+      "business_name": "Cafe The Circle",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 79,
+      "business_id": "LEM-PROS-041",
+      "business_name": "Sovana By Trees and Treats",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 80,
+      "business_id": "LEM-PROS-042",
+      "business_name": "Saffron Restaurant (KP3)",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 81,
+      "business_id": "LEM-PROS-043",
+      "business_name": "Sagar Ratna (KP3 Campus Area)",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 82,
+      "business_id": "LEM-PROS-044",
+      "business_name": "Hungry Scholars",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 83,
+      "business_id": "LEM-PROS-045",
+      "business_name": "More Than Cafe (Sharda Campus)",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 84,
+      "business_id": "LEM-PROS-046",
+      "business_name": "Cafe Pride",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 85,
+      "business_id": "LEM-PROS-053",
+      "business_name": "Habitech Qube Crystal Mall",
+      "locality": "Knowledge Park III",
+      "score": 0.7
+    },
+    {
+      "rank": 86,
+      "business_id": "LEM-PROS-065",
+      "business_name": "Classic Restaurant (Gamma 2)",
+      "locality": "Gamma 2",
+      "score": 0.7
+    },
+    {
+      "rank": 87,
+      "business_id": "LEM-PROS-011",
+      "business_name": "NIET (Noida Institute of Engineering and Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.68
+    },
+    {
+      "rank": 88,
+      "business_id": "LEM-PROS-012",
+      "business_name": "GNIOT (Greater Noida Institute of Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.68
+    },
+    {
+      "rank": 89,
+      "business_id": "LEM-PROS-013",
+      "business_name": "Galgotias College of Engineering & Technology (GCET)",
+      "locality": "Knowledge Park II",
+      "score": 0.68
+    },
+    {
+      "rank": 90,
+      "business_id": "LEM-PROS-014",
+      "business_name": "BIMTECH (Birla Institute of Management Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.68
+    },
+    {
+      "rank": 91,
+      "business_id": "LEM-PROS-015",
+      "business_name": "IILM University (Greater Noida)",
+      "locality": "Knowledge Park II",
+      "score": 0.68
+    },
+    {
+      "rank": 92,
+      "business_id": "LEM-PROS-016",
+      "business_name": "Mangalmay Institute of Management & Technology",
+      "locality": "Knowledge Park II",
+      "score": 0.68
+    },
+    {
+      "rank": 93,
+      "business_id": "LEM-PROS-033",
+      "business_name": "Sharda University",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 94,
+      "business_id": "LEM-PROS-034",
+      "business_name": "G.L. Bajaj Institute of Technology & Management",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 95,
+      "business_id": "LEM-PROS-035",
+      "business_name": "IIMT Group of Colleges",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 96,
+      "business_id": "LEM-PROS-036",
+      "business_name": "United Institute of Management (UIM)",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 97,
+      "business_id": "LEM-PROS-037",
+      "business_name": "Dronacharya Group of Institutions",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 98,
+      "business_id": "LEM-PROS-038",
+      "business_name": "Global Music Institute",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 99,
+      "business_id": "LEM-PROS-064",
+      "business_name": "Solutions Academy (Beta 2)",
+      "locality": "Beta 2",
+      "score": 0.68
+    },
+    {
+      "rank": 100,
+      "business_id": "LEM-PROS-093",
+      "business_name": "Training Basket (Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.68
+    }
+  ],
+  "by_economic_value": [
+    {
+      "rank": 1,
+      "business_id": "LEM-PROS-066",
+      "business_name": "3I Tech Engineers",
+      "locality": "Ecotech III",
+      "score": 0.69
+    },
+    {
+      "rank": 2,
+      "business_id": "LEM-PROS-068",
+      "business_name": "Ecotech Industries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.67
+    },
+    {
+      "rank": 3,
+      "business_id": "LEM-PROS-067",
+      "business_name": "Ecotech Instruments",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.66
+    },
+    {
+      "rank": 4,
+      "business_id": "LEM-PROS-078",
+      "business_name": "Vedanshi Industries (PEB)",
+      "locality": "Surajpur Site C",
+      "score": 0.66
+    },
+    {
+      "rank": 5,
+      "business_id": "LEM-PROS-100",
+      "business_name": "DB Engineering Solutions LLP",
+      "locality": "Sector 6",
+      "score": 0.66
+    },
+    {
+      "rank": 6,
+      "business_id": "LEM-PROS-077",
+      "business_name": "Authentic Designers",
+      "locality": "Ecotech XII",
+      "score": 0.64
+    },
+    {
+      "rank": 7,
+      "business_id": "LEM-PROS-080",
+      "business_name": "Inno Color & Compounds Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.64
+    },
+    {
+      "rank": 8,
+      "business_id": "LEM-PROS-097",
+      "business_name": "Vaishnu Engineers Pvt Ltd",
+      "locality": "Sector 2",
+      "score": 0.64
+    },
+    {
+      "rank": 9,
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.63
+    },
+    {
+      "rank": 10,
+      "business_id": "LEM-PROS-073",
+      "business_name": "Delhi Plastic Works",
+      "locality": "Ecotech II & III",
+      "score": 0.62
+    },
+    {
+      "rank": 11,
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "locality": "Sector 63",
+      "score": 0.62
+    },
+    {
+      "rank": 12,
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "locality": "Sector 63",
+      "score": 0.62
+    },
+    {
+      "rank": 13,
+      "business_id": "LEM-PROS-099",
+      "business_name": "Veekay Industries",
+      "locality": "Sector 6",
+      "score": 0.62
+    },
+    {
+      "rank": 14,
+      "business_id": "LEM-PROS-071",
+      "business_name": "Reliable Packaging (Unit 2)",
+      "locality": "Ecotech I Extension",
+      "score": 0.6
+    },
+    {
+      "rank": 15,
+      "business_id": "LEM-PROS-072",
+      "business_name": "Kesho Packaging Pvt. Ltd.",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.6
+    },
+    {
+      "rank": 16,
+      "business_id": "LEM-PROS-082",
+      "business_name": "Swap India Mobility Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.6
+    },
+    {
+      "rank": 17,
+      "business_id": "LEM-PROS-085",
+      "business_name": "Pack Care India Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.6
+    },
+    {
+      "rank": 18,
+      "business_id": "LEM-PROS-098",
+      "business_name": "Vandana Graphics Pvt. Ltd.",
+      "locality": "Sector 6",
+      "score": 0.6
+    },
+    {
+      "rank": 19,
+      "business_id": "LEM-PROS-069",
+      "business_name": "Ecotech Machineries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.59
+    },
+    {
+      "rank": 20,
+      "business_id": "LEM-PROS-081",
+      "business_name": "S.P. Wiretech India Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.59
+    },
+    {
+      "rank": 21,
+      "business_id": "LEM-PROS-087",
+      "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.59
+    },
+    {
+      "rank": 22,
+      "business_id": "LEM-PROS-079",
+      "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.58
+    },
+    {
+      "rank": 23,
+      "business_id": "LEM-PROS-088",
+      "business_name": "Candour Print Solutions",
+      "locality": "Sector 63",
+      "score": 0.58
+    },
+    {
+      "rank": 24,
+      "business_id": "LEM-PROS-076",
+      "business_name": "The Packaging Solutions",
+      "locality": "Ecotech III / Udyog Kendra",
+      "score": 0.57
+    },
+    {
+      "rank": 25,
+      "business_id": "LEM-PROS-096",
+      "business_name": "Anand Packaging Pvt. Ltd.",
+      "locality": "Sector 3",
+      "score": 0.57
+    },
+    {
+      "rank": 26,
+      "business_id": "LEM-PROS-029",
+      "business_name": "Saraswati Niwas Group of Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.56
+    },
+    {
+      "rank": 27,
+      "business_id": "LEM-PROS-026",
+      "business_name": "Clanbridge Living",
+      "locality": "Knowledge Park III",
+      "score": 0.55
+    },
+    {
+      "rank": 28,
+      "business_id": "LEM-PROS-028",
+      "business_name": "Annapurna Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.55
+    },
+    {
+      "rank": 29,
+      "business_id": "LEM-PROS-075",
+      "business_name": "Unipack Packaging Pvt. Ltd.",
+      "locality": "Ecotech III",
+      "score": 0.55
+    },
+    {
+      "rank": 30,
+      "business_id": "LEM-PROS-074",
+      "business_name": "Greno Packaging Industries",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.54
+    },
+    {
+      "rank": 31,
+      "business_id": "LEM-PROS-006",
+      "business_name": "Propenzyme Realty Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.52
+    },
+    {
+      "rank": 32,
+      "business_id": "LEM-PROS-027",
+      "business_name": "SNH Residency",
+      "locality": "Knowledge Park III",
+      "score": 0.52
+    },
+    {
+      "rank": 33,
+      "business_id": "LEM-PROS-055",
+      "business_name": "BabyBloom Hospital (KP5)",
+      "locality": "Knowledge Park V",
+      "score": 0.52
+    },
+    {
+      "rank": 34,
+      "business_id": "LEM-PROS-057",
+      "business_name": "MANYACARE HealthCity",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.52
+    },
+    {
+      "rank": 35,
+      "business_id": "LEM-PROS-063",
+      "business_name": "Aashirwad Diagnostics (Jagat Farm)",
+      "locality": "Jagat Farm / Gamma 1",
+      "score": 0.52
+    },
+    {
+      "rank": 36,
+      "business_id": "LEM-PROS-025",
+      "business_name": "Surya Hospital (Vedansh Medicare)",
+      "locality": "Knowledge Park III",
+      "score": 0.5
+    },
+    {
+      "rank": 37,
+      "business_id": "LEM-PROS-047",
+      "business_name": "Vision Spaces Coworking",
+      "locality": "Knowledge Park III",
+      "score": 0.5
+    },
+    {
+      "rank": 38,
+      "business_id": "LEM-PROS-060",
+      "business_name": "Navin Hospital & Multispecialty Clinic",
+      "locality": "Alpha 2",
+      "score": 0.5
+    },
+    {
+      "rank": 39,
+      "business_id": "LEM-PROS-058",
+      "business_name": "360 Diagnostic & Health Services",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.49
+    },
+    {
+      "rank": 40,
+      "business_id": "LEM-PROS-001",
+      "business_name": "Ratan Medicos Pvt. Ltd.",
+      "locality": "Knowledge Park II",
+      "score": 0.48
+    },
+    {
+      "rank": 41,
+      "business_id": "LEM-PROS-031",
+      "business_name": "EzStays (Knowledge Park 2 & 3)",
+      "locality": "Knowledge Park II & III",
+      "score": 0.47
+    },
+    {
+      "rank": 42,
+      "business_id": "LEM-PROS-005",
+      "business_name": "ASUS Exclusive Store - Park Network Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.46
+    },
+    {
+      "rank": 43,
+      "business_id": "LEM-PROS-049",
+      "business_name": "Sangvi Palace Hotel",
+      "locality": "Knowledge Park III",
+      "score": 0.46
+    },
+    {
+      "rank": 44,
+      "business_id": "LEM-PROS-061",
+      "business_name": "City Medical Center (Alpha 1)",
+      "locality": "Alpha 1",
+      "score": 0.46
+    },
+    {
+      "rank": 45,
+      "business_id": "LEM-PROS-008",
+      "business_name": "The Stellar Gymkhana",
+      "locality": "Knowledge Park II",
+      "score": 0.44
+    },
+    {
+      "rank": 46,
+      "business_id": "LEM-PROS-052",
+      "business_name": "Globus IT Park",
+      "locality": "Knowledge Park III",
+      "score": 0.44
+    },
+    {
+      "rank": 47,
+      "business_id": "LEM-PROS-024",
+      "business_name": "I.T.S. Dental Hospital & Research Centre",
+      "locality": "Knowledge Park III",
+      "score": 0.43
+    },
+    {
+      "rank": 48,
+      "business_id": "LEM-PROS-030",
+      "business_name": "Shiv Boys Hostel",
+      "locality": "Knowledge Park III",
+      "score": 0.43
+    },
+    {
+      "rank": 49,
+      "business_id": "LEM-PROS-040",
+      "business_name": "Cafe The Circle",
+      "locality": "Knowledge Park III",
+      "score": 0.43
+    },
+    {
+      "rank": 50,
+      "business_id": "LEM-PROS-038",
+      "business_name": "Global Music Institute",
+      "locality": "Knowledge Park III",
+      "score": 0.42
+    },
+    {
+      "rank": 51,
+      "business_id": "LEM-PROS-041",
+      "business_name": "Sovana By Trees and Treats",
+      "locality": "Knowledge Park III",
+      "score": 0.42
+    },
+    {
+      "rank": 52,
+      "business_id": "LEM-PROS-002",
+      "business_name": "Natures Pharmacy & Clinic",
+      "locality": "Knowledge Park II",
+      "score": 0.41
+    },
+    {
+      "rank": 53,
+      "business_id": "LEM-PROS-023",
+      "business_name": "Dr Sandeep Nagar Clinic (Rheumatology)",
+      "locality": "Knowledge Park III",
+      "score": 0.41
+    },
+    {
+      "rank": 54,
+      "business_id": "LEM-PROS-050",
+      "business_name": "Ashira Inn",
+      "locality": "Knowledge Park III",
+      "score": 0.41
+    },
+    {
+      "rank": 55,
+      "business_id": "LEM-PROS-020",
+      "business_name": "Fusion By Stellar",
+      "locality": "Knowledge Park I / Tugalpur Border",
+      "score": 0.4
+    },
+    {
+      "rank": 56,
+      "business_id": "LEM-PROS-042",
+      "business_name": "Saffron Restaurant (KP3)",
+      "locality": "Knowledge Park III",
+      "score": 0.4
+    },
+    {
+      "rank": 57,
+      "business_id": "LEM-PROS-070",
+      "business_name": "EPACK Prefab",
+      "locality": "Ecotech I Extension",
+      "score": 0.38
+    },
+    {
+      "rank": 58,
+      "business_id": "LEM-PROS-009",
+      "business_name": "ExpoInn Greater Noida",
+      "locality": "Knowledge Park II",
+      "score": 0.37
+    },
+    {
+      "rank": 59,
+      "business_id": "LEM-PROS-056",
+      "business_name": "Galactic City (KP5 Commercial IT Hub)",
+      "locality": "Knowledge Park V",
+      "score": 0.37
+    },
+    {
+      "rank": 60,
+      "business_id": "LEM-PROS-065",
+      "business_name": "Classic Restaurant (Gamma 2)",
+      "locality": "Gamma 2",
+      "score": 0.37
+    },
+    {
+      "rank": 61,
+      "business_id": "LEM-PROS-039",
+      "business_name": "Cafe Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.36
+    },
+    {
+      "rank": 62,
+      "business_id": "LEM-PROS-064",
+      "business_name": "Solutions Academy (Beta 2)",
+      "locality": "Beta 2",
+      "score": 0.36
+    },
+    {
+      "rank": 63,
+      "business_id": "LEM-PROS-044",
+      "business_name": "Hungry Scholars",
+      "locality": "Knowledge Park III",
+      "score": 0.35
+    },
+    {
+      "rank": 64,
+      "business_id": "LEM-PROS-046",
+      "business_name": "Cafe Pride",
+      "locality": "Knowledge Park III",
+      "score": 0.35
+    },
+    {
+      "rank": 65,
+      "business_id": "LEM-PROS-093",
+      "business_name": "Training Basket (Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.35
+    },
+    {
+      "rank": 66,
+      "business_id": "LEM-PROS-053",
+      "business_name": "Habitech Qube Crystal Mall",
+      "locality": "Knowledge Park III",
+      "score": 0.34
+    },
+    {
+      "rank": 67,
+      "business_id": "LEM-PROS-007",
+      "business_name": "India Expo Centre & Mart (IEML)",
+      "locality": "Knowledge Park II",
+      "score": 0.33
+    },
+    {
+      "rank": 68,
+      "business_id": "LEM-PROS-016",
+      "business_name": "Mangalmay Institute of Management & Technology",
+      "locality": "Knowledge Park II",
+      "score": 0.33
+    },
+    {
+      "rank": 69,
+      "business_id": "LEM-PROS-018",
+      "business_name": "Kailash Hospital Greater Noida",
+      "locality": "Knowledge Park I",
+      "score": 0.33
+    },
+    {
+      "rank": 70,
+      "business_id": "LEM-PROS-045",
+      "business_name": "More Than Cafe (Sharda Campus)",
+      "locality": "Knowledge Park III",
+      "score": 0.32
+    },
+    {
+      "rank": 71,
+      "business_id": "LEM-PROS-062",
+      "business_name": "Davaindia Generic Pharmacy (Beta 1)",
+      "locality": "Beta 1",
+      "score": 0.3
+    },
+    {
+      "rank": 72,
+      "business_id": "LEM-PROS-011",
+      "business_name": "NIET (Noida Institute of Engineering and Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.29
+    },
+    {
+      "rank": 73,
+      "business_id": "LEM-PROS-012",
+      "business_name": "GNIOT (Greater Noida Institute of Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.29
+    },
+    {
+      "rank": 74,
+      "business_id": "LEM-PROS-095",
+      "business_name": "Precision Electronics Limited (PEL)",
+      "locality": "Sector 3",
+      "score": 0.29
+    },
+    {
+      "rank": 75,
+      "business_id": "LEM-PROS-048",
+      "business_name": "Sarojini Stationery & Snack Shop",
+      "locality": "Knowledge Park III",
+      "score": 0.28
+    },
+    {
+      "rank": 76,
+      "business_id": "LEM-PROS-036",
+      "business_name": "United Institute of Management (UIM)",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 77,
+      "business_id": "LEM-PROS-037",
+      "business_name": "Dronacharya Group of Institutions",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 78,
+      "business_id": "LEM-PROS-013",
+      "business_name": "Galgotias College of Engineering & Technology (GCET)",
+      "locality": "Knowledge Park II",
+      "score": 0.26
+    },
+    {
+      "rank": 79,
+      "business_id": "LEM-PROS-014",
+      "business_name": "BIMTECH (Birla Institute of Management Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.26
+    },
+    {
+      "rank": 80,
+      "business_id": "LEM-PROS-015",
+      "business_name": "IILM University (Greater Noida)",
+      "locality": "Knowledge Park II",
+      "score": 0.26
+    },
+    {
+      "rank": 81,
+      "business_id": "LEM-PROS-021",
+      "business_name": "Sharda Hospital",
+      "locality": "Knowledge Park III",
+      "score": 0.26
+    },
+    {
+      "rank": 82,
+      "business_id": "LEM-PROS-035",
+      "business_name": "IIMT Group of Colleges",
+      "locality": "Knowledge Park III",
+      "score": 0.26
+    },
+    {
+      "rank": 83,
+      "business_id": "LEM-PROS-022",
+      "business_name": "Sharda Hospital's Blood Bank",
+      "locality": "Knowledge Park III",
+      "score": 0.22
+    },
+    {
+      "rank": 84,
+      "business_id": "LEM-PROS-034",
+      "business_name": "G.L. Bajaj Institute of Technology & Management",
+      "locality": "Knowledge Park III",
+      "score": 0.22
+    },
+    {
+      "rank": 85,
+      "business_id": "LEM-PROS-043",
+      "business_name": "Sagar Ratna (KP3 Campus Area)",
+      "locality": "Knowledge Park III",
+      "score": 0.22
+    },
+    {
+      "rank": 86,
+      "business_id": "LEM-PROS-090",
+      "business_name": "HLL EMC-EMI Testing Lab",
+      "locality": "Sector 62",
+      "score": 0.22
+    },
+    {
+      "rank": 87,
+      "business_id": "LEM-PROS-092",
+      "business_name": "House of Diagnostics (HOD Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.22
+    },
+    {
+      "rank": 88,
+      "business_id": "LEM-PROS-010",
+      "business_name": "Jubilant Generics Limited (KP2 Unit)",
+      "locality": "Knowledge Park II",
+      "score": 0.21
+    },
+    {
+      "rank": 89,
+      "business_id": "LEM-PROS-019",
+      "business_name": "Cloudnine Hospital / Fertility Centre (KP1)",
+      "locality": "Knowledge Park I",
+      "score": 0.19
+    },
+    {
+      "rank": 90,
+      "business_id": "LEM-PROS-033",
+      "business_name": "Sharda University",
+      "locality": "Knowledge Park III",
+      "score": 0.19
+    },
+    {
+      "rank": 91,
+      "business_id": "LEM-PROS-059",
+      "business_name": "Dr Lal PathLabs (Omega II)",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.19
+    },
+    {
+      "rank": 92,
+      "business_id": "LEM-PROS-003",
+      "business_name": "Burger Singh (Knowledge Park 2)",
+      "locality": "Knowledge Park II",
+      "score": 0.18
+    },
+    {
+      "rank": 93,
+      "business_id": "LEM-PROS-094",
+      "business_name": "Technanosoft Technologies",
+      "locality": "Sector 62",
+      "score": 0.15
+    },
+    {
+      "rank": 94,
+      "business_id": "LEM-PROS-017",
+      "business_name": "Mother Dairy Kiosk (Near NIET Old Campus)",
+      "locality": "Knowledge Park II",
+      "score": 0.11
+    },
+    {
+      "rank": 95,
+      "business_id": "LEM-PROS-089",
+      "business_name": "Redcliffe Labs (Sector 63 Lab & HQ)",
+      "locality": "Sector 63",
+      "score": 0.11
+    },
+    {
+      "rank": 96,
+      "business_id": "LEM-PROS-091",
+      "business_name": "CPRI Regional Testing Laboratory",
+      "locality": "Sector 62",
+      "score": 0.11
+    },
+    {
+      "rank": 97,
+      "business_id": "LEM-PROS-032",
+      "business_name": "Stanza Living (Chicago / Adelaide / Paris / Athens Houses)",
+      "locality": "Knowledge Park III",
+      "score": 0.08
+    },
+    {
+      "rank": 98,
+      "business_id": "LEM-PROS-004",
+      "business_name": "Burger King (Expo Plaza)",
+      "locality": "Knowledge Park II",
+      "score": 0.07
+    },
+    {
+      "rank": 99,
+      "business_id": "LEM-PROS-051",
+      "business_name": "Holiday Inn Express Greater Noida Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.07
+    },
+    {
+      "rank": 100,
+      "business_id": "LEM-PROS-054",
+      "business_name": "Wipro Technologies (KP4 Campus)",
+      "locality": "Knowledge Park IV",
+      "score": 0.07
+    }
+  ],
+  "by_registration_probability": [
+    {
+      "rank": 1,
+      "business_id": "LEM-PROS-027",
+      "business_name": "SNH Residency",
+      "locality": "Knowledge Park III",
+      "score": 0.68
+    },
+    {
+      "rank": 2,
+      "business_id": "LEM-PROS-030",
+      "business_name": "Shiv Boys Hostel",
+      "locality": "Knowledge Park III",
+      "score": 0.65
+    },
+    {
+      "rank": 3,
+      "business_id": "LEM-PROS-026",
+      "business_name": "Clanbridge Living",
+      "locality": "Knowledge Park III",
+      "score": 0.63
+    },
+    {
+      "rank": 4,
+      "business_id": "LEM-PROS-028",
+      "business_name": "Annapurna Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.63
+    },
+    {
+      "rank": 5,
+      "business_id": "LEM-PROS-029",
+      "business_name": "Saraswati Niwas Group of Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.63
+    },
+    {
+      "rank": 6,
+      "business_id": "LEM-PROS-002",
+      "business_name": "Natures Pharmacy & Clinic",
+      "locality": "Knowledge Park II",
+      "score": 0.62
+    },
+    {
+      "rank": 7,
+      "business_id": "LEM-PROS-001",
+      "business_name": "Ratan Medicos Pvt. Ltd.",
+      "locality": "Knowledge Park II",
+      "score": 0.61
+    },
+    {
+      "rank": 8,
+      "business_id": "LEM-PROS-048",
+      "business_name": "Sarojini Stationery & Snack Shop",
+      "locality": "Knowledge Park III",
+      "score": 0.61
+    },
+    {
+      "rank": 9,
+      "business_id": "LEM-PROS-044",
+      "business_name": "Hungry Scholars",
+      "locality": "Knowledge Park III",
+      "score": 0.6
+    },
+    {
+      "rank": 10,
+      "business_id": "LEM-PROS-039",
+      "business_name": "Cafe Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.59
+    },
+    {
+      "rank": 11,
+      "business_id": "LEM-PROS-058",
+      "business_name": "360 Diagnostic & Health Services",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.59
+    },
+    {
+      "rank": 12,
+      "business_id": "LEM-PROS-063",
+      "business_name": "Aashirwad Diagnostics (Jagat Farm)",
+      "locality": "Jagat Farm / Gamma 1",
+      "score": 0.59
+    },
+    {
+      "rank": 13,
+      "business_id": "LEM-PROS-040",
+      "business_name": "Cafe The Circle",
+      "locality": "Knowledge Park III",
+      "score": 0.56
+    },
+    {
+      "rank": 14,
+      "business_id": "LEM-PROS-046",
+      "business_name": "Cafe Pride",
+      "locality": "Knowledge Park III",
+      "score": 0.56
+    },
+    {
+      "rank": 15,
+      "business_id": "LEM-PROS-061",
+      "business_name": "City Medical Center (Alpha 1)",
+      "locality": "Alpha 1",
+      "score": 0.56
+    },
+    {
+      "rank": 16,
+      "business_id": "LEM-PROS-064",
+      "business_name": "Solutions Academy (Beta 2)",
+      "locality": "Beta 2",
+      "score": 0.56
+    },
+    {
+      "rank": 17,
+      "business_id": "LEM-PROS-088",
+      "business_name": "Candour Print Solutions",
+      "locality": "Sector 63",
+      "score": 0.56
+    },
+    {
+      "rank": 18,
+      "business_id": "LEM-PROS-025",
+      "business_name": "Surya Hospital (Vedansh Medicare)",
+      "locality": "Knowledge Park III",
+      "score": 0.55
+    },
+    {
+      "rank": 19,
+      "business_id": "LEM-PROS-074",
+      "business_name": "Greno Packaging Industries",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.55
+    },
+    {
+      "rank": 20,
+      "business_id": "LEM-PROS-005",
+      "business_name": "ASUS Exclusive Store - Park Network Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.54
+    },
+    {
+      "rank": 21,
+      "business_id": "LEM-PROS-041",
+      "business_name": "Sovana By Trees and Treats",
+      "locality": "Knowledge Park III",
+      "score": 0.54
+    },
+    {
+      "rank": 22,
+      "business_id": "LEM-PROS-042",
+      "business_name": "Saffron Restaurant (KP3)",
+      "locality": "Knowledge Park III",
+      "score": 0.54
+    },
+    {
+      "rank": 23,
+      "business_id": "LEM-PROS-047",
+      "business_name": "Vision Spaces Coworking",
+      "locality": "Knowledge Park III",
+      "score": 0.54
+    },
+    {
+      "rank": 24,
+      "business_id": "LEM-PROS-055",
+      "business_name": "BabyBloom Hospital (KP5)",
+      "locality": "Knowledge Park V",
+      "score": 0.54
+    },
+    {
+      "rank": 25,
+      "business_id": "LEM-PROS-065",
+      "business_name": "Classic Restaurant (Gamma 2)",
+      "locality": "Gamma 2",
+      "score": 0.54
+    },
+    {
+      "rank": 26,
+      "business_id": "LEM-PROS-038",
+      "business_name": "Global Music Institute",
+      "locality": "Knowledge Park III",
+      "score": 0.53
+    },
+    {
+      "rank": 27,
+      "business_id": "LEM-PROS-045",
+      "business_name": "More Than Cafe (Sharda Campus)",
+      "locality": "Knowledge Park III",
+      "score": 0.53
+    },
+    {
+      "rank": 28,
+      "business_id": "LEM-PROS-006",
+      "business_name": "Propenzyme Realty Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.52
+    },
+    {
+      "rank": 29,
+      "business_id": "LEM-PROS-020",
+      "business_name": "Fusion By Stellar",
+      "locality": "Knowledge Park I / Tugalpur Border",
+      "score": 0.52
+    },
+    {
+      "rank": 30,
+      "business_id": "LEM-PROS-031",
+      "business_name": "EzStays (Knowledge Park 2 & 3)",
+      "locality": "Knowledge Park II & III",
+      "score": 0.52
+    },
+    {
+      "rank": 31,
+      "business_id": "LEM-PROS-050",
+      "business_name": "Ashira Inn",
+      "locality": "Knowledge Park III",
+      "score": 0.52
+    },
+    {
+      "rank": 32,
+      "business_id": "LEM-PROS-057",
+      "business_name": "MANYACARE HealthCity",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.52
+    },
+    {
+      "rank": 33,
+      "business_id": "LEM-PROS-069",
+      "business_name": "Ecotech Machineries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.52
+    },
+    {
+      "rank": 34,
+      "business_id": "LEM-PROS-093",
+      "business_name": "Training Basket (Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.52
+    },
+    {
+      "rank": 35,
+      "business_id": "LEM-PROS-049",
+      "business_name": "Sangvi Palace Hotel",
+      "locality": "Knowledge Park III",
+      "score": 0.51
+    },
+    {
+      "rank": 36,
+      "business_id": "LEM-PROS-072",
+      "business_name": "Kesho Packaging Pvt. Ltd.",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.51
+    },
+    {
+      "rank": 37,
+      "business_id": "LEM-PROS-075",
+      "business_name": "Unipack Packaging Pvt. Ltd.",
+      "locality": "Ecotech III",
+      "score": 0.51
+    },
+    {
+      "rank": 38,
+      "business_id": "LEM-PROS-076",
+      "business_name": "The Packaging Solutions",
+      "locality": "Ecotech III / Udyog Kendra",
+      "score": 0.51
+    },
+    {
+      "rank": 39,
+      "business_id": "LEM-PROS-023",
+      "business_name": "Dr Sandeep Nagar Clinic (Rheumatology)",
+      "locality": "Knowledge Park III",
+      "score": 0.5
+    },
+    {
+      "rank": 40,
+      "business_id": "LEM-PROS-073",
+      "business_name": "Delhi Plastic Works",
+      "locality": "Ecotech II & III",
+      "score": 0.5
+    },
+    {
+      "rank": 41,
+      "business_id": "LEM-PROS-077",
+      "business_name": "Authentic Designers",
+      "locality": "Ecotech XII",
+      "score": 0.5
+    },
+    {
+      "rank": 42,
+      "business_id": "LEM-PROS-096",
+      "business_name": "Anand Packaging Pvt. Ltd.",
+      "locality": "Sector 3",
+      "score": 0.5
+    },
+    {
+      "rank": 43,
+      "business_id": "LEM-PROS-067",
+      "business_name": "Ecotech Instruments",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.49
+    },
+    {
+      "rank": 44,
+      "business_id": "LEM-PROS-068",
+      "business_name": "Ecotech Industries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.49
+    },
+    {
+      "rank": 45,
+      "business_id": "LEM-PROS-071",
+      "business_name": "Reliable Packaging (Unit 2)",
+      "locality": "Ecotech I Extension",
+      "score": 0.49
+    },
+    {
+      "rank": 46,
+      "business_id": "LEM-PROS-078",
+      "business_name": "Vedanshi Industries (PEB)",
+      "locality": "Surajpur Site C",
+      "score": 0.49
+    },
+    {
+      "rank": 47,
+      "business_id": "LEM-PROS-079",
+      "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.49
+    },
+    {
+      "rank": 48,
+      "business_id": "LEM-PROS-082",
+      "business_name": "Swap India Mobility Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.49
+    },
+    {
+      "rank": 49,
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "locality": "Sector 63",
+      "score": 0.49
+    },
+    {
+      "rank": 50,
+      "business_id": "LEM-PROS-087",
+      "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.49
+    },
+    {
+      "rank": 51,
+      "business_id": "LEM-PROS-098",
+      "business_name": "Vandana Graphics Pvt. Ltd.",
+      "locality": "Sector 6",
+      "score": 0.49
+    },
+    {
+      "rank": 52,
+      "business_id": "LEM-PROS-062",
+      "business_name": "Davaindia Generic Pharmacy (Beta 1)",
+      "locality": "Beta 1",
+      "score": 0.48
+    },
+    {
+      "rank": 53,
+      "business_id": "LEM-PROS-066",
+      "business_name": "3I Tech Engineers",
+      "locality": "Ecotech III",
+      "score": 0.48
+    },
+    {
+      "rank": 54,
+      "business_id": "LEM-PROS-081",
+      "business_name": "S.P. Wiretech India Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.48
+    },
+    {
+      "rank": 55,
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.48
+    },
+    {
+      "rank": 56,
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "locality": "Sector 63",
+      "score": 0.48
+    },
+    {
+      "rank": 57,
+      "business_id": "LEM-PROS-085",
+      "business_name": "Pack Care India Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.48
+    },
+    {
+      "rank": 58,
+      "business_id": "LEM-PROS-099",
+      "business_name": "Veekay Industries",
+      "locality": "Sector 6",
+      "score": 0.48
+    },
+    {
+      "rank": 59,
+      "business_id": "LEM-PROS-100",
+      "business_name": "DB Engineering Solutions LLP",
+      "locality": "Sector 6",
+      "score": 0.48
+    },
+    {
+      "rank": 60,
+      "business_id": "LEM-PROS-017",
+      "business_name": "Mother Dairy Kiosk (Near NIET Old Campus)",
+      "locality": "Knowledge Park II",
+      "score": 0.47
+    },
+    {
+      "rank": 61,
+      "business_id": "LEM-PROS-080",
+      "business_name": "Inno Color & Compounds Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.46
+    },
+    {
+      "rank": 62,
+      "business_id": "LEM-PROS-097",
+      "business_name": "Vaishnu Engineers Pvt Ltd",
+      "locality": "Sector 2",
+      "score": 0.46
+    },
+    {
+      "rank": 63,
+      "business_id": "LEM-PROS-016",
+      "business_name": "Mangalmay Institute of Management & Technology",
+      "locality": "Knowledge Park II",
+      "score": 0.45
+    },
+    {
+      "rank": 64,
+      "business_id": "LEM-PROS-059",
+      "business_name": "Dr Lal PathLabs (Omega II)",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.45
+    },
+    {
+      "rank": 65,
+      "business_id": "LEM-PROS-060",
+      "business_name": "Navin Hospital & Multispecialty Clinic",
+      "locality": "Alpha 2",
+      "score": 0.45
+    },
+    {
+      "rank": 66,
+      "business_id": "LEM-PROS-094",
+      "business_name": "Technanosoft Technologies",
+      "locality": "Sector 62",
+      "score": 0.44
+    },
+    {
+      "rank": 67,
+      "business_id": "LEM-PROS-011",
+      "business_name": "NIET (Noida Institute of Engineering and Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.43
+    },
+    {
+      "rank": 68,
+      "business_id": "LEM-PROS-012",
+      "business_name": "GNIOT (Greater Noida Institute of Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.43
+    },
+    {
+      "rank": 69,
+      "business_id": "LEM-PROS-013",
+      "business_name": "Galgotias College of Engineering & Technology (GCET)",
+      "locality": "Knowledge Park II",
+      "score": 0.4
+    },
+    {
+      "rank": 70,
+      "business_id": "LEM-PROS-036",
+      "business_name": "United Institute of Management (UIM)",
+      "locality": "Knowledge Park III",
+      "score": 0.4
+    },
+    {
+      "rank": 71,
+      "business_id": "LEM-PROS-037",
+      "business_name": "Dronacharya Group of Institutions",
+      "locality": "Knowledge Park III",
+      "score": 0.4
+    },
+    {
+      "rank": 72,
+      "business_id": "LEM-PROS-052",
+      "business_name": "Globus IT Park",
+      "locality": "Knowledge Park III",
+      "score": 0.39
+    },
+    {
+      "rank": 73,
+      "business_id": "LEM-PROS-053",
+      "business_name": "Habitech Qube Crystal Mall",
+      "locality": "Knowledge Park III",
+      "score": 0.39
+    },
+    {
+      "rank": 74,
+      "business_id": "LEM-PROS-024",
+      "business_name": "I.T.S. Dental Hospital & Research Centre",
+      "locality": "Knowledge Park III",
+      "score": 0.38
+    },
+    {
+      "rank": 75,
+      "business_id": "LEM-PROS-034",
+      "business_name": "G.L. Bajaj Institute of Technology & Management",
+      "locality": "Knowledge Park III",
+      "score": 0.37
+    },
+    {
+      "rank": 76,
+      "business_id": "LEM-PROS-035",
+      "business_name": "IIMT Group of Colleges",
+      "locality": "Knowledge Park III",
+      "score": 0.37
+    },
+    {
+      "rank": 77,
+      "business_id": "LEM-PROS-008",
+      "business_name": "The Stellar Gymkhana",
+      "locality": "Knowledge Park II",
+      "score": 0.35
+    },
+    {
+      "rank": 78,
+      "business_id": "LEM-PROS-015",
+      "business_name": "IILM University (Greater Noida)",
+      "locality": "Knowledge Park II",
+      "score": 0.33
+    },
+    {
+      "rank": 79,
+      "business_id": "LEM-PROS-056",
+      "business_name": "Galactic City (KP5 Commercial IT Hub)",
+      "locality": "Knowledge Park V",
+      "score": 0.32
+    },
+    {
+      "rank": 80,
+      "business_id": "LEM-PROS-014",
+      "business_name": "BIMTECH (Birla Institute of Management Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.3
+    },
+    {
+      "rank": 81,
+      "business_id": "LEM-PROS-009",
+      "business_name": "ExpoInn Greater Noida",
+      "locality": "Knowledge Park II",
+      "score": 0.29
+    },
+    {
+      "rank": 82,
+      "business_id": "LEM-PROS-033",
+      "business_name": "Sharda University",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 83,
+      "business_id": "LEM-PROS-043",
+      "business_name": "Sagar Ratna (KP3 Campus Area)",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 84,
+      "business_id": "LEM-PROS-092",
+      "business_name": "House of Diagnostics (HOD Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.24
+    },
+    {
+      "rank": 85,
+      "business_id": "LEM-PROS-003",
+      "business_name": "Burger Singh (Knowledge Park 2)",
+      "locality": "Knowledge Park II",
+      "score": 0.23
+    },
+    {
+      "rank": 86,
+      "business_id": "LEM-PROS-018",
+      "business_name": "Kailash Hospital Greater Noida",
+      "locality": "Knowledge Park I",
+      "score": 0.21
+    },
+    {
+      "rank": 87,
+      "business_id": "LEM-PROS-022",
+      "business_name": "Sharda Hospital's Blood Bank",
+      "locality": "Knowledge Park III",
+      "score": 0.21
+    },
+    {
+      "rank": 88,
+      "business_id": "LEM-PROS-070",
+      "business_name": "EPACK Prefab",
+      "locality": "Ecotech I Extension",
+      "score": 0.2
+    },
+    {
+      "rank": 89,
+      "business_id": "LEM-PROS-007",
+      "business_name": "India Expo Centre & Mart (IEML)",
+      "locality": "Knowledge Park II",
+      "score": 0.19
+    },
+    {
+      "rank": 90,
+      "business_id": "LEM-PROS-019",
+      "business_name": "Cloudnine Hospital / Fertility Centre (KP1)",
+      "locality": "Knowledge Park I",
+      "score": 0.18
+    },
+    {
+      "rank": 91,
+      "business_id": "LEM-PROS-021",
+      "business_name": "Sharda Hospital",
+      "locality": "Knowledge Park III",
+      "score": 0.18
+    },
+    {
+      "rank": 92,
+      "business_id": "LEM-PROS-095",
+      "business_name": "Precision Electronics Limited (PEL)",
+      "locality": "Sector 3",
+      "score": 0.17
+    },
+    {
+      "rank": 93,
+      "business_id": "LEM-PROS-090",
+      "business_name": "HLL EMC-EMI Testing Lab",
+      "locality": "Sector 62",
+      "score": 0.16
+    },
+    {
+      "rank": 94,
+      "business_id": "LEM-PROS-010",
+      "business_name": "Jubilant Generics Limited (KP2 Unit)",
+      "locality": "Knowledge Park II",
+      "score": 0.13
+    },
+    {
+      "rank": 95,
+      "business_id": "LEM-PROS-032",
+      "business_name": "Stanza Living (Chicago / Adelaide / Paris / Athens Houses)",
+      "locality": "Knowledge Park III",
+      "score": 0.11
+    },
+    {
+      "rank": 96,
+      "business_id": "LEM-PROS-004",
+      "business_name": "Burger King (Expo Plaza)",
+      "locality": "Knowledge Park II",
+      "score": 0.1
+    },
+    {
+      "rank": 97,
+      "business_id": "LEM-PROS-051",
+      "business_name": "Holiday Inn Express Greater Noida Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.1
+    },
+    {
+      "rank": 98,
+      "business_id": "LEM-PROS-089",
+      "business_name": "Redcliffe Labs (Sector 63 Lab & HQ)",
+      "locality": "Sector 63",
+      "score": 0.1
+    },
+    {
+      "rank": 99,
+      "business_id": "LEM-PROS-091",
+      "business_name": "CPRI Regional Testing Laboratory",
+      "locality": "Sector 62",
+      "score": 0.1
+    },
+    {
+      "rank": 100,
+      "business_id": "LEM-PROS-054",
+      "business_name": "Wipro Technologies (KP4 Campus)",
+      "locality": "Knowledge Park IV",
+      "score": 0.06
+    }
+  ],
+  "by_paid_project_probability": [
+    {
+      "rank": 1,
+      "business_id": "LEM-PROS-066",
+      "business_name": "3I Tech Engineers",
+      "locality": "Ecotech III",
+      "score": 0.57
+    },
+    {
+      "rank": 2,
+      "business_id": "LEM-PROS-068",
+      "business_name": "Ecotech Industries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.56
+    },
+    {
+      "rank": 3,
+      "business_id": "LEM-PROS-067",
+      "business_name": "Ecotech Instruments",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.55
+    },
+    {
+      "rank": 4,
+      "business_id": "LEM-PROS-078",
+      "business_name": "Vedanshi Industries (PEB)",
+      "locality": "Surajpur Site C",
+      "score": 0.55
+    },
+    {
+      "rank": 5,
+      "business_id": "LEM-PROS-100",
+      "business_name": "DB Engineering Solutions LLP",
+      "locality": "Sector 6",
+      "score": 0.55
+    },
+    {
+      "rank": 6,
+      "business_id": "LEM-PROS-077",
+      "business_name": "Authentic Designers",
+      "locality": "Ecotech XII",
+      "score": 0.53
+    },
+    {
+      "rank": 7,
+      "business_id": "LEM-PROS-080",
+      "business_name": "Inno Color & Compounds Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.53
+    },
+    {
+      "rank": 8,
+      "business_id": "LEM-PROS-097",
+      "business_name": "Vaishnu Engineers Pvt Ltd",
+      "locality": "Sector 2",
+      "score": 0.53
+    },
+    {
+      "rank": 9,
+      "business_id": "LEM-PROS-073",
+      "business_name": "Delhi Plastic Works",
+      "locality": "Ecotech II & III",
+      "score": 0.52
+    },
+    {
+      "rank": 10,
+      "business_id": "LEM-PROS-099",
+      "business_name": "Veekay Industries",
+      "locality": "Sector 6",
+      "score": 0.52
+    },
+    {
+      "rank": 11,
+      "business_id": "LEM-PROS-082",
+      "business_name": "Swap India Mobility Pvt. Ltd.",
+      "locality": "Surajpur Site C",
+      "score": 0.51
+    },
+    {
+      "rank": 12,
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.5
+    },
+    {
+      "rank": 13,
+      "business_id": "LEM-PROS-069",
+      "business_name": "Ecotech Machineries",
+      "locality": "Ecotech Industrial Zone",
+      "score": 0.49
+    },
+    {
+      "rank": 14,
+      "business_id": "LEM-PROS-081",
+      "business_name": "S.P. Wiretech India Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.49
+    },
+    {
+      "rank": 15,
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "locality": "Sector 63",
+      "score": 0.49
+    },
+    {
+      "rank": 16,
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "locality": "Sector 63",
+      "score": 0.49
+    },
+    {
+      "rank": 17,
+      "business_id": "LEM-PROS-071",
+      "business_name": "Reliable Packaging (Unit 2)",
+      "locality": "Ecotech I Extension",
+      "score": 0.48
+    },
+    {
+      "rank": 18,
+      "business_id": "LEM-PROS-072",
+      "business_name": "Kesho Packaging Pvt. Ltd.",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.48
+    },
+    {
+      "rank": 19,
+      "business_id": "LEM-PROS-085",
+      "business_name": "Pack Care India Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.48
+    },
+    {
+      "rank": 20,
+      "business_id": "LEM-PROS-098",
+      "business_name": "Vandana Graphics Pvt. Ltd.",
+      "locality": "Sector 6",
+      "score": 0.48
+    },
+    {
+      "rank": 21,
+      "business_id": "LEM-PROS-079",
+      "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+      "locality": "Surajpur Site B",
+      "score": 0.47
+    },
+    {
+      "rank": 22,
+      "business_id": "LEM-PROS-087",
+      "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+      "locality": "Sector 63",
+      "score": 0.47
+    },
+    {
+      "rank": 23,
+      "business_id": "LEM-PROS-029",
+      "business_name": "Saraswati Niwas Group of Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.45
+    },
+    {
+      "rank": 24,
+      "business_id": "LEM-PROS-076",
+      "business_name": "The Packaging Solutions",
+      "locality": "Ecotech III / Udyog Kendra",
+      "score": 0.45
+    },
+    {
+      "rank": 25,
+      "business_id": "LEM-PROS-088",
+      "business_name": "Candour Print Solutions",
+      "locality": "Sector 63",
+      "score": 0.45
+    },
+    {
+      "rank": 26,
+      "business_id": "LEM-PROS-096",
+      "business_name": "Anand Packaging Pvt. Ltd.",
+      "locality": "Sector 3",
+      "score": 0.45
+    },
+    {
+      "rank": 27,
+      "business_id": "LEM-PROS-026",
+      "business_name": "Clanbridge Living",
+      "locality": "Knowledge Park III",
+      "score": 0.44
+    },
+    {
+      "rank": 28,
+      "business_id": "LEM-PROS-028",
+      "business_name": "Annapurna Hostels",
+      "locality": "Knowledge Park III",
+      "score": 0.44
+    },
+    {
+      "rank": 29,
+      "business_id": "LEM-PROS-075",
+      "business_name": "Unipack Packaging Pvt. Ltd.",
+      "locality": "Ecotech III",
+      "score": 0.44
+    },
+    {
+      "rank": 30,
+      "business_id": "LEM-PROS-006",
+      "business_name": "Propenzyme Realty Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.43
+    },
+    {
+      "rank": 31,
+      "business_id": "LEM-PROS-074",
+      "business_name": "Greno Packaging Industries",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "score": 0.43
+    },
+    {
+      "rank": 32,
+      "business_id": "LEM-PROS-027",
+      "business_name": "SNH Residency",
+      "locality": "Knowledge Park III",
+      "score": 0.42
+    },
+    {
+      "rank": 33,
+      "business_id": "LEM-PROS-047",
+      "business_name": "Vision Spaces Coworking",
+      "locality": "Knowledge Park III",
+      "score": 0.42
+    },
+    {
+      "rank": 34,
+      "business_id": "LEM-PROS-049",
+      "business_name": "Sangvi Palace Hotel",
+      "locality": "Knowledge Park III",
+      "score": 0.39
+    },
+    {
+      "rank": 35,
+      "business_id": "LEM-PROS-008",
+      "business_name": "The Stellar Gymkhana",
+      "locality": "Knowledge Park II",
+      "score": 0.38
+    },
+    {
+      "rank": 36,
+      "business_id": "LEM-PROS-031",
+      "business_name": "EzStays (Knowledge Park 2 & 3)",
+      "locality": "Knowledge Park II & III",
+      "score": 0.38
+    },
+    {
+      "rank": 37,
+      "business_id": "LEM-PROS-052",
+      "business_name": "Globus IT Park",
+      "locality": "Knowledge Park III",
+      "score": 0.38
+    },
+    {
+      "rank": 38,
+      "business_id": "LEM-PROS-055",
+      "business_name": "BabyBloom Hospital (KP5)",
+      "locality": "Knowledge Park V",
+      "score": 0.38
+    },
+    {
+      "rank": 39,
+      "business_id": "LEM-PROS-057",
+      "business_name": "MANYACARE HealthCity",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.38
+    },
+    {
+      "rank": 40,
+      "business_id": "LEM-PROS-063",
+      "business_name": "Aashirwad Diagnostics (Jagat Farm)",
+      "locality": "Jagat Farm / Gamma 1",
+      "score": 0.38
+    },
+    {
+      "rank": 41,
+      "business_id": "LEM-PROS-005",
+      "business_name": "ASUS Exclusive Store - Park Network Pvt Ltd",
+      "locality": "Knowledge Park II",
+      "score": 0.37
+    },
+    {
+      "rank": 42,
+      "business_id": "LEM-PROS-025",
+      "business_name": "Surya Hospital (Vedansh Medicare)",
+      "locality": "Knowledge Park III",
+      "score": 0.37
+    },
+    {
+      "rank": 43,
+      "business_id": "LEM-PROS-060",
+      "business_name": "Navin Hospital & Multispecialty Clinic",
+      "locality": "Alpha 2",
+      "score": 0.37
+    },
+    {
+      "rank": 44,
+      "business_id": "LEM-PROS-058",
+      "business_name": "360 Diagnostic & Health Services",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.36
+    },
+    {
+      "rank": 45,
+      "business_id": "LEM-PROS-001",
+      "business_name": "Ratan Medicos Pvt. Ltd.",
+      "locality": "Knowledge Park II",
+      "score": 0.35
+    },
+    {
+      "rank": 46,
+      "business_id": "LEM-PROS-050",
+      "business_name": "Ashira Inn",
+      "locality": "Knowledge Park III",
+      "score": 0.35
+    },
+    {
+      "rank": 47,
+      "business_id": "LEM-PROS-030",
+      "business_name": "Shiv Boys Hostel",
+      "locality": "Knowledge Park III",
+      "score": 0.34
+    },
+    {
+      "rank": 48,
+      "business_id": "LEM-PROS-038",
+      "business_name": "Global Music Institute",
+      "locality": "Knowledge Park III",
+      "score": 0.34
+    },
+    {
+      "rank": 49,
+      "business_id": "LEM-PROS-040",
+      "business_name": "Cafe The Circle",
+      "locality": "Knowledge Park III",
+      "score": 0.34
+    },
+    {
+      "rank": 50,
+      "business_id": "LEM-PROS-061",
+      "business_name": "City Medical Center (Alpha 1)",
+      "locality": "Alpha 1",
+      "score": 0.34
+    },
+    {
+      "rank": 51,
+      "business_id": "LEM-PROS-041",
+      "business_name": "Sovana By Trees and Treats",
+      "locality": "Knowledge Park III",
+      "score": 0.33
+    },
+    {
+      "rank": 52,
+      "business_id": "LEM-PROS-020",
+      "business_name": "Fusion By Stellar",
+      "locality": "Knowledge Park I / Tugalpur Border",
+      "score": 0.32
+    },
+    {
+      "rank": 53,
+      "business_id": "LEM-PROS-024",
+      "business_name": "I.T.S. Dental Hospital & Research Centre",
+      "locality": "Knowledge Park III",
+      "score": 0.32
+    },
+    {
+      "rank": 54,
+      "business_id": "LEM-PROS-009",
+      "business_name": "ExpoInn Greater Noida",
+      "locality": "Knowledge Park II",
+      "score": 0.31
+    },
+    {
+      "rank": 55,
+      "business_id": "LEM-PROS-042",
+      "business_name": "Saffron Restaurant (KP3)",
+      "locality": "Knowledge Park III",
+      "score": 0.31
+    },
+    {
+      "rank": 56,
+      "business_id": "LEM-PROS-056",
+      "business_name": "Galactic City (KP5 Commercial IT Hub)",
+      "locality": "Knowledge Park V",
+      "score": 0.31
+    },
+    {
+      "rank": 57,
+      "business_id": "LEM-PROS-002",
+      "business_name": "Natures Pharmacy & Clinic",
+      "locality": "Knowledge Park II",
+      "score": 0.3
+    },
+    {
+      "rank": 58,
+      "business_id": "LEM-PROS-023",
+      "business_name": "Dr Sandeep Nagar Clinic (Rheumatology)",
+      "locality": "Knowledge Park III",
+      "score": 0.3
+    },
+    {
+      "rank": 59,
+      "business_id": "LEM-PROS-064",
+      "business_name": "Solutions Academy (Beta 2)",
+      "locality": "Beta 2",
+      "score": 0.3
+    },
+    {
+      "rank": 60,
+      "business_id": "LEM-PROS-065",
+      "business_name": "Classic Restaurant (Gamma 2)",
+      "locality": "Gamma 2",
+      "score": 0.3
+    },
+    {
+      "rank": 61,
+      "business_id": "LEM-PROS-093",
+      "business_name": "Training Basket (Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.29
+    },
+    {
+      "rank": 62,
+      "business_id": "LEM-PROS-016",
+      "business_name": "Mangalmay Institute of Management & Technology",
+      "locality": "Knowledge Park II",
+      "score": 0.28
+    },
+    {
+      "rank": 63,
+      "business_id": "LEM-PROS-039",
+      "business_name": "Cafe Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.28
+    },
+    {
+      "rank": 64,
+      "business_id": "LEM-PROS-044",
+      "business_name": "Hungry Scholars",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 65,
+      "business_id": "LEM-PROS-046",
+      "business_name": "Cafe Pride",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 66,
+      "business_id": "LEM-PROS-053",
+      "business_name": "Habitech Qube Crystal Mall",
+      "locality": "Knowledge Park III",
+      "score": 0.27
+    },
+    {
+      "rank": 67,
+      "business_id": "LEM-PROS-045",
+      "business_name": "More Than Cafe (Sharda Campus)",
+      "locality": "Knowledge Park III",
+      "score": 0.25
+    },
+    {
+      "rank": 68,
+      "business_id": "LEM-PROS-012",
+      "business_name": "GNIOT (Greater Noida Institute of Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.24
+    },
+    {
+      "rank": 69,
+      "business_id": "LEM-PROS-036",
+      "business_name": "United Institute of Management (UIM)",
+      "locality": "Knowledge Park III",
+      "score": 0.22
+    },
+    {
+      "rank": 70,
+      "business_id": "LEM-PROS-037",
+      "business_name": "Dronacharya Group of Institutions",
+      "locality": "Knowledge Park III",
+      "score": 0.22
+    },
+    {
+      "rank": 71,
+      "business_id": "LEM-PROS-048",
+      "business_name": "Sarojini Stationery & Snack Shop",
+      "locality": "Knowledge Park III",
+      "score": 0.22
+    },
+    {
+      "rank": 72,
+      "business_id": "LEM-PROS-062",
+      "business_name": "Davaindia Generic Pharmacy (Beta 1)",
+      "locality": "Beta 1",
+      "score": 0.22
+    },
+    {
+      "rank": 73,
+      "business_id": "LEM-PROS-035",
+      "business_name": "IIMT Group of Colleges",
+      "locality": "Knowledge Park III",
+      "score": 0.21
+    },
+    {
+      "rank": 74,
+      "business_id": "LEM-PROS-090",
+      "business_name": "HLL EMC-EMI Testing Lab",
+      "locality": "Sector 62",
+      "score": 0.19
+    },
+    {
+      "rank": 75,
+      "business_id": "LEM-PROS-022",
+      "business_name": "Sharda Hospital's Blood Bank",
+      "locality": "Knowledge Park III",
+      "score": 0.17
+    },
+    {
+      "rank": 76,
+      "business_id": "LEM-PROS-043",
+      "business_name": "Sagar Ratna (KP3 Campus Area)",
+      "locality": "Knowledge Park III",
+      "score": 0.17
+    },
+    {
+      "rank": 77,
+      "business_id": "LEM-PROS-070",
+      "business_name": "EPACK Prefab",
+      "locality": "Ecotech I Extension",
+      "score": 0.17
+    },
+    {
+      "rank": 78,
+      "business_id": "LEM-PROS-092",
+      "business_name": "House of Diagnostics (HOD Sector 62)",
+      "locality": "Sector 62",
+      "score": 0.17
+    },
+    {
+      "rank": 79,
+      "business_id": "LEM-PROS-007",
+      "business_name": "India Expo Centre & Mart (IEML)",
+      "locality": "Knowledge Park II",
+      "score": 0.15
+    },
+    {
+      "rank": 80,
+      "business_id": "LEM-PROS-003",
+      "business_name": "Burger Singh (Knowledge Park 2)",
+      "locality": "Knowledge Park II",
+      "score": 0.14
+    },
+    {
+      "rank": 81,
+      "business_id": "LEM-PROS-018",
+      "business_name": "Kailash Hospital Greater Noida",
+      "locality": "Knowledge Park I",
+      "score": 0.14
+    },
+    {
+      "rank": 82,
+      "business_id": "LEM-PROS-019",
+      "business_name": "Cloudnine Hospital / Fertility Centre (KP1)",
+      "locality": "Knowledge Park I",
+      "score": 0.14
+    },
+    {
+      "rank": 83,
+      "business_id": "LEM-PROS-059",
+      "business_name": "Dr Lal PathLabs (Omega II)",
+      "locality": "Pari Chowk / Omega II",
+      "score": 0.14
+    },
+    {
+      "rank": 84,
+      "business_id": "LEM-PROS-095",
+      "business_name": "Precision Electronics Limited (PEL)",
+      "locality": "Sector 3",
+      "score": 0.14
+    },
+    {
+      "rank": 85,
+      "business_id": "LEM-PROS-011",
+      "business_name": "NIET (Noida Institute of Engineering and Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.13
+    },
+    {
+      "rank": 86,
+      "business_id": "LEM-PROS-094",
+      "business_name": "Technanosoft Technologies",
+      "locality": "Sector 62",
+      "score": 0.13
+    },
+    {
+      "rank": 87,
+      "business_id": "LEM-PROS-013",
+      "business_name": "Galgotias College of Engineering & Technology (GCET)",
+      "locality": "Knowledge Park II",
+      "score": 0.12
+    },
+    {
+      "rank": 88,
+      "business_id": "LEM-PROS-014",
+      "business_name": "BIMTECH (Birla Institute of Management Technology)",
+      "locality": "Knowledge Park II",
+      "score": 0.12
+    },
+    {
+      "rank": 89,
+      "business_id": "LEM-PROS-015",
+      "business_name": "IILM University (Greater Noida)",
+      "locality": "Knowledge Park II",
+      "score": 0.12
+    },
+    {
+      "rank": 90,
+      "business_id": "LEM-PROS-021",
+      "business_name": "Sharda Hospital",
+      "locality": "Knowledge Park III",
+      "score": 0.11
+    },
+    {
+      "rank": 91,
+      "business_id": "LEM-PROS-010",
+      "business_name": "Jubilant Generics Limited (KP2 Unit)",
+      "locality": "Knowledge Park II",
+      "score": 0.1
+    },
+    {
+      "rank": 92,
+      "business_id": "LEM-PROS-034",
+      "business_name": "G.L. Bajaj Institute of Technology & Management",
+      "locality": "Knowledge Park III",
+      "score": 0.1
+    },
+    {
+      "rank": 93,
+      "business_id": "LEM-PROS-033",
+      "business_name": "Sharda University",
+      "locality": "Knowledge Park III",
+      "score": 0.09
+    },
+    {
+      "rank": 94,
+      "business_id": "LEM-PROS-091",
+      "business_name": "CPRI Regional Testing Laboratory",
+      "locality": "Sector 62",
+      "score": 0.09
+    },
+    {
+      "rank": 95,
+      "business_id": "LEM-PROS-017",
+      "business_name": "Mother Dairy Kiosk (Near NIET Old Campus)",
+      "locality": "Knowledge Park II",
+      "score": 0.08
+    },
+    {
+      "rank": 96,
+      "business_id": "LEM-PROS-004",
+      "business_name": "Burger King (Expo Plaza)",
+      "locality": "Knowledge Park II",
+      "score": 0.06
+    },
+    {
+      "rank": 97,
+      "business_id": "LEM-PROS-089",
+      "business_name": "Redcliffe Labs (Sector 63 Lab & HQ)",
+      "locality": "Sector 63",
+      "score": 0.05
+    },
+    {
+      "rank": 98,
+      "business_id": "LEM-PROS-051",
+      "business_name": "Holiday Inn Express Greater Noida Knowledge Park",
+      "locality": "Knowledge Park III",
+      "score": 0.04
+    },
+    {
+      "rank": 99,
+      "business_id": "LEM-PROS-054",
+      "business_name": "Wipro Technologies (KP4 Campus)",
+      "locality": "Knowledge Park IV",
+      "score": 0.04
+    },
+    {
+      "rank": 100,
+      "business_id": "LEM-PROS-032",
+      "business_name": "Stanza Living (Chicago / Adelaide / Paris / Athens Houses)",
+      "locality": "Knowledge Park III",
+      "score": 0.03
+    }
+  ],
+  "founder_field_research_shortlist": [
+    {
+      "rank": 1,
+      "business_id": "LEM-PROS-027",
+      "business_name": "SNH Residency",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 81.1,
+      "prospect_priority_score": 76.34,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 2,
+      "business_id": "LEM-PROS-029",
+      "business_name": "Saraswati Niwas Group of Hostels",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 80.05,
+      "prospect_priority_score": 76.59,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 3,
+      "business_id": "LEM-PROS-028",
+      "business_name": "Annapurna Hostels",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 78.95,
+      "prospect_priority_score": 75.26,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 4,
+      "business_id": "LEM-PROS-026",
+      "business_name": "Clanbridge Living",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 78.7,
+      "prospect_priority_score": 75.06,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 5,
+      "business_id": "LEM-PROS-030",
+      "business_name": "Shiv Boys Hostel",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 78.6,
+      "prospect_priority_score": 73.99,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 6,
+      "business_id": "LEM-PROS-002",
+      "business_name": "Natures Pharmacy & Clinic",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 77.4,
+      "prospect_priority_score": 72.14,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 7,
+      "business_id": "LEM-PROS-047",
+      "business_name": "Vision Spaces Coworking",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 77.05,
+      "prospect_priority_score": 71.08,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 8,
+      "business_id": "LEM-PROS-001",
+      "business_name": "Ratan Medicos Pvt. Ltd.",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 76.95,
+      "prospect_priority_score": 72.16,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 9,
+      "business_id": "LEM-PROS-044",
+      "business_name": "Hungry Scholars",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 76.9,
+      "prospect_priority_score": 69.4,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 10,
+      "business_id": "LEM-PROS-039",
+      "business_name": "Cafe Knowledge Park",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 76.65,
+      "prospect_priority_score": 69.33,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 11,
+      "business_id": "LEM-PROS-006",
+      "business_name": "Propenzyme Realty Pvt Ltd",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 76.5,
+      "prospect_priority_score": 70.18,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 12,
+      "business_id": "LEM-PROS-048",
+      "business_name": "Sarojini Stationery & Snack Shop",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 76.5,
+      "prospect_priority_score": 71.53,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 13,
+      "business_id": "LEM-PROS-050",
+      "business_name": "Ashira Inn",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 75.85,
+      "prospect_priority_score": 69.9,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 14,
+      "business_id": "LEM-PROS-040",
+      "business_name": "Cafe The Circle",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 75.8,
+      "prospect_priority_score": 69.08,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 15,
+      "business_id": "LEM-PROS-046",
+      "business_name": "Cafe Pride",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 75.65,
+      "prospect_priority_score": 68.6,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 16,
+      "business_id": "LEM-PROS-025",
+      "business_name": "Surya Hospital (Vedansh Medicare)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 75.3,
+      "prospect_priority_score": 71.34,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 17,
+      "business_id": "LEM-PROS-049",
+      "business_name": "Sangvi Palace Hotel",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 75.05,
+      "prospect_priority_score": 69.5,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 18,
+      "business_id": "LEM-PROS-055",
+      "business_name": "BabyBloom Hospital (KP5)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park V",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 75,
+      "prospect_priority_score": 71.44,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 19,
+      "business_id": "LEM-PROS-005",
+      "business_name": "ASUS Exclusive Store - Park Network Pvt Ltd",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Retail & Local Marketplaces",
+      "founder_field_score": 74.85,
+      "prospect_priority_score": 68.98,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 20,
+      "business_id": "LEM-PROS-041",
+      "business_name": "Sovana By Trees and Treats",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 74.85,
+      "prospect_priority_score": 68.47,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 21,
+      "business_id": "LEM-PROS-042",
+      "business_name": "Saffron Restaurant (KP3)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 74.45,
+      "prospect_priority_score": 68.08,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 22,
+      "business_id": "LEM-PROS-038",
+      "business_name": "Global Music Institute",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Educational Institutions",
+      "founder_field_score": 74.25,
+      "prospect_priority_score": 67.29,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 23,
+      "business_id": "LEM-PROS-031",
+      "business_name": "EzStays (Knowledge Park 2 & 3)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II & III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 73.75,
+      "prospect_priority_score": 71.96,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 24,
+      "business_id": "LEM-PROS-020",
+      "business_name": "Fusion By Stellar",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park I / Tugalpur Border",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 73.65,
+      "prospect_priority_score": 67.78,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 25,
+      "business_id": "LEM-PROS-074",
+      "business_name": "Greno Packaging Industries",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 73.4,
+      "prospect_priority_score": 75.7,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 26,
+      "business_id": "LEM-PROS-067",
+      "business_name": "Ecotech Instruments",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech Industrial Zone",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 73.05,
+      "prospect_priority_score": 75.9,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 27,
+      "business_id": "LEM-PROS-068",
+      "business_name": "Ecotech Industries",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech Industrial Zone",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 73.05,
+      "prospect_priority_score": 76.13,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 28,
+      "business_id": "LEM-PROS-077",
+      "business_name": "Authentic Designers",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech XII",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 73,
+      "prospect_priority_score": 75.85,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 29,
+      "business_id": "LEM-PROS-045",
+      "business_name": "More Than Cafe (Sharda Campus)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 72.85,
+      "prospect_priority_score": 66.53,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 30,
+      "business_id": "LEM-PROS-066",
+      "business_name": "3I Tech Engineers",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech III",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 72.8,
+      "prospect_priority_score": 76.15,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 31,
+      "business_id": "LEM-PROS-078",
+      "business_name": "Vedanshi Industries (PEB)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Surajpur Site C",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 72.8,
+      "prospect_priority_score": 75.6,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 32,
+      "business_id": "LEM-PROS-073",
+      "business_name": "Delhi Plastic Works",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech II & III",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 72.7,
+      "prospect_priority_score": 75.3,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 33,
+      "business_id": "LEM-PROS-069",
+      "business_name": "Ecotech Machineries",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech Industrial Zone",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 72.65,
+      "prospect_priority_score": 74.83,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 34,
+      "business_id": "LEM-PROS-082",
+      "business_name": "Swap India Mobility Pvt. Ltd.",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Surajpur Site C",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 71.95,
+      "prospect_priority_score": 74.97,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 35,
+      "business_id": "LEM-PROS-023",
+      "business_name": "Dr Sandeep Nagar Clinic (Rheumatology)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 71.9,
+      "prospect_priority_score": 67.64,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 36,
+      "business_id": "LEM-PROS-072",
+      "business_name": "Kesho Packaging Pvt. Ltd.",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech II (Udyog Vihar)",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 71.8,
+      "prospect_priority_score": 75.1,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 37,
+      "business_id": "LEM-PROS-063",
+      "business_name": "Aashirwad Diagnostics (Jagat Farm)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Jagat Farm / Gamma 1",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 71.5,
+      "prospect_priority_score": 72.44,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 38,
+      "business_id": "LEM-PROS-080",
+      "business_name": "Inno Color & Compounds Pvt. Ltd.",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Surajpur Site C",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 71.5,
+      "prospect_priority_score": 74.85,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 39,
+      "business_id": "LEM-PROS-081",
+      "business_name": "S.P. Wiretech India Pvt. Ltd.",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Surajpur Site B",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 71.15,
+      "prospect_priority_score": 74.22,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 40,
+      "business_id": "LEM-PROS-058",
+      "business_name": "360 Diagnostic & Health Services",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Pari Chowk / Omega II",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 71.1,
+      "prospect_priority_score": 71.94,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 41,
+      "business_id": "LEM-PROS-075",
+      "business_name": "Unipack Packaging Pvt. Ltd.",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech III",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 71.1,
+      "prospect_priority_score": 74.15,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 42,
+      "business_id": "LEM-PROS-076",
+      "business_name": "The Packaging Solutions",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech III / Udyog Kendra",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 71,
+      "prospect_priority_score": 74.33,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 43,
+      "business_id": "LEM-PROS-071",
+      "business_name": "Reliable Packaging (Unit 2)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech I Extension",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 70.8,
+      "prospect_priority_score": 74.7,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 44,
+      "business_id": "LEM-PROS-079",
+      "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Surajpur Site B",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 70.6,
+      "prospect_priority_score": 74.2,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 45,
+      "business_id": "LEM-PROS-052",
+      "business_name": "Globus IT Park",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 70.35,
+      "prospect_priority_score": 66.9,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 46,
+      "business_id": "LEM-PROS-016",
+      "business_name": "Mangalmay Institute of Management & Technology",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Educational Institutions",
+      "founder_field_score": 69.9,
+      "prospect_priority_score": 64.91,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 47,
+      "business_id": "LEM-PROS-061",
+      "business_name": "City Medical Center (Alpha 1)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Alpha 1",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 69.9,
+      "prospect_priority_score": 71.01,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 48,
+      "business_id": "LEM-PROS-064",
+      "business_name": "Solutions Academy (Beta 2)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Beta 2",
+      "category": "Educational Institutions",
+      "founder_field_score": 69.35,
+      "prospect_priority_score": 67.24,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 49,
+      "business_id": "LEM-PROS-057",
+      "business_name": "MANYACARE HealthCity",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Pari Chowk / Omega II",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 69,
+      "prospect_priority_score": 71.14,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 50,
+      "business_id": "LEM-PROS-065",
+      "business_name": "Classic Restaurant (Gamma 2)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Gamma 2",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 68.95,
+      "prospect_priority_score": 67.65,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 51,
+      "business_id": "LEM-PROS-008",
+      "business_name": "The Stellar Gymkhana",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 68.6,
+      "prospect_priority_score": 65.4,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 52,
+      "business_id": "LEM-PROS-012",
+      "business_name": "GNIOT (Greater Noida Institute of Technology)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Educational Institutions",
+      "founder_field_score": 68.45,
+      "prospect_priority_score": 66.06,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 53,
+      "business_id": "LEM-PROS-017",
+      "business_name": "Mother Dairy Kiosk (Near NIET Old Campus)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 68.15,
+      "prospect_priority_score": 59.52,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 54,
+      "business_id": "LEM-PROS-024",
+      "business_name": "I.T.S. Dental Hospital & Research Centre",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 67.95,
+      "prospect_priority_score": 67.79,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 55,
+      "business_id": "LEM-PROS-088",
+      "business_name": "Candour Print Solutions",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Logistics, Warehousing & Distributors",
+      "founder_field_score": 67.85,
+      "prospect_priority_score": 74.37,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 56,
+      "business_id": "LEM-PROS-053",
+      "business_name": "Habitech Qube Crystal Mall",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Retail & Local Marketplaces",
+      "founder_field_score": 67.35,
+      "prospect_priority_score": 63.98,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 57,
+      "business_id": "LEM-PROS-100",
+      "business_name": "DB Engineering Solutions LLP",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 6",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 67.05,
+      "prospect_priority_score": 75.8,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 58,
+      "business_id": "LEM-PROS-036",
+      "business_name": "United Institute of Management (UIM)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Educational Institutions",
+      "founder_field_score": 66.8,
+      "prospect_priority_score": 63.06,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 59,
+      "business_id": "LEM-PROS-037",
+      "business_name": "Dronacharya Group of Institutions",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Educational Institutions",
+      "founder_field_score": 66.8,
+      "prospect_priority_score": 63.06,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 60,
+      "business_id": "LEM-PROS-099",
+      "business_name": "Veekay Industries",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 6",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 66.45,
+      "prospect_priority_score": 74.9,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 61,
+      "business_id": "LEM-PROS-011",
+      "business_name": "NIET (Noida Institute of Engineering and Technology)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Educational Institutions",
+      "founder_field_score": 66.3,
+      "prospect_priority_score": 65.19,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 62,
+      "business_id": "LEM-PROS-060",
+      "business_name": "Navin Hospital & Multispecialty Clinic",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Alpha 2",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 66.3,
+      "prospect_priority_score": 70.24,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 63,
+      "business_id": "LEM-PROS-097",
+      "business_name": "Vaishnu Engineers Pvt Ltd",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 2",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 66.25,
+      "prospect_priority_score": 75.05,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 64,
+      "business_id": "LEM-PROS-056",
+      "business_name": "Galactic City (KP5 Commercial IT Hub)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park V",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 66.05,
+      "prospect_priority_score": 63.75,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 65,
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.85,
+      "prospect_priority_score": 75.05,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 66,
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.55,
+      "prospect_priority_score": 75.15,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 67,
+      "business_id": "LEM-PROS-098",
+      "business_name": "Vandana Graphics Pvt. Ltd.",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 6",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.55,
+      "prospect_priority_score": 74.7,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 68,
+      "business_id": "LEM-PROS-096",
+      "business_name": "Anand Packaging Pvt. Ltd.",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 3",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.5,
+      "prospect_priority_score": 74.23,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 69,
+      "business_id": "LEM-PROS-035",
+      "business_name": "IIMT Group of Colleges",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Educational Institutions",
+      "founder_field_score": 65.4,
+      "prospect_priority_score": 62.99,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 70,
+      "business_id": "LEM-PROS-087",
+      "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.4,
+      "prospect_priority_score": 74.43,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 71,
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.35,
+      "prospect_priority_score": 74.85,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 72,
+      "business_id": "LEM-PROS-085",
+      "business_name": "Pack Care India Pvt. Ltd.",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Printing, Packaging & Stationery",
+      "founder_field_score": 65.05,
+      "prospect_priority_score": 74.5,
+      "LEM_suitability": "High"
+    },
+    {
+      "rank": 73,
+      "business_id": "LEM-PROS-009",
+      "business_name": "ExpoInn Greater Noida",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 64.8,
+      "prospect_priority_score": 62.75,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 74,
+      "business_id": "LEM-PROS-013",
+      "business_name": "Galgotias College of Engineering & Technology (GCET)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Educational Institutions",
+      "founder_field_score": 64.75,
+      "prospect_priority_score": 64.54,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 75,
+      "business_id": "LEM-PROS-062",
+      "business_name": "Davaindia Generic Pharmacy (Beta 1)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Beta 1",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 64.55,
+      "prospect_priority_score": 65.34,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 76,
+      "business_id": "LEM-PROS-034",
+      "business_name": "G.L. Bajaj Institute of Technology & Management",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Educational Institutions",
+      "founder_field_score": 63.2,
+      "prospect_priority_score": 61.89,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 77,
+      "business_id": "LEM-PROS-015",
+      "business_name": "IILM University (Greater Noida)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Educational Institutions",
+      "founder_field_score": 62.25,
+      "prospect_priority_score": 60.54,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 78,
+      "business_id": "LEM-PROS-093",
+      "business_name": "Training Basket (Sector 62)",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 62",
+      "category": "Educational Institutions",
+      "founder_field_score": 62.2,
+      "prospect_priority_score": 67.06,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 79,
+      "business_id": "LEM-PROS-059",
+      "business_name": "Dr Lal PathLabs (Omega II)",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Pari Chowk / Omega II",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 61.6,
+      "prospect_priority_score": 62.49,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 80,
+      "business_id": "LEM-PROS-043",
+      "business_name": "Sagar Ratna (KP3 Campus Area)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 61.2,
+      "prospect_priority_score": 59.2,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 81,
+      "business_id": "LEM-PROS-014",
+      "business_name": "BIMTECH (Birla Institute of Management Technology)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Educational Institutions",
+      "founder_field_score": 61,
+      "prospect_priority_score": 59.54,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 82,
+      "business_id": "LEM-PROS-003",
+      "business_name": "Burger Singh (Knowledge Park 2)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 59.4,
+      "prospect_priority_score": 57.93,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 83,
+      "business_id": "LEM-PROS-033",
+      "business_name": "Sharda University",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Educational Institutions",
+      "founder_field_score": 59.15,
+      "prospect_priority_score": 59.74,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 84,
+      "business_id": "LEM-PROS-022",
+      "business_name": "Sharda Hospital's Blood Bank",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 58.7,
+      "prospect_priority_score": 59.79,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 85,
+      "business_id": "LEM-PROS-018",
+      "business_name": "Kailash Hospital Greater Noida",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park I",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 58.1,
+      "prospect_priority_score": 61.49,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 86,
+      "business_id": "LEM-PROS-007",
+      "business_name": "India Expo Centre & Mart (IEML)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 57.9,
+      "prospect_priority_score": 60.68,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 87,
+      "business_id": "LEM-PROS-094",
+      "business_name": "Technanosoft Technologies",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 62",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 56.9,
+      "prospect_priority_score": 61.43,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 88,
+      "business_id": "LEM-PROS-019",
+      "business_name": "Cloudnine Hospital / Fertility Centre (KP1)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park I",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 56.85,
+      "prospect_priority_score": 58.49,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 89,
+      "business_id": "LEM-PROS-021",
+      "business_name": "Sharda Hospital",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 56.25,
+      "prospect_priority_score": 59.69,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 90,
+      "business_id": "LEM-PROS-010",
+      "business_name": "Jubilant Generics Limited (KP2 Unit)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 55.55,
+      "prospect_priority_score": 59.7,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 91,
+      "business_id": "LEM-PROS-070",
+      "business_name": "EPACK Prefab",
+      "tier": "Tier 2: Greater Noida",
+      "locality": "Ecotech I Extension",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 54.3,
+      "prospect_priority_score": 63.45,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 92,
+      "business_id": "LEM-PROS-032",
+      "business_name": "Stanza Living (Chicago / Adelaide / Paris / Athens Houses)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "Hostels & PG Operators",
+      "founder_field_score": 53.05,
+      "prospect_priority_score": 56.99,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 93,
+      "business_id": "LEM-PROS-004",
+      "business_name": "Burger King (Expo Plaza)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park II",
+      "category": "Restaurants & Food Services",
+      "founder_field_score": 52.7,
+      "prospect_priority_score": 53.58,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 94,
+      "business_id": "LEM-PROS-051",
+      "business_name": "Holiday Inn Express Greater Noida Knowledge Park",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park III",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 51.8,
+      "prospect_priority_score": 53.5,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 95,
+      "business_id": "LEM-PROS-054",
+      "business_name": "Wipro Technologies (KP4 Campus)",
+      "tier": "Tier 1: Knowledge Park",
+      "locality": "Knowledge Park IV",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 50.55,
+      "prospect_priority_score": 52.5,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 96,
+      "business_id": "LEM-PROS-092",
+      "business_name": "House of Diagnostics (HOD Sector 62)",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 62",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 49.45,
+      "prospect_priority_score": 60.29,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 97,
+      "business_id": "LEM-PROS-095",
+      "business_name": "Precision Electronics Limited (PEL)",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 3",
+      "category": "Manufacturing & Industrial Suppliers",
+      "founder_field_score": 47.05,
+      "prospect_priority_score": 61.58,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 98,
+      "business_id": "LEM-PROS-090",
+      "business_name": "HLL EMC-EMI Testing Lab",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 62",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 46.85,
+      "prospect_priority_score": 58.03,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 99,
+      "business_id": "LEM-PROS-091",
+      "business_name": "CPRI Regional Testing Laboratory",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 62",
+      "category": "IT, Professional & Commercial Venues",
+      "founder_field_score": 42.45,
+      "prospect_priority_score": 54.08,
+      "LEM_suitability": "Medium"
+    },
+    {
+      "rank": 100,
+      "business_id": "LEM-PROS-089",
+      "business_name": "Redcliffe Labs (Sector 63 Lab & HQ)",
+      "tier": "Tier 3: Noida",
+      "locality": "Sector 63",
+      "category": "Clinics & Healthcare Providers",
+      "founder_field_score": 42.05,
+      "prospect_priority_score": 55.09,
+      "LEM_suitability": "Medium"
+    }
+  ],
+  "top_25_highest_value_opportunities": [
+    {
+      "rank": 1,
+      "candidate_problem_id": "LEM-PROS-066-P1",
+      "business_id": "LEM-PROS-066",
+      "business_name": "3I Tech Engineers",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.66,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.45
+    },
+    {
+      "rank": 2,
+      "candidate_problem_id": "LEM-PROS-068-P1",
+      "business_id": "LEM-PROS-068",
+      "business_name": "Ecotech Industries",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.64,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.44
+    },
+    {
+      "rank": 3,
+      "candidate_problem_id": "LEM-PROS-083-P1",
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.6,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.43
+    },
+    {
+      "rank": 4,
+      "candidate_problem_id": "LEM-PROS-067-P1",
+      "business_id": "LEM-PROS-067",
+      "business_name": "Ecotech Instruments",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.62,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.43
+    },
+    {
+      "rank": 5,
+      "candidate_problem_id": "LEM-PROS-078-P1",
+      "business_id": "LEM-PROS-078",
+      "business_name": "Vedanshi Industries (PEB)",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.62,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.43
+    },
+    {
+      "rank": 6,
+      "candidate_problem_id": "LEM-PROS-100-P1",
+      "business_id": "LEM-PROS-100",
+      "business_name": "DB Engineering Solutions LLP",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.62,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.43
+    },
+    {
+      "rank": 7,
+      "candidate_problem_id": "LEM-PROS-084-P1",
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.59,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.42
+    },
+    {
+      "rank": 8,
+      "candidate_problem_id": "LEM-PROS-086-P1",
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.59,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.42
+    },
+    {
+      "rank": 9,
+      "candidate_problem_id": "LEM-PROS-077-P1",
+      "business_id": "LEM-PROS-077",
+      "business_name": "Authentic Designers",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.61,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.42
+    },
+    {
+      "rank": 10,
+      "candidate_problem_id": "LEM-PROS-080-P1",
+      "business_id": "LEM-PROS-080",
+      "business_name": "Inno Color & Compounds Pvt. Ltd.",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.61,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.42
+    },
+    {
+      "rank": 11,
+      "candidate_problem_id": "LEM-PROS-097-P1",
+      "business_id": "LEM-PROS-097",
+      "business_name": "Vaishnu Engineers Pvt Ltd",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.61,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.42
+    },
+    {
+      "rank": 12,
+      "candidate_problem_id": "LEM-PROS-071-P1",
+      "business_id": "LEM-PROS-071",
+      "business_name": "Reliable Packaging (Unit 2)",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.41
+    },
+    {
+      "rank": 13,
+      "candidate_problem_id": "LEM-PROS-072-P1",
+      "business_id": "LEM-PROS-072",
+      "business_name": "Kesho Packaging Pvt. Ltd.",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.41
+    },
+    {
+      "rank": 14,
+      "candidate_problem_id": "LEM-PROS-085-P1",
+      "business_id": "LEM-PROS-085",
+      "business_name": "Pack Care India Pvt. Ltd.",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.41
+    },
+    {
+      "rank": 15,
+      "candidate_problem_id": "LEM-PROS-098-P1",
+      "business_id": "LEM-PROS-098",
+      "business_name": "Vandana Graphics Pvt. Ltd.",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.41
+    },
+    {
+      "rank": 16,
+      "candidate_problem_id": "LEM-PROS-073-P1",
+      "business_id": "LEM-PROS-073",
+      "business_name": "Delhi Plastic Works",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.59,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.41
+    },
+    {
+      "rank": 17,
+      "candidate_problem_id": "LEM-PROS-099-P1",
+      "business_id": "LEM-PROS-099",
+      "business_name": "Veekay Industries",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.59,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.41
+    },
+    {
+      "rank": 18,
+      "candidate_problem_id": "LEM-PROS-083-P2",
+      "business_id": "LEM-PROS-083",
+      "business_name": "Printvell Printers Pvt. Ltd.",
+      "problem_class": "OP-SW",
+      "problem_title": "Box/Carton Die-Line & Paper GSM Raw Material Costing",
+      "proposed_engineering_solution": "Corrugated/carton sheet-yield & paper-rate calculator + quote generator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.73,
+      "p_willing_to_pay": 0.58,
+      "p_lem_feasible": 0.88,
+      "expected_value_index": 0.4
+    },
+    {
+      "rank": 19,
+      "candidate_problem_id": "LEM-PROS-079-P1",
+      "business_id": "LEM-PROS-079",
+      "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.56,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.4
+    },
+    {
+      "rank": 20,
+      "candidate_problem_id": "LEM-PROS-087-P1",
+      "business_id": "LEM-PROS-087",
+      "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.56,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.4
+    },
+    {
+      "rank": 21,
+      "candidate_problem_id": "LEM-PROS-082-P1",
+      "business_id": "LEM-PROS-082",
+      "business_name": "Swap India Mobility Pvt. Ltd.",
+      "problem_class": "OP-SW",
+      "problem_title": "Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility",
+      "proposed_engineering_solution": "Custom job-card WIP tracker & Bill-of-Materials (BOM) margin dashboard linked to Tally",
+      "solution_complexity": "Medium",
+      "p_problem_exists": 0.75,
+      "p_willing_to_pay": 0.58,
+      "p_lem_feasible": 0.82,
+      "expected_value_index": 0.4
+    },
+    {
+      "rank": 22,
+      "candidate_problem_id": "LEM-PROS-084-P2",
+      "business_id": "LEM-PROS-084",
+      "business_name": "Nakoda Print & Pack",
+      "problem_class": "OP-SW",
+      "problem_title": "Box/Carton Die-Line & Paper GSM Raw Material Costing",
+      "proposed_engineering_solution": "Corrugated/carton sheet-yield & paper-rate calculator + quote generator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.73,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.88,
+      "expected_value_index": 0.4
+    },
+    {
+      "rank": 23,
+      "candidate_problem_id": "LEM-PROS-086-P2",
+      "business_id": "LEM-PROS-086",
+      "business_name": "US Printographics",
+      "problem_class": "OP-SW",
+      "problem_title": "Box/Carton Die-Line & Paper GSM Raw Material Costing",
+      "proposed_engineering_solution": "Corrugated/carton sheet-yield & paper-rate calculator + quote generator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.73,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.88,
+      "expected_value_index": 0.4
+    },
+    {
+      "rank": 24,
+      "candidate_problem_id": "LEM-PROS-029-P1",
+      "business_id": "LEM-PROS-029",
+      "business_name": "Saraswati Niwas Group of Hostels",
+      "problem_class": "OP-SW",
+      "problem_title": "Monthly Rent, Sub-Meter Electricity & Dues Reconciliation",
+      "proposed_engineering_solution": "Tenant rent ledger + room sub-meter billing calculator + automated UPI/WhatsApp payment reminders",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.85,
+      "p_willing_to_pay": 0.57,
+      "p_lem_feasible": 0.9,
+      "expected_value_index": 0.39
+    },
+    {
+      "rank": 25,
+      "candidate_problem_id": "LEM-PROS-076-P1",
+      "business_id": "LEM-PROS-076",
+      "business_name": "The Packaging Solutions",
+      "problem_class": "AUTO",
+      "problem_title": "Customer File Intake, Page/Spec Estimation & Queue Tracking",
+      "proposed_engineering_solution": "Self-service web upload / artwork spec intake + automated print job queue & cost estimator",
+      "solution_complexity": "Low",
+      "p_problem_exists": 0.77,
+      "p_willing_to_pay": 0.54,
+      "p_lem_feasible": 0.92,
+      "expected_value_index": 0.39
+    }
+  ]
+}
