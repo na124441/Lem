@@ -97,6 +97,7 @@ export function BusinessLocationMapPage() {
   const [sortBy, setSortBy] = useState<'founder' | 'priority' | 'nearest'>('founder');
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
+  const [mobileTab, setMobileTab] = useState<'map' | 'list'>('map');
   const [selected, setSelected] = useState<MapBusiness | null>(null);
 
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
@@ -280,6 +281,16 @@ export function BusinessLocationMapPage() {
     });
   }, [filtered, selected, colorMap]);
 
+  // Recalculate Leaflet size when switching mobile tabs
+  useEffect(() => {
+    if (mobileTab === 'map') {
+      const timer = setTimeout(() => {
+        mapRef.current?.invalidateSize();
+      }, 60);
+      return () => clearTimeout(timer);
+    }
+  }, [mobileTab]);
+
   // Draw glowing mint connector line & pan map on selection
   useEffect(() => {
     const map = mapRef.current;
@@ -313,12 +324,57 @@ export function BusinessLocationMapPage() {
     : null;
 
   return (
-    <div className="h-screen w-full bg-[#09090B] text-zinc-100 md:p-3">
+    <div className="h-[100dvh] w-full bg-[#09090B] text-zinc-100 md:h-screen md:p-3">
       <div className="flex h-full w-full flex-col overflow-hidden bg-[#121214] md:flex-row md:rounded-[28px] md:border md:border-white/10 md:shadow-2xl">
+        {/* Mobile-only Top Header with Map / List Toggle */}
+        <div className="flex items-center justify-between border-b border-white/10 bg-[#141416] px-3 py-2.5 md:hidden">
+          <button
+            type="button"
+            onClick={() => navigate(isAdmin ? '/studio/intelligence' : '/gigs')}
+            className="rounded-full p-1.5 text-zinc-400 hover:bg-white/10 hover:text-white"
+            aria-label="Back"
+          >
+            <ArrowLeft className="h-4 w-4" />
+          </button>
+
+          <div className="inline-flex rounded-full border border-white/10 bg-[#1B1B1E] p-0.5 text-[11px] font-bold">
+            <button
+              type="button"
+              onClick={() => setMobileTab('map')}
+              className={`rounded-full px-3.5 py-1 transition-colors ${
+                mobileTab === 'map'
+                  ? 'bg-[#4ADE80] text-[#111]'
+                  : 'text-zinc-400 hover:text-white'
+              }`}
+            >
+              Map
+            </button>
+            <button
+              type="button"
+              onClick={() => setMobileTab('list')}
+              className={`rounded-full px-3.5 py-1 transition-colors ${
+                mobileTab === 'list'
+                  ? 'bg-[#4ADE80] text-[#111]'
+                  : 'text-zinc-400 hover:text-white'
+              }`}
+            >
+              List ({filtered.length})
+            </button>
+          </div>
+
+          <div className="flex h-7 w-7 items-center justify-center rounded-xl bg-white p-1">
+            <img src="/favicon.svg" alt="LEM" className="h-full w-full rounded" />
+          </div>
+        </div>
+
         {/* Left Sidebar (outletbuddy style) */}
-        <aside className="flex h-[48vh] w-full flex-col border-b border-white/10 bg-[#141416] md:h-full md:w-[370px] md:border-r md:border-b-0">
-          {/* Top Bar */}
-          <div className="relative flex items-center justify-between px-4 py-3.5">
+        <aside
+          className={`${
+            mobileTab === 'list' ? 'flex flex-1' : 'hidden'
+          } w-full flex-col border-b border-white/10 bg-[#141416] md:flex md:h-full md:w-[370px] md:flex-none md:border-r md:border-b-0`}
+        >
+          {/* Desktop Top Bar */}
+          <div className="relative hidden items-center justify-between px-4 py-3.5 md:flex">
             <button
               type="button"
               onClick={() => navigate(isAdmin ? '/studio/intelligence' : '/gigs')}
@@ -511,7 +567,10 @@ export function BusinessLocationMapPage() {
                       itemRefs.current[b.business_id] = el;
                     }}
                     type="button"
-                    onClick={() => setSelected(b)}
+                    onClick={() => {
+                      setSelected(b);
+                      setMobileTab('map');
+                    }}
                     className={`flex w-full items-center justify-between gap-3 rounded-2xl border p-3 text-left transition-all ${
                       active
                         ? 'border-[#4ADE80] bg-[#19231C] shadow-[0_0_0_1px_rgba(74,222,128,0.2)]'
@@ -559,7 +618,11 @@ export function BusinessLocationMapPage() {
         </aside>
 
         {/* Right Live Map */}
-        <main className="relative flex-1 bg-[#111113]">
+        <main
+          className={`${
+            mobileTab === 'map' ? 'relative flex-1' : 'hidden'
+          } bg-[#111113] md:relative md:block md:flex-1`}
+        >
           <div ref={mapContainerRef} className="h-full w-full" />
 
           {/* Floating Top HUD */}
