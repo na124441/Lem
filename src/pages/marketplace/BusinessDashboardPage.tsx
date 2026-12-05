@@ -23,7 +23,7 @@ import {
 
 export function BusinessDashboardPage() {
   const navigate = useNavigate();
-  const { profile, memberships, refreshProfile } = useAuth();
+  const { authUser, profile, memberships, refreshProfile } = useAuth();
 
   const [apps, setApps] = useState<GigApplication[]>([]);
   const [projects, setProjects] = useState<Project[]>([]);
@@ -114,10 +114,10 @@ export function BusinessDashboardPage() {
     }
   };
 
-  if (!profile) {
+  if (!authUser) {
     return (
       <Card className="py-12 text-center">
-        <p className="text-sm">Sign in as a Business user to manage your account.</p>
+        <p className="text-sm">Sign in to view the Business Dashboard.</p>
         <Button className="mt-3" variant="accent" onClick={() => navigate('/login')}>
           Sign In
         </Button>

@@ -13,7 +13,7 @@ import { GigCard } from '@/components/marketplace/GigCard';
 
 export function EngineerDashboardPage() {
   const navigate = useNavigate();
-  const { profile, engineer, skills } = useAuth();
+  const { authUser, profile, engineer, skills } = useAuth();
 
   const [gigs, setGigs] = useState<MarketplaceGig[]>([]);
   const [saved, setSaved] = useState<MarketplaceGig[]>([]);
@@ -75,10 +75,10 @@ export function EngineerDashboardPage() {
     return Math.round((checks.filter(Boolean).length / checks.length) * 100);
   }, [profile, engineer, skills]);
 
-  if (!profile) {
+  if (!authUser) {
     return (
       <Card className="py-12 text-center">
-        <p className="text-sm">Sign in as an Engineer to view your dashboard.</p>
+        <p className="text-sm">Sign in to view the Engineer Dashboard.</p>
         <Button className="mt-3" variant="accent" onClick={() => navigate('/login')}>
           Sign In
         </Button>
@@ -90,9 +90,11 @@ export function EngineerDashboardPage() {
     <div className="space-y-6">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-xl font-bold">Welcome, {profile.display_name}</h1>
+          <h1 className="text-xl font-bold">
+            Welcome, {profile?.display_name ?? authUser.email}
+          </h1>
           <p className="text-xs text-zinc-500 dark:text-[#9ca396]">
-            {engineer?.headline || 'Complete your engineering profile to get matched'}
+            {engineer?.headline || 'Engineer Dashboard (accessible to any signed-in role)'}
           </p>
         </div>
         <div className="flex gap-2">

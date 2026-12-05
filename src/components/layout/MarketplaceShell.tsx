@@ -53,6 +53,8 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
         : [
             { to: '/gigs', label: 'Marketplace' },
             { to: '/talent', label: 'Talent' },
+            { to: '/engineer/dashboard', label: 'Engineer View' },
+            { to: '/business/dashboard', label: 'Business View' },
             { to: '/studio', label: 'BTNA Studio' },
             { to: '/studio/publish', label: 'Publish Queue' },
             { to: '/projects', label: 'Projects' },
