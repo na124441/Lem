@@ -1,12 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import {
-  ArrowLeft,
-  ArrowRight,
-  Check,
-  Save,
-  X,
-} from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Save, X } from 'lucide-react';
 import { useLem } from '@/context/LemContext';
 import {
   createEmptySurveyDraft,
@@ -50,7 +44,6 @@ export function SurveyWizardPage() {
   const [savingLabel, setSavingLabel] = useState('Auto-save ready');
   const [submitting, setSubmitting] = useState(false);
 
-  // Initialize or resume draft
   useEffect(() => {
     let active = true;
     async function load() {
@@ -74,20 +67,23 @@ export function SurveyWizardPage() {
     };
   }, [draftId, businessIdParam, businesses]);
 
-  // Debounced auto-save to IndexedDB
   useEffect(() => {
     if (!draft) return;
-    setSavingLabel('Saving draft...');
+    setSavingLabel('Saving...');
     const timer = window.setTimeout(() => {
       void saveDraft(draft).then(() => {
-        setSavingLabel('Draft auto-saved');
+        setSavingLabel('Saved locally');
       });
     }, 400);
     return () => window.clearTimeout(timer);
   }, [draft]);
 
   if (!draft) {
-    return <div className="p-6 text-sm text-slate-400">Loading survey wizard...</div>;
+    return (
+      <div className="py-12 text-center text-sm text-zinc-500">
+        Loading assessment...
+      </div>
+    );
   }
 
   const updateDraft = (patch: Partial<SurveyDraft>) => {
@@ -146,7 +142,6 @@ export function SurveyWizardPage() {
   };
 
   const handleSubmit = async (statusOverride?: 'Completed' | 'Follow-up Required') => {
-    // Ensure Step 0 required fields are valid even if user jumped via tabs
     const parsed = businessIdentificationSchema.safeParse({
       businessCode: draft.businessCode,
       businessName: draft.businessName,
@@ -178,7 +173,8 @@ export function SurveyWizardPage() {
     try {
       const { businessId } = await submitSurveyDraft(
         draft,
-        statusOverride ?? (draft.surveyStatus === 'In Progress' ? 'Completed' : draft.surveyStatus)
+        statusOverride ??
+          (draft.surveyStatus === 'In Progress' ? 'Completed' : draft.surveyStatus)
       );
       await refreshData();
       navigate(`/businesses/${businessId}`);
@@ -201,69 +197,83 @@ export function SurveyWizardPage() {
     });
   };
 
+  const progressPct = ((draft.currentStep + 1) / STEPS.length) * 100;
+
   return (
-    <div className="mx-auto max-w-3xl pb-24">
-      {/* Sticky Progress Header */}
-      <div className="sticky top-14 md:top-16 z-20 -mx-4 mb-4 border-b border-slate-800/80 bg-slate-950/95 px-4 py-3 backdrop-blur-md [.light_&]:border-slate-200 [.light_&]:bg-white/95">
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => navigate(-1)}
-              className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-800 hover:text-slate-100"
-              aria-label="Exit wizard"
-            >
-              <X className="h-4 w-4" />
-            </button>
-            <div>
-              <div className="text-xs font-semibold text-indigo-400">
-                Step {draft.currentStep + 1} of {STEPS.length} • {STEPS[draft.currentStep]}
+    <div className="mx-auto max-w-2xl pb-24">
+      {/* Sticky Wizard Header */}
+      <div className="sticky top-14 z-20 -mx-4 mb-5 border-b border-zinc-200 bg-white/95 backdrop-blur-sm dark:border-zinc-800 dark:bg-zinc-950/95">
+        <div className="px-4 py-3">
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => navigate(-1)}
+                className="rounded-md p-1.5 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                aria-label="Exit wizard"
+              >
+                <X className="h-4 w-4" />
+              </button>
+              <div>
+                <div className="flex items-center gap-2 text-xs font-medium text-zinc-900 dark:text-zinc-100">
+                  <span className="tabular-nums text-zinc-500 dark:text-zinc-400">
+                    {draft.currentStep + 1}/{STEPS.length}
+                  </span>
+                  <span>{STEPS[draft.currentStep]}</span>
+                </div>
+                <div className="text-[11px] text-zinc-400">{savingLabel}</div>
               </div>
-              <div className="text-[11px] text-slate-400">{savingLabel}</div>
             </div>
+
+            <Button
+              type="button"
+              variant="secondary"
+              size="sm"
+              onClick={() => void handleSaveDraftAndExit()}
+            >
+              <Save className="h-3.5 w-3.5" />
+              Save draft
+            </Button>
           </div>
 
-          <Button
-            type="button"
-            variant="secondary"
-            size="sm"
-            onClick={() => void handleSaveDraftAndExit()}
-          >
-            <Save className="h-3.5 w-3.5" />
-            Save Draft
-          </Button>
+          {/* Step Tabs */}
+          <div className="no-scrollbar mt-2.5 flex gap-1 overflow-x-auto">
+            {STEPS.map((label, idx) => {
+              const active = idx === draft.currentStep;
+              const done = idx < draft.currentStep;
+              return (
+                <button
+                  key={label}
+                  type="button"
+                  onClick={() => {
+                    if (idx > 0 && draft.currentStep === 0 && !validateCurrentStep()) return;
+                    updateDraft({ currentStep: idx });
+                  }}
+                  className={cn(
+                    'shrink-0 rounded-full px-3 py-1 text-[11px] font-semibold transition-colors',
+                    active
+                      ? 'bg-blue-600 text-white shadow-xs'
+                      : done
+                        ? 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-950/50 dark:text-emerald-300'
+                        : 'text-zinc-500 hover:bg-stone-100 hover:text-zinc-800 dark:text-zinc-400 dark:hover:bg-zinc-900'
+                  )}
+                >
+                  {idx + 1}. {label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        {/* Step Pills */}
-        <div className="no-scrollbar mt-2.5 flex gap-1.5 overflow-x-auto pb-0.5">
-          {STEPS.map((label, idx) => {
-            const active = idx === draft.currentStep;
-            const done = idx < draft.currentStep;
-            return (
-              <button
-                key={label}
-                type="button"
-                onClick={() => {
-                  if (idx > 0 && draft.currentStep === 0 && !validateCurrentStep()) return;
-                  updateDraft({ currentStep: idx });
-                }}
-                className={cn(
-                  'shrink-0 rounded-full px-2.5 py-1 text-[11px] font-medium transition-colors',
-                  active
-                    ? 'bg-indigo-600 text-white'
-                    : done
-                      ? 'bg-indigo-500/20 text-indigo-300 [.light_&]:bg-indigo-100 [.light_&]:text-indigo-700'
-                      : 'bg-slate-900 text-slate-400 [.light_&]:bg-slate-100 [.light_&]:text-slate-600'
-                )}
-              >
-                {idx + 1}. {label}
-              </button>
-            );
-          })}
+        <div className="h-[3px] w-full bg-stone-100 dark:bg-zinc-800">
+          <div
+            className="h-full bg-gradient-to-r from-blue-600 via-teal-500 to-emerald-500 transition-all duration-200"
+            style={{ width: `${progressPct}%` }}
+          />
         </div>
       </div>
 
-      {/* Step Content */}
+      {/* Step Panels */}
       {draft.currentStep === 0 && (
         <StepBusinessId
           draft={draft}
@@ -320,9 +330,9 @@ export function SurveyWizardPage() {
 
       {draft.currentStep === 7 && <StepReview draft={draft} />}
 
-      {/* Sticky Bottom Action Bar */}
-      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-slate-800 bg-slate-950/95 px-4 py-3 backdrop-blur-md md:left-64 [.light_&]:border-slate-200 [.light_&]:bg-white/95 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-3">
+      {/* Sticky Bottom Navigation Bar */}
+      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-zinc-200 bg-white/95 px-4 py-3 backdrop-blur-md md:left-60 dark:border-zinc-800 dark:bg-zinc-950/95 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+        <div className="mx-auto flex max-w-2xl items-center justify-between gap-3">
           <Button
             type="button"
             variant="secondary"
@@ -330,12 +340,17 @@ export function SurveyWizardPage() {
             onClick={handlePrev}
           >
             <ArrowLeft className="h-4 w-4" />
-            Previous
+            Back
           </Button>
 
           {draft.currentStep < STEPS.length - 1 ? (
-            <Button type="button" onClick={handleNext} className="flex-1 sm:flex-initial">
-              Save & Continue
+            <Button
+              type="button"
+              variant="accent"
+              onClick={handleNext}
+              className="flex-1 sm:flex-initial"
+            >
+              Save & continue
               <ArrowRight className="h-4 w-4" />
             </Button>
           ) : (
@@ -350,6 +365,7 @@ export function SurveyWizardPage() {
               </Button>
               <Button
                 type="button"
+                variant="emerald"
                 disabled={submitting}
                 onClick={() => void handleSubmit('Completed')}
               >

@@ -1,6 +1,5 @@
-import { AlertTriangle, CheckCircle2 } from 'lucide-react';
+import { AlertTriangle, Check } from 'lucide-react';
 import {
-  Badge,
   Card,
   FieldLabel,
   ToggleGroup,
@@ -41,27 +40,31 @@ export function StepBusinessId({
 
   return (
     <div className="space-y-4">
-      <Card>
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+      <Card className="space-y-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-zinc-100 pb-3 dark:border-zinc-800">
           <div>
-            <h2 className="text-base font-semibold">Section A — Business Identification</h2>
-            <p className="text-xs text-slate-400">
-              Capture core enterprise & contact details. Target: 1–2 mins.
+            <h2 className="text-base font-semibold text-zinc-950 dark:text-zinc-50">
+              Section A — Business Identification
+            </h2>
+            <p className="text-xs text-zinc-500 dark:text-zinc-400">
+              Enterprise details & primary point of contact
             </p>
           </div>
-          <Badge variant="indigo">ID: {draft.businessCode}</Badge>
+          <span className="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+            {draft.businessCode}
+          </span>
         </div>
 
         {draft.existingBusinessId && (
-          <div className="mb-4 flex items-center justify-between gap-2 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-300">
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 shrink-0" />
-              Linked to existing business record (avoids duplicate).
+          <div className="flex items-center justify-between gap-2 rounded-md border border-emerald-200 bg-emerald-50/70 px-3 py-2 text-xs text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/30 dark:text-emerald-300">
+            <span className="flex items-center gap-1.5 font-medium">
+              <Check className="h-3.5 w-3.5 shrink-0" />
+              Linked to existing business record
             </span>
             <button
               type="button"
               onClick={() => onChange({ existingBusinessId: null })}
-              className="underline hover:text-emerald-200"
+              className="underline"
             >
               Unlink
             </button>
@@ -69,13 +72,13 @@ export function StepBusinessId({
         )}
 
         {duplicates.length > 0 && !draft.existingBusinessId && (
-          <div className="mb-4 rounded-lg border border-amber-500/40 bg-amber-500/10 p-3 text-xs">
-            <div className="flex items-center gap-1.5 font-semibold text-amber-300">
-              <AlertTriangle className="h-4 w-4 shrink-0" />
-              Possible duplicate business detected
+          <div className="rounded-md border border-amber-200 bg-amber-50/70 p-3 text-xs dark:border-amber-900/50 dark:bg-amber-950/30">
+            <div className="flex items-center gap-1.5 font-semibold text-amber-900 dark:text-amber-200">
+              <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
+              Possible duplicate business found
             </div>
-            <p className="mt-1 text-slate-300">
-              A matching business already exists. Link to it to add a new survey without duplicating:
+            <p className="mt-1 text-amber-800/80 dark:text-amber-300/80">
+              Tap to link this survey to an existing record instead of creating a duplicate:
             </p>
             <div className="mt-2 flex flex-wrap gap-2">
               {duplicates.slice(0, 3).map((dup) => (
@@ -83,11 +86,11 @@ export function StepBusinessId({
                   key={dup.id}
                   type="button"
                   onClick={() => onSelectExistingBusiness(dup)}
-                  className="rounded-md border border-amber-500/40 bg-slate-900/80 px-2.5 py-1.5 text-left text-xs text-amber-200 hover:bg-slate-800"
+                  className="rounded-md border border-amber-300 bg-white px-2.5 py-1.5 text-left text-xs text-zinc-900 hover:bg-zinc-50 dark:border-amber-800 dark:bg-zinc-900 dark:text-zinc-100"
                 >
                   <div className="font-medium">{dup.business_name}</div>
-                  <div className="text-[11px] text-slate-400">
-                    {dup.contact_number} • {dup.locality}
+                  <div className="text-[11px] text-zinc-500">
+                    {dup.contact_number} · {dup.locality}
                   </div>
                 </button>
               ))}
@@ -106,7 +109,9 @@ export function StepBusinessId({
               onChange={(e) => onChange({ businessName: e.target.value })}
             />
             {errors.businessName && (
-              <p className="mt-1 text-xs text-rose-400">{errors.businessName}</p>
+              <p className="mt-1 text-xs text-rose-600 dark:text-rose-400">
+                {errors.businessName}
+              </p>
             )}
           </div>
 
@@ -124,7 +129,9 @@ export function StepBusinessId({
               ))}
             </select>
             {errors.industry && (
-              <p className="mt-1 text-xs text-rose-400">{errors.industry}</p>
+              <p className="mt-1 text-xs text-rose-600 dark:text-rose-400">
+                {errors.industry}
+              </p>
             )}
           </div>
 
@@ -148,12 +155,14 @@ export function StepBusinessId({
             <input
               type="text"
               className={inputBaseClass}
-              placeholder="Plot / Shop number, street, landmark in KP2"
+              placeholder="Plot / shop number, street, landmark"
               value={draft.address}
               onChange={(e) => onChange({ address: e.target.value })}
             />
             {errors.address && (
-              <p className="mt-1 text-xs text-rose-400">{errors.address}</p>
+              <p className="mt-1 text-xs text-rose-600 dark:text-rose-400">
+                {errors.address}
+              </p>
             )}
           </div>
 
@@ -168,7 +177,7 @@ export function StepBusinessId({
           </div>
 
           <div>
-            <FieldLabel required hint="10-digit mobile or +91">
+            <FieldLabel required hint="10-digit or +91">
               Public Contact Number
             </FieldLabel>
             <input
@@ -180,7 +189,9 @@ export function StepBusinessId({
               onChange={(e) => onChange({ contactNumber: e.target.value })}
             />
             {errors.contactNumber && (
-              <p className="mt-1 text-xs text-rose-400">{errors.contactNumber}</p>
+              <p className="mt-1 text-xs text-rose-600 dark:text-rose-400">
+                {errors.contactNumber}
+              </p>
             )}
           </div>
 
@@ -195,14 +206,18 @@ export function StepBusinessId({
               onChange={(e) => onChange({ website: e.target.value })}
             />
             {errors.website && (
-              <p className="mt-1 text-xs text-rose-400">{errors.website}</p>
+              <p className="mt-1 text-xs text-rose-600 dark:text-rose-400">
+                {errors.website}
+              </p>
             )}
           </div>
         </div>
       </Card>
 
-      <Card>
-        <h3 className="mb-3 text-sm font-semibold">Interviewee & Survey Metadata</h3>
+      <Card className="space-y-4">
+        <h3 className="border-b border-zinc-100 pb-2.5 text-sm font-semibold text-zinc-900 dark:border-zinc-800 dark:text-zinc-100">
+          Interviewee & Survey Metadata
+        </h3>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
             <FieldLabel required>Contact Person</FieldLabel>
@@ -214,7 +229,9 @@ export function StepBusinessId({
               onChange={(e) => onChange({ contactPerson: e.target.value })}
             />
             {errors.contactPerson && (
-              <p className="mt-1 text-xs text-rose-400">{errors.contactPerson}</p>
+              <p className="mt-1 text-xs text-rose-600 dark:text-rose-400">
+                {errors.contactPerson}
+              </p>
             )}
           </div>
 

@@ -1,9 +1,9 @@
 import { useNavigate } from 'react-router-dom';
-import { Play, Trash2 } from 'lucide-react';
+import { ArrowRight, Trash2 } from 'lucide-react';
 import { useLem } from '@/context/LemContext';
 import { deleteDraft, updateFollowupStatus } from '@/services/repository';
 import { formatDateShort } from '@/lib/utils';
-import { Badge, Button, Card, inputBaseClass } from '@/components/ui/Primitives';
+import { Badge, Button, inputBaseClass } from '@/components/ui/Primitives';
 import { FOLLOWUP_STATUSES, type FollowupStatus } from '@/types/lem';
 
 export function SurveyHistoryPage() {
@@ -23,101 +23,108 @@ export function SurveyHistoryPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-xl font-bold tracking-tight">Survey History & Drafts</h1>
-        <p className="text-xs text-slate-400">
-          Resume incomplete offline drafts or manage completed assessments and follow-ups.
+        <h1 className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-zinc-50">
+          Survey History & Drafts
+        </h1>
+        <p className="text-xs text-zinc-500 dark:text-zinc-400">
+          Resume incomplete offline drafts or update follow-up progress.
         </p>
       </div>
 
       {/* Incomplete Drafts */}
-      <Card className="space-y-3">
-        <h2 className="text-sm font-semibold">Saved Drafts ({drafts.length})</h2>
+      <section className="overflow-hidden rounded-lg border border-zinc-200 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-zinc-800 dark:bg-zinc-900/80">
+        <div className="border-b border-zinc-200 px-4 py-3 text-[13px] font-semibold dark:border-zinc-800">
+          Saved Drafts ({drafts.length})
+        </div>
         {drafts.length === 0 ? (
-          <p className="text-xs text-slate-400">No incomplete drafts saved.</p>
+          <p className="px-4 py-6 text-xs text-zinc-500">No incomplete drafts saved.</p>
         ) : (
-          <div className="space-y-2.5">
+          <div className="divide-y divide-zinc-200 dark:divide-zinc-800">
             {drafts.map((d) => (
               <div
                 key={d.id}
-                className="flex flex-col gap-2 rounded-lg border border-amber-500/30 bg-amber-500/5 p-3 sm:flex-row sm:items-center sm:justify-between"
+                className="flex flex-col gap-3 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between"
               >
                 <div>
-                  <div className="text-sm font-medium">
-                    {d.businessName || 'Untitled Business'}{' '}
-                    <span className="text-xs text-slate-400">({d.businessCode})</span>
+                  <div className="flex items-center gap-2">
+                    <span className="text-sm font-medium text-zinc-900 dark:text-zinc-100">
+                      {d.businessName || 'Untitled Business'}
+                    </span>
+                    <span className="font-mono text-xs text-zinc-400">
+                      {d.businessCode}
+                    </span>
                   </div>
-                  <div className="text-xs text-slate-400">
-                    Step {d.currentStep + 1} of 8 • {d.problems.length} problem(s) • Saved{' '}
+                  <div className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">
+                    Step {d.currentStep + 1} of 8 · {d.problems.length} problem(s) · Saved{' '}
                     {formatDateShort(d.updatedAt)}
                   </div>
                 </div>
                 <div className="flex gap-2">
                   <Button
                     size="sm"
+                    variant="accent"
                     onClick={() => navigate(`/survey/draft/${d.id}`)}
                   >
-                    <Play className="h-3.5 w-3.5" />
                     Resume
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Button>
                   <Button
                     size="sm"
                     variant="ghost"
+                    aria-label="Delete draft"
                     onClick={() => void handleDeleteDraft(d.id)}
                   >
-                    <Trash2 className="h-4 w-4 text-rose-400" />
+                    <Trash2 className="h-4 w-4 text-zinc-400 hover:text-rose-600" />
                   </Button>
                 </div>
               </div>
             ))}
           </div>
         )}
-      </Card>
+      </section>
 
       {/* Submitted Surveys */}
-      <Card className="space-y-3">
-        <h2 className="text-sm font-semibold">
-          Completed & Submitted Surveys ({surveys.length})
-        </h2>
+      <section className="overflow-hidden rounded-lg border border-zinc-200 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-zinc-800 dark:bg-zinc-900/80">
+        <div className="border-b border-zinc-200 px-4 py-3 text-[13px] font-semibold dark:border-zinc-800">
+          Submitted Surveys ({surveys.length})
+        </div>
         {surveys.length === 0 ? (
-          <p className="text-xs text-slate-400">No submitted surveys yet.</p>
+          <p className="px-4 py-6 text-xs text-zinc-500">No submitted surveys yet.</p>
         ) : (
-          <div className="space-y-3">
+          <div className="divide-y divide-zinc-200 dark:divide-zinc-800">
             {surveys.map((s) => {
               const biz = businesses.find((b) => b.id === s.business_id);
               const sProblems = problems.filter((p) => p.survey_id === s.id);
               const flw = followups.find((f) => f.survey_id === s.id);
 
               return (
-                <div
-                  key={s.id}
-                  className="rounded-lg border border-slate-800/80 bg-slate-900/40 p-3.5 [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
-                >
+                <div key={s.id} className="px-4 py-3.5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div>
                       <button
                         type="button"
                         onClick={() => biz && navigate(`/businesses/${biz.id}`)}
-                        className="text-sm font-semibold text-indigo-400 hover:underline"
+                        className="text-sm font-medium text-zinc-900 hover:text-blue-600 hover:underline dark:text-zinc-100 dark:hover:text-blue-400"
                       >
                         {biz?.business_name ?? 'Unknown Business'}
                       </button>
-                      <div className="text-xs text-slate-400">
-                        {formatDateShort(s.survey_date)} • {sProblems.length} problem
-                        {sProblems.length === 1 ? '' : 's'}
+                      <div className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">
+                        <span className="tabular-nums">{formatDateShort(s.survey_date)}</span> ·{' '}
+                        {sProblems.length} problem{sProblems.length === 1 ? '' : 's'}
                       </div>
                     </div>
-                    <Badge variant={s.status === 'Completed' ? 'success' : 'warning'}>
+                    <Badge variant={s.status === 'Completed' ? 'emerald' : 'amber'}>
                       {s.status}
                     </Badge>
                   </div>
 
                   {flw && flw.followup_permission && (
-                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-800/60 pt-2.5 text-xs [.light_&]:border-slate-200">
-                      <span className="text-slate-400">
-                        Follow-up ({flw.contact_preference || 'Any'}):
+                    <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 border-t border-zinc-100 pt-2.5 text-xs dark:border-zinc-800/70">
+                      <span className="text-zinc-500 dark:text-zinc-400">
+                        Follow-up ({flw.contact_preference || 'Any channel'}):
                       </span>
                       <select
-                        className={`${inputBaseClass} w-auto min-h-[36px] py-1 text-xs`}
+                        className={`${inputBaseClass} w-auto min-h-[34px] py-1 text-xs`}
                         value={flw.followup_status}
                         onChange={(e) =>
                           void handleFollowupChange(
@@ -139,7 +146,7 @@ export function SurveyHistoryPage() {
             })}
           </div>
         )}
-      </Card>
+      </section>
     </div>
   );
 }

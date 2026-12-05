@@ -1,47 +1,66 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   :root {
-    --bg-app: #090d16;
-    --bg-surface: #111827;
-    --bg-elevated: #172033;
-    --border-subtle: #1e293b;
-    --text-primary: #f8fafc;
-    --text-muted: #94a3b8;
-    --accent: #4f46e5;
-    --accent-hover: #4338ca;
+    --bg-canvas: #0d0f0b;
+    --bg-surface: #151713;
+    --bg-elevated: #1c1f1a;
+    --border-hairline: rgba(255, 255, 255, 0.09);
+    --text-primary: #f5f6f2;
+    --text-secondary: #9ca396;
+    --lime: #ccf033;
+    --mint: #cbe6d4;
+    --amber: #facc15;
+    --coral: #ef4444;
   }
 
   html.light {
-    --bg-app: #f8fafc;
+    --bg-canvas: #f3f5ec;
     --bg-surface: #ffffff;
-    --bg-elevated: #f1f5f9;
-    --border-subtle: #e2e8f0;
-    --text-primary: #0f172a;
-    --text-muted: #475569;
-    --accent: #4f46e5;
-    --accent-hover: #4338ca;
+    --bg-elevated: #eaf2e3;
+    --border-hairline: rgba(17, 19, 16, 0.1);
+    --text-primary: #111310;
+    --text-secondary: #585e53;
   }
 
   html,
   body {
     overflow-x: hidden;
-    background-color: var(--bg-app);
+    background-color: var(--bg-canvas);
     color: var(--text-primary);
-    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: "Comfortaa", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     -webkit-tap-highlight-color: transparent;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font-family: inherit;
   }
 }
 
-/* Custom utility classes for clean field-research density */
-.surface-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+/* Subtle CAD / Blueprint Grid Background from reference center screen */
+.cad-grid-bg {
+  background-color: var(--bg-canvas);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
-.surface-elevated {
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
+html.light .cad-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(17, 19, 16, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 19, 16, 0.04) 1px, transparent 1px);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 .no-scrollbar::-webkit-scrollbar {

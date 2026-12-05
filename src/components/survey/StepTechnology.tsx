@@ -74,22 +74,21 @@ export function StepTechnology({
   return (
     <div className="space-y-4">
       <Card className="space-y-4">
-        <div>
-          <h2 className="text-base font-semibold">Section C — Technology Infrastructure</h2>
-          <p className="text-xs text-slate-400">
-            Quick Yes / No / Unknown assessment. Selecting Yes reveals a tool detail field.
+        <div className="border-b border-zinc-100 pb-3 dark:border-zinc-800">
+          <h2 className="text-base font-semibold text-zinc-950 dark:text-zinc-50">
+            Section C — Technology Infrastructure
+          </h2>
+          <p className="text-xs text-zinc-500 dark:text-zinc-400">
+            Selecting Yes opens a field to record specific tools used.
           </p>
         </div>
 
-        <div className="space-y-4">
+        <div className="divide-y divide-zinc-100 dark:divide-zinc-800">
           {TECH_QUESTIONS.map((q) => {
             const answer = value[q.key] as YesNoUnknown;
             const toolsVal = (value[q.toolsKey] as string | undefined) ?? '';
             return (
-              <div
-                key={q.key}
-                className="rounded-lg border border-slate-800/70 bg-slate-900/30 p-3 [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
-              >
+              <div key={q.key} className="py-3 first:pt-0 last:pb-0">
                 <FieldLabel>{q.label}</FieldLabel>
                 <ToggleGroup
                   options={YES_NO_UNKNOWN}
@@ -98,7 +97,7 @@ export function StepTechnology({
                   columns={3}
                 />
                 {answer === 'Yes' && (
-                  <div className="mt-2.5">
+                  <div className="mt-2">
                     <input
                       type="text"
                       className={inputBaseClass}

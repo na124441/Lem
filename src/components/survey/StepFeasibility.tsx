@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 import {
-  Badge,
   Card,
   FieldLabel,
   MultiChipSelect,
@@ -55,14 +54,16 @@ export function StepFeasibility({
   return (
     <div className="space-y-4">
       <Card>
-        <h2 className="text-base font-semibold">Section F — Solution Feasibility</h2>
-        <p className="text-xs text-slate-400">
-          Technical assessment only — does not auto-generate binding delivery promises or quotes.
+        <h2 className="text-base font-semibold text-zinc-950 dark:text-zinc-50">
+          Section F — Solution Feasibility
+        </h2>
+        <p className="text-xs text-zinc-500 dark:text-zinc-400">
+          Technical scoping notes only — does not generate binding quotes or timelines.
         </p>
       </Card>
 
       {problems.length === 0 ? (
-        <Card className="py-8 text-center text-sm text-slate-400">
+        <Card className="py-10 text-center text-sm text-zinc-500">
           No problems added in Section D. You can skip this section.
         </Card>
       ) : (
@@ -70,9 +71,9 @@ export function StepFeasibility({
           const isExpanded = Boolean(expandedIdx[idx]);
           return (
             <Card key={p.id} className="space-y-4">
-              <div className="flex items-center gap-2 border-b border-slate-800/70 pb-3 [.light_&]:border-slate-200">
-                <Badge variant="indigo">{p.problem_code}</Badge>
-                <span className="text-sm font-semibold">
+              <div className="flex items-center gap-2 border-b border-zinc-100 pb-3 dark:border-zinc-800">
+                <span className="font-mono text-xs text-zinc-400">{p.problem_code}</span>
+                <span className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
                   {p.title || `Problem #${idx + 1}`}
                 </span>
               </div>
@@ -118,7 +119,7 @@ export function StepFeasibility({
                   <input
                     type="text"
                     className={inputBaseClass}
-                    placeholder="e.g. 2-3 weeks (non-binding estimate)"
+                    placeholder="e.g. 2-3 weeks (non-binding)"
                     value={p.opportunity.estimated_duration ?? ''}
                     onChange={(e) =>
                       updateOpp(idx, { estimated_duration: e.target.value || null })
@@ -163,11 +164,9 @@ export function StepFeasibility({
                 onClick={() =>
                   setExpandedIdx((prev) => ({ ...prev, [idx]: !prev[idx] }))
                 }
-                className="flex w-full items-center justify-between rounded-lg border border-slate-800 bg-slate-900/40 px-3 py-2 text-xs font-medium text-slate-300 [.light_&]:border-slate-200 [.light_&]:bg-slate-50 [.light_&]:text-slate-700"
+                className="flex w-full items-center justify-between rounded-md border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs font-medium text-zinc-700 hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300"
               >
-                <span>
-                  Hardware, Dependencies, Data, Integration & QA Requirements
-                </span>
+                <span>Hardware, Dependencies, Data, Integration & QA Requirements</span>
                 {isExpanded ? (
                   <ChevronUp className="h-4 w-4" />
                 ) : (
@@ -176,7 +175,7 @@ export function StepFeasibility({
               </button>
 
               {isExpanded && (
-                <div className="grid gap-3 sm:grid-cols-2">
+                <div className="grid gap-3 border-t border-zinc-100 pt-3 sm:grid-cols-2 dark:border-zinc-800">
                   <div>
                     <FieldLabel>Hardware Requirements</FieldLabel>
                     <input

@@ -1,5 +1,4 @@
 import {
-  Badge,
   Card,
   FieldLabel,
   ToggleGroup,
@@ -26,7 +25,7 @@ function BasisNumberField({
   onBasisChange: (b: ValueBasis) => void;
 }) {
   return (
-    <div className="rounded-lg border border-slate-800/70 bg-slate-900/30 p-3 [.light_&]:border-slate-200 [.light_&]:bg-slate-50">
+    <div className="space-y-1.5">
       <FieldLabel hint="INR (₹)">{label}</FieldLabel>
       <div className="grid gap-2 sm:grid-cols-2">
         <input
@@ -89,30 +88,32 @@ export function StepFinancials({
   return (
     <div className="space-y-4">
       <Card>
-        <h2 className="text-base font-semibold">Section E — Financial Impact</h2>
-        <p className="text-xs text-slate-400">
-          Quantify time, labor, losses, and budget per problem. Unknown values remain explicitly
+        <h2 className="text-base font-semibold text-zinc-950 dark:text-zinc-50">
+          Section E — Financial Impact
+        </h2>
+        <p className="text-xs text-zinc-500 dark:text-zinc-400">
+          Quantify time, labor, losses, and budget per problem. Unknown values stay explicitly
           unknown (never treated as ₹0).
         </p>
       </Card>
 
       {problems.length === 0 ? (
-        <Card className="py-8 text-center text-sm text-slate-400">
-          No problems added in Section D. You can skip this section or go back to add a problem.
+        <Card className="py-10 text-center text-sm text-zinc-500">
+          No problems added in Section D. You can skip this step or go back to add a problem.
         </Card>
       ) : (
         problems.map((p, idx) => (
           <Card key={p.id} className="space-y-4">
-            <div className="flex items-center gap-2 border-b border-slate-800/70 pb-3 [.light_&]:border-slate-200">
-              <Badge variant="indigo">{p.problem_code}</Badge>
-              <span className="text-sm font-semibold">
+            <div className="flex items-center gap-2 border-b border-zinc-100 pb-3 dark:border-zinc-800">
+              <span className="font-mono text-xs text-zinc-400">{p.problem_code}</span>
+              <span className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
                 {p.title || `Problem #${idx + 1}`}
               </span>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               <div>
-                <FieldLabel hint="Minutes">Time / Occurrence</FieldLabel>
+                <FieldLabel hint="Mins">Time / Occurrence</FieldLabel>
                 <input
                   type="number"
                   inputMode="numeric"
@@ -148,7 +149,7 @@ export function StepFinancials({
               </div>
 
               <div>
-                <FieldLabel>Per Unit</FieldLabel>
+                <FieldLabel>Unit</FieldLabel>
                 <select
                   className={inputBaseClass}
                   value={p.financial.occurrences_unit ?? 'day'}
@@ -183,7 +184,7 @@ export function StepFinancials({
               </div>
             </div>
 
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="grid gap-4 border-t border-zinc-100 pt-4 sm:grid-cols-2 dark:border-zinc-800">
               <BasisNumberField
                 label="Reported Financial Loss (by Business)"
                 value={p.financial.reported_loss}
@@ -217,7 +218,7 @@ export function StepFinancials({
               />
             </div>
 
-            <div>
+            <div className="border-t border-zinc-100 pt-4 dark:border-zinc-800">
               <FieldLabel>Previous Attempts to Solve It</FieldLabel>
               <input
                 type="text"

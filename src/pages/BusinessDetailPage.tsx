@@ -1,12 +1,5 @@
 import { useNavigate, useParams } from 'react-router-dom';
-import {
-  ArrowLeft,
-  ClipboardPlus,
-  Globe,
-  MapPin,
-  Phone,
-  User,
-} from 'lucide-react';
+import { ArrowLeft, Globe, MapPin, Phone, Plus, User } from 'lucide-react';
 import { useLem } from '@/context/LemContext';
 import { formatCurrencyINR, formatDateShort } from '@/lib/utils';
 import { Badge, Button, Card } from '@/components/ui/Primitives';
@@ -28,9 +21,13 @@ export function BusinessDetailPage() {
 
   if (!business) {
     return (
-      <Card className="py-10 text-center">
-        <p className="text-sm text-slate-400">Business not found.</p>
-        <Button className="mt-4" variant="secondary" onClick={() => navigate('/businesses')}>
+      <Card className="py-12 text-center">
+        <p className="text-sm text-zinc-500">Business record not found.</p>
+        <Button
+          className="mt-4"
+          variant="secondary"
+          onClick={() => navigate('/businesses')}
+        >
           Back to Directory
         </Button>
       </Card>
@@ -44,52 +41,61 @@ export function BusinessDetailPage() {
 
   return (
     <div className="space-y-5">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-start gap-2.5">
           <Button variant="ghost" size="sm" onClick={() => navigate('/businesses')}>
             <ArrowLeft className="h-4 w-4" />
-            Back
           </Button>
           <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-xl font-bold">{business.business_name}</h1>
-              <Badge variant="indigo">{business.business_code}</Badge>
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-zinc-50">
+                {business.business_name}
+              </h1>
+              <span className="font-mono text-xs text-zinc-400">
+                {business.business_code}
+              </span>
             </div>
-            <p className="text-xs text-slate-400">
-              {business.industry} • {business.business_size} Enterprise
+            <p className="text-xs text-zinc-500 dark:text-zinc-400">
+              {business.industry} · {business.business_size} enterprise
             </p>
           </div>
         </div>
 
-        <Button onClick={() => navigate(`/survey/new?businessId=${business.id}`)}>
-          <ClipboardPlus className="h-4 w-4" />
+        <Button
+          variant="accent"
+          size="sm"
+          onClick={() => navigate(`/survey/new?businessId=${business.id}`)}
+        >
+          <Plus className="h-4 w-4" />
           New Survey for Business
         </Button>
       </div>
 
-      {/* Business Overview */}
-      <Card className="grid gap-3 text-sm sm:grid-cols-2">
-        <div className="flex items-start gap-2">
-          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+      {/* Overview */}
+      <Card className="grid gap-4 text-[13px] sm:grid-cols-2">
+        <div className="flex items-start gap-2.5">
+          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-zinc-400" />
           <div>
-            <div className="font-medium">{business.locality}</div>
-            <div className="text-xs text-slate-400">{business.address}</div>
+            <div className="font-medium text-zinc-900 dark:text-zinc-100">
+              {business.locality}
+            </div>
+            <div className="text-zinc-500 dark:text-zinc-400">{business.address}</div>
           </div>
         </div>
 
         <div className="space-y-1.5">
-          <div className="flex items-center gap-2">
-            <Phone className="h-4 w-4 text-slate-400" />
+          <div className="flex items-center gap-2 tabular-nums">
+            <Phone className="h-4 w-4 text-zinc-400" />
             <span>{business.contact_number}</span>
           </div>
           {business.website && (
             <div className="flex items-center gap-2">
-              <Globe className="h-4 w-4 text-slate-400" />
+              <Globe className="h-4 w-4 text-zinc-400" />
               <a
                 href={business.website}
                 target="_blank"
                 rel="noreferrer"
-                className="text-indigo-400 hover:underline"
+                className="text-blue-600 hover:underline dark:text-blue-400"
               >
                 {business.website}
               </a>
@@ -99,75 +105,82 @@ export function BusinessDetailPage() {
       </Card>
 
       {/* Contacts */}
-      <Card className="space-y-2.5">
-        <h2 className="text-sm font-semibold">Contacts ({bizContacts.length})</h2>
+      <section className="overflow-hidden rounded-lg border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900/80">
+        <div className="border-b border-zinc-200 px-4 py-2.5 text-[13px] font-semibold dark:border-zinc-800">
+          Contacts ({bizContacts.length})
+        </div>
         {bizContacts.length === 0 ? (
-          <p className="text-xs text-slate-400">No contacts recorded.</p>
+          <p className="px-4 py-4 text-xs text-zinc-500">No contacts recorded.</p>
         ) : (
-          <div className="grid gap-2 sm:grid-cols-2">
+          <div className="divide-y divide-zinc-200 dark:divide-zinc-800">
             {bizContacts.map((c) => (
-              <div
-                key={c.id}
-                className="flex items-center gap-2.5 rounded-lg border border-slate-800/70 bg-slate-900/40 p-2.5 text-xs [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
-              >
-                <User className="h-4 w-4 text-indigo-400" />
+              <div key={c.id} className="flex items-center gap-3 px-4 py-3 text-[13px]">
+                <User className="h-4 w-4 text-zinc-400" />
                 <div>
-                  <div className="font-medium">{c.contact_name}</div>
-                  <div className="text-slate-400">
+                  <span className="font-medium text-zinc-900 dark:text-zinc-100">
+                    {c.contact_name}
+                  </span>
+                  <span className="ml-2 text-xs text-zinc-500 dark:text-zinc-400">
                     {c.role}
-                    {c.designation ? ` • ${c.designation}` : ''}
-                  </div>
+                    {c.designation ? ` · ${c.designation}` : ''}
+                  </span>
                 </div>
               </div>
             ))}
           </div>
         )}
-      </Card>
+      </section>
 
-      {/* Problems & Opportunities */}
-      <Card className="space-y-3">
-        <h2 className="text-sm font-semibold">
+      {/* Problems */}
+      <section className="overflow-hidden rounded-lg border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900/80">
+        <div className="border-b border-zinc-200 px-4 py-2.5 text-[13px] font-semibold dark:border-zinc-800">
           Identified Problems ({bizProblems.length})
-        </h2>
+        </div>
         {bizProblems.length === 0 ? (
-          <p className="text-xs text-slate-400">No problems recorded yet.</p>
+          <p className="px-4 py-4 text-xs text-zinc-500">No problems recorded yet.</p>
         ) : (
-          <div className="space-y-3">
+          <div className="divide-y divide-zinc-200 dark:divide-zinc-800">
             {bizProblems.map((p) => {
               const fin = financials.find((f) => f.problem_id === p.id);
               const opp = opportunities.find((o) => o.problem_id === p.id);
               return (
-                <div
-                  key={p.id}
-                  className="rounded-lg border border-slate-800/80 bg-slate-900/40 p-3.5 text-sm [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
-                >
+                <div key={p.id} className="space-y-2 px-4 py-3.5 text-[13px]">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="font-semibold">
-                      {p.problem_code}: {p.title}
+                    <div className="flex items-center gap-2">
+                      <span className="font-mono text-xs text-zinc-400">
+                        {p.problem_code}
+                      </span>
+                      <span className="font-semibold text-zinc-900 dark:text-zinc-100">
+                        {p.title}
+                      </span>
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                       <Badge
                         variant={
-                          p.priority === 'Critical' || p.priority === 'High'
-                            ? 'danger'
-                            : 'neutral'
+                          p.priority === 'Critical'
+                            ? 'rose'
+                            : p.priority === 'High'
+                              ? 'amber'
+                              : p.priority === 'Medium'
+                                ? 'blue'
+                                : 'emerald'
                         }
                       >
                         {p.priority}
                       </Badge>
                       {opp?.technical_domain && (
-                        <Badge variant="indigo">{opp.technical_domain}</Badge>
+                        <Badge variant="violet">{opp.technical_domain}</Badge>
                       )}
-                      {opp?.is_promoted_gig && <Badge variant="success">Promoted Gig</Badge>}
+                      {opp?.is_promoted_gig && <Badge variant="emerald">Promoted Gig</Badge>}
                     </div>
                   </div>
-                  <p className="mt-1.5 text-xs text-slate-300 [.light_&]:text-slate-700">
+                  <p className="text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
                     {p.description}
                   </p>
-                  <div className="mt-2 flex flex-wrap gap-4 text-xs text-slate-400">
+                  <div className="flex flex-wrap gap-4 text-xs text-zinc-500 dark:text-zinc-400">
                     <span>Frequency: {p.frequency}</span>
-                    <span>
-                      Proposed Budget:{' '}
+                    <span className="tabular-nums">
+                      Budget:{' '}
                       {formatCurrencyINR(fin?.proposed_budget, fin?.proposed_budget_basis)}
                     </span>
                     <span>Feasibility: {opp?.feasibility_status ?? 'Not Evaluated'}</span>
@@ -177,39 +190,40 @@ export function BusinessDetailPage() {
             })}
           </div>
         )}
-      </Card>
+      </section>
 
-      {/* Previous Assessments */}
-      <Card className="space-y-3">
-        <h2 className="text-sm font-semibold">
+      {/* Assessments */}
+      <section className="overflow-hidden rounded-lg border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900/80">
+        <div className="border-b border-zinc-200 px-4 py-2.5 text-[13px] font-semibold dark:border-zinc-800">
           Survey Assessments ({bizSurveys.length})
-        </h2>
-        {bizSurveys.map((s) => {
-          const flw = bizFollowups.find((f) => f.survey_id === s.id);
-          return (
-            <div
-              key={s.id}
-              className="rounded-lg border border-slate-800/70 bg-slate-900/40 p-3 text-xs [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="font-medium">
-                  Survey on {formatDateShort(s.survey_date)} ({s.survey_area || business.locality})
-                </span>
-                <Badge variant={s.status === 'Completed' ? 'success' : 'warning'}>
-                  {s.status}
-                </Badge>
-              </div>
-              {s.notes && <p className="mt-1.5 text-slate-400">{s.notes}</p>}
-              {flw && (
-                <div className="mt-1.5 text-slate-400">
-                  Follow-up: {flw.followup_status}
-                  {flw.next_followup_date ? ` (Next: ${flw.next_followup_date})` : ''}
+        </div>
+        <div className="divide-y divide-zinc-200 dark:divide-zinc-800">
+          {bizSurveys.map((s) => {
+            const flw = bizFollowups.find((f) => f.survey_id === s.id);
+            return (
+              <div key={s.id} className="space-y-1 px-4 py-3 text-xs">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-medium text-zinc-900 dark:text-zinc-100">
+                    {formatDateShort(s.survey_date)} · {s.survey_area || business.locality}
+                  </span>
+                  <Badge variant={s.status === 'Completed' ? 'success' : 'warning'}>
+                    {s.status}
+                  </Badge>
                 </div>
-              )}
-            </div>
-          );
-        })}
-      </Card>
+                {s.notes && (
+                  <p className="text-zinc-600 dark:text-zinc-400">{s.notes}</p>
+                )}
+                {flw && (
+                  <div className="text-zinc-500 dark:text-zinc-400">
+                    Follow-up: {flw.followup_status}
+                    {flw.next_followup_date ? ` · Next: ${flw.next_followup_date}` : ''}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </section>
     </div>
   );
 }

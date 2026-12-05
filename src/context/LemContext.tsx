@@ -163,10 +163,13 @@ export function LemProvider({ children }: { children: React.ReactNode }) {
     async function init() {
       const savedTheme = (await getMeta('theme')) as 'dark' | 'light' | null;
       if (savedTheme === 'light') {
+        document.documentElement.classList.remove('dark');
         document.documentElement.classList.add('light');
         if (active) setTheme('light');
       } else {
         document.documentElement.classList.remove('light');
+        document.documentElement.classList.add('dark');
+        if (active) setTheme('dark');
       }
 
       // First-run development seed (only once when DB is empty and in dev mode)
@@ -229,9 +232,11 @@ export function LemProvider({ children }: { children: React.ReactNode }) {
     setTheme((prev) => {
       const next = prev === 'dark' ? 'light' : 'dark';
       if (next === 'light') {
+        document.documentElement.classList.remove('dark');
         document.documentElement.classList.add('light');
       } else {
         document.documentElement.classList.remove('light');
+        document.documentElement.classList.add('dark');
       }
       void setMeta('theme', next);
       return next;

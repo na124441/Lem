@@ -1,11 +1,16 @@
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Download, Rocket, Search } from 'lucide-react';
+import { ArrowUpRight, Check, Download, Rocket, Search } from 'lucide-react';
 import { useLem } from '@/context/LemContext';
 import { togglePromoteGig } from '@/services/repository';
 import { exportProblemsAndOpportunities } from '@/services/exportService';
 import { formatCurrencyINR, cn } from '@/lib/utils';
-import { Badge, Button, Card, inputBaseClass } from '@/components/ui/Primitives';
+import {
+  Badge,
+  type BadgeVariant,
+  Button,
+  inputBaseClass,
+} from '@/components/ui/Primitives';
 
 type QuickFilter =
   | 'all'
@@ -17,16 +22,33 @@ type QuickFilter =
   | 'needs-followup'
   | 'promoted';
 
-const FILTER_CHIPS: { id: QuickFilter; label: string }[] = [
-  { id: 'all', label: 'All' },
-  { id: 'high-priority', label: 'High Priority' },
-  { id: 'ai-ml', label: 'AI / ML' },
-  { id: 'automation', label: 'Automation' },
-  { id: 'web-dev', label: 'Web Development' },
-  { id: 'stated-budget', label: 'Stated Budget' },
-  { id: 'needs-followup', label: 'Requires Follow-up' },
-  { id: 'promoted', label: 'Promoted Gigs' },
+const FILTER_CHIPS: { id: QuickFilter; label: string; activeColor: string }[] = [
+  { id: 'all', label: 'All', activeColor: 'bg-zinc-900 text-white border-zinc-900 dark:bg-zinc-100 dark:text-zinc-950' },
+  { id: 'high-priority', label: 'High Priority', activeColor: 'bg-rose-600 text-white border-rose-600' },
+  { id: 'ai-ml', label: 'AI / ML', activeColor: 'bg-violet-600 text-white border-violet-600' },
+  { id: 'automation', label: 'Automation', activeColor: 'bg-teal-600 text-white border-teal-600' },
+  { id: 'web-dev', label: 'Web Dev', activeColor: 'bg-blue-600 text-white border-blue-600' },
+  { id: 'stated-budget', label: 'Stated Budget', activeColor: 'bg-emerald-600 text-white border-emerald-600' },
+  { id: 'needs-followup', label: 'Follow-up', activeColor: 'bg-amber-500 text-white border-amber-500' },
+  { id: 'promoted', label: 'Promoted Gigs', activeColor: 'bg-indigo-600 text-white border-indigo-600' },
 ];
+
+function getDomainVariant(domain?: string | null): BadgeVariant {
+  switch (domain) {
+    case 'AI / ML':
+      return 'violet';
+    case 'Automation':
+      return 'teal';
+    case 'Web Development':
+      return 'blue';
+    case 'Hardware / IoT':
+      return 'amber';
+    case 'Cybersecurity':
+      return 'rose';
+    default:
+      return 'indigo';
+  }
+}
 
 export function ProblemsOpportunitiesPage({
   mode = 'problems',
@@ -107,13 +129,14 @@ export function ProblemsOpportunitiesPage({
     <div className="space-y-4">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-xl font-bold tracking-tight">
+          <h1 className="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
             {mode === 'opportunities'
               ? 'Engineering Opportunities'
               : 'Problems & Opportunities'}
           </h1>
-          <p className="text-xs text-slate-400">
-            {filtered.length} matching records • Convert field pain points into engineering gigs
+          <p className="text-xs text-zinc-500 dark:text-zinc-400">
+            {filtered.length} record{filtered.length === 1 ? '' : 's'} · Convert validated
+            operational pain points into engineering gigs
           </p>
         </div>
 
@@ -133,7 +156,7 @@ export function ProblemsOpportunitiesPage({
               )
             }
           >
-            <Download className="h-4 w-4" />
+            <Download className="h-3.5 w-3.5 text-teal-600" />
             CSV
           </Button>
           <Button
@@ -151,26 +174,26 @@ export function ProblemsOpportunitiesPage({
               )
             }
           >
-            <Download className="h-4 w-4" />
+            <Download className="h-3.5 w-3.5 text-emerald-600" />
             Excel
           </Button>
         </div>
       </div>
 
-      {/* Search + Quick Filter Chips */}
-      <Card className="space-y-3">
-        <div className="relative">
-          <Search className="pointer-events-none absolute left-3 top-3.5 h-4 w-4 text-slate-400" />
+      {/* Search + Colored Filter Pills */}
+      <div className="space-y-3">
+        <div className="relative max-w-md">
+          <Search className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-zinc-400" />
           <input
             type="search"
             className={`${inputBaseClass} pl-9`}
-            placeholder="Search problem title, business name, or solution..."
+            placeholder="Filter by problem, business, or solution..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
 
-        <div className="flex flex-wrap gap-2">
+        <div className="no-scrollbar flex gap-1.5 overflow-x-auto pb-1">
           {FILTER_CHIPS.map((chip) => {
             const active = activeFilter === chip.id;
             return (
@@ -179,10 +202,10 @@ export function ProblemsOpportunitiesPage({
                 type="button"
                 onClick={() => setActiveFilter(chip.id)}
                 className={cn(
-                  'min-h-[34px] rounded-full border px-3 py-1 text-xs font-medium transition-colors',
+                  'shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors',
                   active
-                    ? 'border-indigo-500 bg-indigo-600 text-white'
-                    : 'border-slate-700 bg-slate-900/50 text-slate-300 hover:border-slate-500 [.light_&]:border-slate-300 [.light_&]:bg-white [.light_&]:text-slate-700'
+                    ? chip.activeColor
+                    : 'border-stone-200 bg-white text-zinc-600 hover:bg-stone-50 hover:text-zinc-900 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-200'
                 )}
               >
                 {chip.label}
@@ -190,57 +213,70 @@ export function ProblemsOpportunitiesPage({
             );
           })}
         </div>
-      </Card>
+      </div>
 
-      {/* Problem / Opportunity Cards */}
       {filtered.length === 0 ? (
-        <Card className="py-10 text-center text-sm text-slate-400">
+        <div className="rounded-xl border border-stone-200 bg-white py-12 text-center text-sm text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900/90">
           No problems or opportunities match this filter.
-        </Card>
+        </div>
       ) : (
-        <div className="space-y-3">
+        <div className="divide-y divide-stone-100 overflow-hidden rounded-xl border border-stone-200/90 bg-white shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900/90">
           {filtered.map(({ problem, biz, survey, fin, opp }) => (
-            <Card key={problem.id} className="space-y-3">
+            <div key={problem.id} className="space-y-2.5 p-4 sm:p-5">
               <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <Badge variant="indigo">{problem.problem_code}</Badge>
-                    <h3 className="text-sm font-semibold">{problem.title}</h3>
+                    <span className="rounded bg-stone-100 px-1.5 py-0.5 text-[11px] font-bold text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
+                      {problem.problem_code}
+                    </span>
+                    <h3 className="text-[15px] font-bold text-zinc-900 dark:text-zinc-50">
+                      {problem.title}
+                    </h3>
                   </div>
-                  <div className="mt-1 text-xs text-slate-400">
+                  <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-zinc-500 dark:text-zinc-400">
                     <button
                       type="button"
                       onClick={() => biz && navigate(`/businesses/${biz.id}`)}
-                      className="font-medium text-indigo-400 hover:underline"
+                      className="inline-flex items-center gap-0.5 font-semibold text-blue-600 hover:underline dark:text-blue-400"
                     >
                       {biz?.business_name ?? 'Unknown Business'}
-                    </button>{' '}
-                    • {biz?.industry ?? '—'} • {problem.frequency}
+                      <ArrowUpRight className="h-3 w-3" />
+                    </button>
+                    <span>·</span>
+                    <span>{biz?.industry ?? '—'}</span>
+                    <span>·</span>
+                    <span>{problem.frequency}</span>
                   </div>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-1.5">
                   <Badge
                     variant={
-                      problem.priority === 'Critical' || problem.priority === 'High'
-                        ? 'danger'
-                        : problem.priority === 'Medium'
-                          ? 'warning'
-                          : 'neutral'
+                      problem.priority === 'Critical'
+                        ? 'rose'
+                        : problem.priority === 'High'
+                          ? 'amber'
+                          : problem.priority === 'Medium'
+                            ? 'blue'
+                            : 'emerald'
                     }
                   >
                     {problem.priority}
                   </Badge>
                   {opp?.technical_domain && (
-                    <Badge variant="indigo">{opp.technical_domain}</Badge>
+                    <Badge variant={getDomainVariant(opp.technical_domain)}>
+                      {opp.technical_domain}
+                    </Badge>
                   )}
                   <Badge
                     variant={
                       opp?.feasibility_status === 'Feasible'
-                        ? 'success'
+                        ? 'emerald'
                         : opp?.feasibility_status === 'Infeasible'
-                          ? 'danger'
-                          : 'neutral'
+                          ? 'rose'
+                          : opp?.feasibility_status === 'Needs Research'
+                            ? 'amber'
+                            : 'neutral'
                     }
                   >
                     {opp?.feasibility_status ?? 'Not Evaluated'}
@@ -248,35 +284,35 @@ export function ProblemsOpportunitiesPage({
                 </div>
               </div>
 
-              <p className="text-xs text-slate-300 [.light_&]:text-slate-700">
+              <p className="text-[13px] leading-relaxed text-zinc-600 dark:text-zinc-400">
                 {problem.impact || problem.description}
               </p>
 
               {opp?.proposed_solution && (
-                <div className="rounded-lg border border-slate-800/80 bg-slate-900/40 px-3 py-2 text-xs [.light_&]:border-slate-200 [.light_&]:bg-slate-50">
-                  <span className="font-medium text-indigo-300 [.light_&]:text-indigo-700">
-                    Proposed Solution:{' '}
+                <div className="rounded-r-lg border-l-3 border-violet-500 bg-violet-50/50 py-1.5 pl-3 pr-3 text-xs text-zinc-700 dark:border-violet-500 dark:bg-violet-950/25 dark:text-zinc-300">
+                  <span className="font-bold text-violet-900 dark:text-violet-300">
+                    Proposed solution:{' '}
                   </span>
                   {opp.proposed_solution}
                 </div>
               )}
 
-              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-800/70 pt-2.5 text-xs [.light_&]:border-slate-200">
-                <div className="flex flex-wrap gap-4 text-slate-400">
+              <div className="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
+                <div className="flex flex-wrap gap-4 text-zinc-500 dark:text-zinc-400">
                   <span>
                     Budget:{' '}
-                    <strong className="text-slate-200 [.light_&]:text-slate-800">
+                    <span className="tabular-nums font-bold text-emerald-700 dark:text-emerald-400">
                       {formatCurrencyINR(
                         fin?.proposed_budget,
                         fin?.proposed_budget_basis
                       )}
-                    </strong>
+                    </span>
                   </span>
                   <span>
-                    Proposal Interest:{' '}
-                    <strong className="text-slate-200 [.light_&]:text-slate-800">
+                    Proposal interest:{' '}
+                    <span className="font-semibold text-zinc-900 dark:text-zinc-200">
                       {survey?.commercial_data?.interestedInProposal ?? 'Unknown'}
-                    </strong>
+                    </span>
                   </span>
                 </div>
 
@@ -284,15 +320,24 @@ export function ProblemsOpportunitiesPage({
                   <Button
                     type="button"
                     size="sm"
-                    variant={opp.is_promoted_gig ? 'primary' : 'secondary'}
+                    variant={opp.is_promoted_gig ? 'emerald' : 'secondary'}
                     onClick={() => void handleTogglePromote(opp.id)}
                   >
-                    <Rocket className="h-3.5 w-3.5" />
-                    {opp.is_promoted_gig ? 'Promoted Gig' : 'Promote to Gig'}
+                    {opp.is_promoted_gig ? (
+                      <>
+                        <Check className="h-3.5 w-3.5" />
+                        Promoted Gig
+                      </>
+                    ) : (
+                      <>
+                        <Rocket className="h-3.5 w-3.5 text-violet-600 dark:text-violet-400" />
+                        Promote to Gig
+                      </>
+                    )}
                   </Button>
                 )}
               </div>
-            </Card>
+            </div>
           ))}
         </div>
       )}

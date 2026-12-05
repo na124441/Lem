@@ -1,188 +1,224 @@
 import { useNavigate } from 'react-router-dom';
 import {
   AlertTriangle,
+  ArrowRight,
   Building2,
   CalendarCheck,
   CheckCircle2,
-  ClipboardPlus,
   Clock,
   FileText,
+  Flame,
   Lightbulb,
-  TrendingUp,
+  Plus,
 } from 'lucide-react';
 import { useLem } from '@/context/LemContext';
 import { formatDateShort } from '@/lib/utils';
-import { Badge, Button, Card } from '@/components/ui/Primitives';
+import { Badge, Button } from '@/components/ui/Primitives';
 
 export function DashboardPage() {
   const navigate = useNavigate();
   const { loading, metrics, surveys, businesses, problems, drafts } = useLem();
 
   if (loading) {
-    return <div className="p-6 text-sm text-slate-400">Loading field intelligence...</div>;
+    return (
+      <div className="py-12 text-center text-sm text-zinc-500">
+        Loading field records...
+      </div>
+    );
   }
 
-  const statCards = [
+  const statItems = [
     {
-      label: 'Businesses Surveyed',
+      label: 'Businesses surveyed',
       value: metrics.totalBusinesses,
       icon: Building2,
-      accent: 'text-indigo-400',
+      iconBg: 'bg-blue-50 text-blue-600 dark:bg-blue-950/60 dark:text-blue-400',
+      borderTop: 'border-t-blue-500',
     },
     {
-      label: 'Surveyed Today',
+      label: 'Surveyed today',
       value: metrics.surveyedToday,
       icon: CalendarCheck,
-      accent: 'text-emerald-400',
+      iconBg: 'bg-teal-50 text-teal-600 dark:bg-teal-950/60 dark:text-teal-400',
+      borderTop: 'border-t-teal-500',
     },
     {
-      label: 'Operational Problems',
+      label: 'Operational problems',
       value: metrics.totalProblems,
       icon: AlertTriangle,
-      accent: 'text-amber-400',
+      iconBg: 'bg-amber-50 text-amber-600 dark:bg-amber-950/60 dark:text-amber-400',
+      borderTop: 'border-t-amber-500',
     },
     {
-      label: 'High-Priority Problems',
+      label: 'High / Critical priority',
       value: metrics.highPriorityProblems,
-      icon: TrendingUp,
-      accent: 'text-rose-400',
+      icon: Flame,
+      iconBg: 'bg-rose-50 text-rose-600 dark:bg-rose-950/60 dark:text-rose-400',
+      borderTop: 'border-t-rose-500',
     },
     {
-      label: 'Engineering Opportunities',
+      label: 'Engineering opportunities',
       value: metrics.potentialOpportunities,
       icon: Lightbulb,
-      accent: 'text-indigo-400',
+      iconBg: 'bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-400',
+      borderTop: 'border-t-violet-500',
     },
     {
-      label: 'Proposal Interest',
+      label: 'Proposal interest',
       value: metrics.interestedInProposals,
       icon: FileText,
-      accent: 'text-emerald-400',
+      iconBg: 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/60 dark:text-emerald-400',
+      borderTop: 'border-t-emerald-500',
     },
     {
-      label: 'Follow-up Tasks',
+      label: 'Open follow-ups',
       value: metrics.pendingFollowups,
       icon: Clock,
-      accent: 'text-amber-400',
+      iconBg: 'bg-orange-50 text-orange-600 dark:bg-orange-950/60 dark:text-orange-400',
+      borderTop: 'border-t-orange-500',
     },
     {
-      label: 'Completion Rate',
+      label: 'Completion rate',
       value: `${metrics.completionRate}%`,
-      sub: `${metrics.completedSurveys}/${metrics.totalSurveys} surveys`,
+      note: `${metrics.completedSurveys} of ${metrics.totalSurveys}`,
       icon: CheckCircle2,
-      accent: 'text-emerald-400',
+      iconBg: 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/60 dark:text-emerald-400',
+      borderTop: 'border-t-emerald-500',
     },
   ];
 
   return (
     <div className="space-y-6">
-      {/* Header + Prominent CTA */}
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      {/* Header */}
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h1 className="text-xl font-bold tracking-tight sm:text-2xl">
-            Field Research Dashboard
+          <h1 className="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-2xl">
+            Field Research Overview
           </h1>
-          <p className="text-xs text-slate-400 sm:text-sm">
-            Knowledge Park 2 (KP2), Greater Noida — Business Technical Need Assessments
+          <p className="mt-0.5 text-[13px] text-zinc-500 dark:text-zinc-400">
+            Live BTNA metrics persisted across Knowledge Park 2, Greater Noida.
           </p>
         </div>
 
         <Button
-          size="lg"
+          size="md"
+          variant="accent"
           onClick={() => navigate('/survey/new')}
-          className="w-full sm:w-auto shadow-sm"
+          className="w-full sm:w-auto"
         >
-          <ClipboardPlus className="h-5 w-5" />
-          + Start New BTNA
+          <Plus className="h-4 w-4" />
+          Start New BTNA
         </Button>
       </div>
 
-      {/* In-progress drafts banner */}
+      {/* Draft Resume Strip */}
       {drafts.length > 0 && (
-        <Card className="border-amber-500/30 bg-amber-500/5">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <div className="text-sm font-semibold text-amber-300">
-                {drafts.length} Incomplete Survey Draft{drafts.length > 1 ? 's' : ''}
-              </div>
-              <div className="text-xs text-slate-400">
-                Latest: {drafts[0].businessName || 'Untitled Business'} (Step{' '}
-                {drafts[0].currentStep + 1} of 8)
-              </div>
-            </div>
-            <Button
-              size="sm"
-              variant="secondary"
-              onClick={() => navigate(`/survey/draft/${drafts[0].id}`)}
-            >
-              Resume Draft
-            </Button>
+        <div className="flex flex-col gap-2 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3 sm:flex-row sm:items-center sm:justify-between dark:border-amber-900/50 dark:bg-amber-950/30">
+          <div className="text-[13px]">
+            <span className="font-bold text-amber-900 dark:text-amber-200">
+              {drafts.length} draft assessment{drafts.length > 1 ? 's' : ''} in progress
+            </span>
+            <span className="ml-2 text-amber-800/80 dark:text-amber-300/80">
+              {drafts[0].businessName || 'Untitled Business'} — Step{' '}
+              {drafts[0].currentStep + 1} of 8
+            </span>
           </div>
-        </Card>
+          <Button
+            size="sm"
+            variant="secondary"
+            onClick={() => navigate(`/survey/draft/${drafts[0].id}`)}
+          >
+            Resume draft
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Button>
+        </div>
       )}
 
-      {/* 8 KPI Cards */}
+      {/* Color-Accented KPI Cards */}
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        {statCards.map((item) => {
+        {statItems.map((item) => {
           const Icon = item.icon;
           return (
-            <Card key={item.label} className="p-3.5 sm:p-4">
+            <div
+              key={item.label}
+              className={`rounded-xl border border-stone-200/90 border-t-2 ${item.borderTop} bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90`}
+            >
               <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-medium text-slate-400">{item.label}</span>
-                <Icon className={`h-4 w-4 ${item.accent}`} />
+                <span className="text-xs font-semibold text-zinc-500 dark:text-zinc-400">
+                  {item.label}
+                </span>
+                <span
+                  className={`inline-flex h-7 w-7 items-center justify-center rounded-lg ${item.iconBg}`}
+                >
+                  <Icon className="h-3.5 w-3.5" />
+                </span>
               </div>
-              <div className="mt-2 text-2xl font-bold tracking-tight">{item.value}</div>
-              {item.sub && <div className="mt-0.5 text-[11px] text-slate-400">{item.sub}</div>}
-            </Card>
+              <div className="mt-2 flex items-baseline gap-2">
+                <span className="tabular-nums text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
+                  {item.value}
+                </span>
+                {item.note && (
+                  <span className="tabular-nums text-xs text-zinc-500 dark:text-zinc-400">
+                    ({item.note})
+                  </span>
+                )}
+              </div>
+            </div>
           );
         })}
       </div>
 
       {/* Recent Activity */}
-      <div className="grid gap-4 lg:grid-cols-2">
-        <Card>
-          <div className="mb-3 flex items-center justify-between">
-            <h2 className="text-sm font-semibold">Recent Surveys</h2>
+      <div className="grid gap-5 lg:grid-cols-2">
+        {/* Recent Surveys */}
+        <section className="overflow-hidden rounded-xl border border-stone-200/90 bg-white shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90">
+          <div className="flex items-center justify-between border-b border-stone-200 bg-blue-50/40 px-4 py-3 dark:border-zinc-800 dark:bg-blue-950/20">
+            <h2 className="text-[13px] font-bold text-zinc-900 dark:text-zinc-100">
+              Recent Surveys
+            </h2>
             <button
               type="button"
               onClick={() => navigate('/history')}
-              className="text-xs text-indigo-400 hover:underline"
+              className="text-xs font-semibold text-blue-600 hover:underline dark:text-blue-400"
             >
-              View all
+              View all →
             </button>
           </div>
 
           {surveys.length === 0 ? (
-            <p className="py-6 text-center text-xs text-slate-400">
-              No surveys recorded yet. Tap + Start New BTNA to begin.
-            </p>
+            <div className="px-4 py-10 text-center text-xs text-zinc-500">
+              No surveys recorded yet. Start your first BTNA above.
+            </div>
           ) : (
-            <div className="space-y-2.5">
-              {surveys.slice(0, 5).map((s) => {
+            <div className="divide-y divide-stone-100 dark:divide-zinc-800">
+              {surveys.slice(0, 6).map((s) => {
                 const biz = businesses.find((b) => b.id === s.business_id);
                 const pCount = problems.filter((p) => p.survey_id === s.id).length;
                 return (
                   <div
                     key={s.id}
                     onClick={() => biz && navigate(`/businesses/${biz.id}`)}
-                    className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-slate-800/70 bg-slate-900/40 p-3 hover:border-indigo-500/50 [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
+                    className="flex cursor-pointer items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-stone-50/80 dark:hover:bg-zinc-800/40"
                   >
                     <div className="min-w-0">
-                      <div className="truncate text-sm font-medium">
+                      <div className="truncate text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">
                         {biz?.business_name ?? 'Unknown Business'}
                       </div>
-                      <div className="text-xs text-slate-400">
-                        {formatDateShort(s.survey_date)} • {pCount} problem
-                        {pCount === 1 ? '' : 's'}
+                      <div className="mt-0.5 flex items-center gap-2 text-xs text-zinc-500 dark:text-zinc-400">
+                        <span className="tabular-nums">{formatDateShort(s.survey_date)}</span>
+                        <span>·</span>
+                        <span>
+                          {pCount} problem{pCount === 1 ? '' : 's'}
+                        </span>
                       </div>
                     </div>
                     <Badge
                       variant={
                         s.status === 'Completed'
-                          ? 'success'
+                          ? 'emerald'
                           : s.status === 'Follow-up Required'
-                            ? 'warning'
-                            : 'neutral'
+                            ? 'amber'
+                            : 'blue'
                       }
                     >
                       {s.status}
@@ -192,47 +228,59 @@ export function DashboardPage() {
               })}
             </div>
           )}
-        </Card>
+        </section>
 
-        <Card>
-          <div className="mb-3 flex items-center justify-between">
-            <h2 className="text-sm font-semibold">Latest Identified Problems</h2>
+        {/* Latest Problems */}
+        <section className="overflow-hidden rounded-xl border border-stone-200/90 bg-white shadow-[0_1px_3px_rgba(24,24,27,0.04)] dark:border-zinc-800 dark:bg-zinc-900/90">
+          <div className="flex items-center justify-between border-b border-stone-200 bg-rose-50/40 px-4 py-3 dark:border-zinc-800 dark:bg-rose-950/20">
+            <h2 className="text-[13px] font-bold text-zinc-900 dark:text-zinc-100">
+              Identified Operational Problems
+            </h2>
             <button
               type="button"
               onClick={() => navigate('/problems')}
-              className="text-xs text-indigo-400 hover:underline"
+              className="text-xs font-semibold text-rose-600 hover:underline dark:text-rose-400"
             >
-              Browse all
+              Browse all →
             </button>
           </div>
 
           {problems.length === 0 ? (
-            <p className="py-6 text-center text-xs text-slate-400">
+            <div className="px-4 py-10 text-center text-xs text-zinc-500">
               No operational problems captured yet.
-            </p>
+            </div>
           ) : (
-            <div className="space-y-2.5">
-              {problems.slice(0, 5).map((p) => {
+            <div className="divide-y divide-stone-100 dark:divide-zinc-800">
+              {problems.slice(0, 6).map((p) => {
                 const biz = businesses.find((b) => b.id === p.business_id);
                 return (
                   <div
                     key={p.id}
                     onClick={() => navigate('/problems')}
-                    className="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-slate-800/70 bg-slate-900/40 p-3 hover:border-indigo-500/50 [.light_&]:border-slate-200 [.light_&]:bg-slate-50"
+                    className="flex cursor-pointer items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-stone-50/80 dark:hover:bg-zinc-800/40"
                   >
                     <div className="min-w-0">
-                      <div className="truncate text-sm font-medium">{p.title}</div>
-                      <div className="truncate text-xs text-slate-400">
-                        {biz?.business_name ?? '—'} • {p.frequency}
+                      <div className="flex items-center gap-2">
+                        <span className="rounded bg-stone-100 px-1.5 py-0.5 text-[10px] font-bold text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400">
+                          {p.problem_code}
+                        </span>
+                        <span className="truncate text-[13px] font-semibold text-zinc-900 dark:text-zinc-100">
+                          {p.title}
+                        </span>
+                      </div>
+                      <div className="mt-0.5 truncate text-xs text-zinc-500 dark:text-zinc-400">
+                        {biz?.business_name ?? '—'} · {p.frequency}
                       </div>
                     </div>
                     <Badge
                       variant={
-                        p.priority === 'Critical' || p.priority === 'High'
-                          ? 'danger'
-                          : p.priority === 'Medium'
-                            ? 'warning'
-                            : 'neutral'
+                        p.priority === 'Critical'
+                          ? 'rose'
+                          : p.priority === 'High'
+                            ? 'amber'
+                            : p.priority === 'Medium'
+                              ? 'blue'
+                              : 'emerald'
                       }
                     >
                       {p.priority}
@@ -242,7 +290,7 @@ export function DashboardPage() {
               })}
             </div>
           )}
-        </Card>
+        </section>
       </div>
     </div>
   );

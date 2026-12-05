@@ -26,10 +26,12 @@ export function StepCommercial({
   return (
     <div className="space-y-4">
       <Card className="space-y-4">
-        <div>
-          <h2 className="text-base font-semibold">Section G — Commercial Opportunity</h2>
-          <p className="text-xs text-slate-400">
-            Capture proposal interest, decision-maker info, and explicit follow-up consent.
+        <div className="border-b border-zinc-100 pb-3 dark:border-zinc-800">
+          <h2 className="text-base font-semibold text-zinc-950 dark:text-zinc-50">
+            Section G — Commercial Opportunity
+          </h2>
+          <p className="text-xs text-zinc-500 dark:text-zinc-400">
+            Proposal interest, decision-maker info, and explicit follow-up consent.
           </p>
         </div>
 
@@ -109,9 +111,11 @@ export function StepCommercial({
       </Card>
 
       <Card className="space-y-4">
-        <h3 className="text-sm font-semibold">Follow-up Consent & Scheduling</h3>
+        <h3 className="border-b border-zinc-100 pb-2.5 text-sm font-semibold text-zinc-900 dark:border-zinc-800 dark:text-zinc-100">
+          Follow-up Consent & Scheduling
+        </h3>
 
-        <label className="flex min-h-[44px] cursor-pointer items-center gap-3 rounded-lg border border-slate-700/80 bg-slate-900/40 px-3.5 py-2.5 [.light_&]:border-slate-300 [.light_&]:bg-slate-50">
+        <label className="flex min-h-[44px] cursor-pointer items-center gap-3 rounded-md border border-zinc-200 bg-zinc-50/70 px-3.5 py-2.5 dark:border-zinc-800 dark:bg-zinc-950">
           <input
             type="checkbox"
             checked={value.followupPermission}
@@ -126,13 +130,13 @@ export function StepCommercial({
                   : 'Not Required',
               })
             }
-            className="h-5 w-5 rounded border-slate-600 text-indigo-600 focus:ring-indigo-500"
+            className="h-4 w-4 rounded border-zinc-300 text-blue-600 focus:ring-blue-600"
           />
           <div>
-            <div className="text-sm font-medium">
+            <div className="text-[13px] font-medium text-zinc-900 dark:text-zinc-100">
               Explicit Follow-up Permission Granted
             </div>
-            <div className="text-xs text-slate-400">
+            <div className="text-xs text-zinc-500 dark:text-zinc-400">
               Confirm interviewee consented to being contacted about a technical solution.
             </div>
           </div>
@@ -141,7 +145,7 @@ export function StepCommercial({
         {value.followupPermission && (
           <div className="grid gap-4 sm:grid-cols-3">
             <div>
-              <FieldLabel>Follow-up Contact Preference</FieldLabel>
+              <FieldLabel>Contact Preference</FieldLabel>
               <input
                 type="text"
                 className={inputBaseClass}

@@ -63,11 +63,13 @@ export function StepOperations({
   };
 
   return (
-    <Card className="space-y-4">
-      <div>
-        <h2 className="text-base font-semibold">Section B — Business Operations</h2>
-        <p className="text-xs text-slate-400">
-          Understand daily workflows, staffing, and manual bottlenecks.
+    <Card className="space-y-5">
+      <div className="border-b border-zinc-100 pb-3 dark:border-zinc-800">
+        <h2 className="text-base font-semibold text-zinc-950 dark:text-zinc-50">
+          Section B — Business Operations
+        </h2>
+        <p className="text-xs text-zinc-500 dark:text-zinc-400">
+          Daily workflows, staffing, and repetitive manual bottlenecks.
         </p>
       </div>
 
@@ -102,7 +104,7 @@ export function StepOperations({
         </div>
 
         <div>
-          <FieldLabel>Activity Consuming Most Employee Time</FieldLabel>
+          <FieldLabel>Most Time-Consuming Activity</FieldLabel>
           <input
             type="text"
             className={inputBaseClass}
@@ -113,7 +115,7 @@ export function StepOperations({
         </div>
       </div>
 
-      <div>
+      <div className="border-t border-zinc-100 pt-4 dark:border-zinc-800">
         <FieldLabel>Major Daily Business Operations</FieldLabel>
         <MultiChipSelect
           options={COMMON_DAILY_OPS}
@@ -125,7 +127,7 @@ export function StepOperations({
             onChange({ ...value, dailyOperations: [...next, ...customOnes] });
           }}
         />
-        <div className="mt-2 flex gap-2">
+        <div className="mt-2.5 flex gap-2">
           <input
             type="text"
             className={inputBaseClass}
@@ -140,7 +142,7 @@ export function StepOperations({
         </div>
       </div>
 
-      <div>
+      <div className="border-t border-zinc-100 pt-4 dark:border-zinc-800">
         <FieldLabel>Repetitive Manual Activities</FieldLabel>
         <MultiChipSelect
           options={COMMON_MANUAL_TASKS}
@@ -154,7 +156,7 @@ export function StepOperations({
             onChange({ ...value, repetitiveManualActivities: [...next, ...customOnes] });
           }}
         />
-        <div className="mt-2 flex gap-2">
+        <div className="mt-2.5 flex gap-2">
           <input
             type="text"
             className={inputBaseClass}
@@ -169,7 +171,7 @@ export function StepOperations({
         </div>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4 border-t border-zinc-100 pt-4 sm:grid-cols-2 dark:border-zinc-800">
         <div>
           <FieldLabel>Supplier, Distributor & Client Relationships</FieldLabel>
           <textarea
