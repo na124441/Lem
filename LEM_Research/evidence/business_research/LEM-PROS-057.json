@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-057",
+  "business_name": "MANYACARE HealthCity",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Central Pari Chowk Medical Hub, Greater Noida, UP",
+    "official_website": "https://www.manyacarehealthcity.com",
+    "official_email": "info@manyacare.com",
+    "official_phone": "+91-9953239561; +91-9953239562",
+    "decision_maker_name": "Dr. Jay Shankarr",
+    "decision_maker_designation": "Founder & Director / Lead Physician (MD)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "manyacarehealthcity.com; physiciancenter.in",
+    "contact_verification": "Verified"
+  },
+  "operational_profile": {
+    "description": "Integrated multispecialty clinic, pathology diagnostics, digital radiology/ECG, and home-healthcare provider operating under Dr. Jay Shankarr (Shankarr Diabetes Care Center / ManyaCare HealthCity). Main physical hubs are in Tech Zone IV (Spring Meadows Market) and Sector 12, Greater Noida West, with doorstep home sample collection and care coverage across Pari Chowk, Alpha/Omega sectors, and Greater Noida West.",
+    "industry": "Clinics & Healthcare Providers",
+    "scale": "Medium (2 main campuses plus localized collection hubs and residential-society doorstep diagnostics network)",
+    "technology_maturity": "Medium",
+    "notes": "Runs separate phone lines for OPD/appointments (+91-9953239561) and lab/home collection (+91-9953239562), operating 7:00 AM - 11:00 PM Mon-Sat. Coordinates multi-hub OPD referrals, diabetic chronic care follow-ups, and phlebotomist dispatch across Greater Noida residential societies."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 16,
+    "imp": 16,
+    "acc": 13,
+    "ev": 12,
+    "loc": 5,
+    "total": 82,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@manyacare.com) + Phone (+91-9953239561)",
+  "hypotheses": [
+    {
+      "id": "HYP-057-1",
+      "problem": "Manual coordination of doorstep phlebotomist dispatch, sample chain-of-custody, and slot scheduling across Pari Chowk, Alpha/Omega, and Greater Noida West.",
+      "process": "Clinic/Lab Workflow & LIS Integration",
+      "evidence": "Runs separate phone lines for OPD/appointments (+91-9953239561) and lab/home collection (+91-9953239562), operating 7:00 AM - 11:00 PM Mon-Sat. Coordinates multi-hub OPD referrals, diabetic chronic care follow-ups, and phlebotomist dispatch across Greater Noida residential societies.",
+      "url": "https://www.manyacarehealthcity.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: manual coordination of doorstep phlebotomist dispatch, sample chain-of-custody, and slot scheduling across pari chowk, alpha/omega, and greater noida west.",
+      "question": "During your day-to-day operations at MANYACARE HealthCity, how does your team currently handle manual coordination of doorstep phlebotomist dispatch, sample chain-of-custody, and slot scheduling across pari chowk, alpha/omega, and greater noida west?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-057-2",
+      "problem": "Fragmented patient records across chronic diabetes follow-ups, multi-location OPD consultations, and NABL pathology report delivery.",
+      "process": "Field Phlebotomy Dispatch System",
+      "evidence": "Runs separate phone lines for OPD/appointments (+91-9953239561) and lab/home collection (+91-9953239562), operating 7:00 AM - 11:00 PM Mon-Sat. Coordinates multi-hub OPD referrals, diabetic chronic care follow-ups, and phlebotomist dispatch across Greater Noida residential societies.",
+      "url": "https://www.manyacarehealthcity.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented patient records across chronic diabetes follow-ups, multi-location opd consultations, and nabl pathology report delivery.",
+      "question": "During your day-to-day operations at MANYACARE HealthCity, how does your team currently handle fragmented patient records across chronic diabetes follow-ups, multi-location opd consultations, and nabl pathology report delivery?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-057-3",
+      "problem": "High phone-based appointment and home-collection booking load during extended 7 AM - 11 PM operating hours.",
+      "process": "Automated Patient Follow-up & WhatsApp Booking",
+      "evidence": "Runs separate phone lines for OPD/appointments (+91-9953239561) and lab/home collection (+91-9953239562), operating 7:00 AM - 11:00 PM Mon-Sat. Coordinates multi-hub OPD referrals, diabetic chronic care follow-ups, and phlebotomist dispatch across Greater Noida residential societies.",
+      "url": "https://www.manyacarehealthcity.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: high phone-based appointment and home-collection booking load during extended 7 am - 11 pm operating hours.",
+      "question": "During your day-to-day operations at MANYACARE HealthCity, how does your team currently handle high phone-based appointment and home-collection booking load during extended 7 am - 11 pm operating hours?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.manyacarehealthcity.com",
+    "https://physiciancenter.in",
+    "https://www.eka.care"
+  ]
+}

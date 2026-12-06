@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-068",
+  "business_name": "Ecotech Industries",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Greater Noida Ecotech Zone, UP",
+    "official_website": "https://ecotechindustries.co.in",
+    "official_email": "info@ecotechindustries.co.in",
+    "official_phone": "+91-9220714899",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "ecotechindustries.co.in; indiamart.com",
+    "contact_verification": "Partially Verified (official website ecotechindustries.co.in, email, and phone verified for Special Purpose Machines; corporate office points to Okhla New Delhi while CSV lists Greater Noida Ecotech Zone via IndiaMART; leadership names not publicly listed)"
+  },
+  "operational_profile": {
+    "description": "Designer and manufacturer of customized Special Purpose Machines (SPMs) and automated industrial test rigs—including high-pressure leak test benches (up to 1,000 bar), hydrostatic burst/proof test rigs (up to 5,000 bar), PVT/impulse endurance rigs, and flushing systems for hoses, tubes, CNG cylinders, and valves.",
+    "industry": "Manufacturing & Industrial Suppliers / Special Purpose Machines (SPM)",
+    "scale": "Small-Medium",
+    "technology_maturity": "Medium",
+    "notes": "Has an active corporate website (ecotechindustries.co.in) detailing custom SPM engineering and NCR industrial reach, though listed office details point to Okhla, New Delhi while trade listings also reference Greater Noida Ecotech Zone. Engineer-to-order test rigs require tight CAD/BOM revision control and milestone billing."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 10,
+    "ev": 12,
+    "loc": 5,
+    "total": 83,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@ecotechindustries.co.in) + Phone (+91-9220714899)",
+  "hypotheses": [
+    {
+      "id": "HYP-068-1",
+      "problem": "Engineer-to-order BOM costing, engineering change-order (ECO) tracking, and custom PLC/hydraulic component procurement delays.",
+      "process": "Engineer-to-Order (ETO) ERP & BOM/ECO Control",
+      "evidence": "Has an active corporate website (ecotechindustries.co.in) detailing custom SPM engineering and NCR industrial reach, though listed office details point to Okhla, New Delhi while trade listings also reference Greater Noida Ecotech Zone. Engineer-to-order test rigs require tight CAD/BOM revision control and milestone billing.",
+      "url": "https://ecotechindustries.co.in",
+      "confidence": "High",
+      "category": "Automation and Robotics",
+      "intervention": "Practical automation and robotics workflow addressing: engineer-to-order bom costing, engineering change-order (eco) tracking, and custom plc/hydraulic component procurement delays.",
+      "question": "During your day-to-day operations at Ecotech Industries, how does your team currently handle engineer-to-order bom costing, engineering change-order (eco) tracking, and custom plc/hydraulic component procurement delays?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-068-2",
+      "problem": "Lack of real-time shop-floor WIP visibility and Factory Acceptance Test (FAT) documentation workflows for custom SPM builds.",
+      "process": "Shop-Floor WIP & FAT Quality Workflow",
+      "evidence": "Has an active corporate website (ecotechindustries.co.in) detailing custom SPM engineering and NCR industrial reach, though listed office details point to Okhla, New Delhi while trade listings also reference Greater Noida Ecotech Zone. Engineer-to-order test rigs require tight CAD/BOM revision control and milestone billing.",
+      "url": "https://ecotechindustries.co.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: lack of real-time shop-floor wip visibility and factory acceptance test (fat) documentation workflows for custom spm builds.",
+      "question": "During your day-to-day operations at Ecotech Industries, how does your team currently handle lack of real-time shop-floor wip visibility and factory acceptance test (fat) documentation workflows for custom spm builds?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-068-3",
+      "problem": "Manual technical RFQ scoping and multi-stage quote follow-up across B2B portals and direct website inquiries.",
+      "process": "Technical RFQ/CPQ System",
+      "evidence": "Has an active corporate website (ecotechindustries.co.in) detailing custom SPM engineering and NCR industrial reach, though listed office details point to Okhla, New Delhi while trade listings also reference Greater Noida Ecotech Zone. Engineer-to-order test rigs require tight CAD/BOM revision control and milestone billing.",
+      "url": "https://ecotechindustries.co.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual technical rfq scoping and multi-stage quote follow-up across b2b portals and direct website inquiries.",
+      "question": "During your day-to-day operations at Ecotech Industries, how does your team currently handle manual technical rfq scoping and multi-stage quote follow-up across b2b portals and direct website inquiries?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://ecotechindustries.co.in",
+    "https://www.indiamart.com"
+  ]
+}

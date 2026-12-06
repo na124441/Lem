@@ -1,0 +1,71 @@
+{
+  "business_id": "LEM-PROS-090",
+  "business_name": "HLL EMC-EMI Testing Lab",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "PSU_GOVT",
+    "note": "HLL Lifecare Govt of India PSU compliance testing lab"
+  },
+  "verified_facts": {
+    "address": "B-14A, Sector 62, Noida, UP 201307",
+    "official_website": "https://www.lifecarehll.com",
+    "official_email": "infoemcemi@lifecarehll.com, infoemc-emi@lifecarehll.com, emcemicare@lifecarehll.com",
+    "official_phone": "+91-120-4071500, +91-9871634825, +91-9431097214",
+    "decision_maker_name": "Dr. Anitha Thampi",
+    "decision_maker_designation": "Chairman & Managing Director (Parent PSU: HLL Lifecare Limited; Technical Ops Director: Benny Joseph)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "lifecarehll.com, bis.gov.in, emclatest.com",
+    "contact_verification": "Verified via HLL Lifecare official site, BIS lab directory, and CDSCO registration records"
+  },
+  "operational_profile": {
+    "description": "Located at B-14A, Sector 62, Noida, the HLL EMC-EMI Testing Lab is a specialized facility under HLL Lifecare Limited (Govt. of India enterprise), NABL accredited to ISO/IEC 17025:2017 (TC-11078) and registered with CDSCO (TL/MD/2023/000002) for Medical Device Rules 2017 compliance. Equipped with a 3-meter Semi-Anechoic Chamber and instrumentation for IEC 60601-1-2, CISPR 11 radiated/conducted emissions, ESD, surge, EFT, and immunity testing of medical electrical equipment.",
+    "industry": "Medical Device EMC/EMI Testing & Regulatory Certification Lab",
+    "scale": "Medium",
+    "technology_maturity": "Medium-High",
+    "notes": "Public-sector specialized compliance lab with high instrumentation sophistication (3m SAC) serving medical device manufacturers seeking CDSCO/BIS clearance. Procurement and client slot booking follow PSU administrative processes."
+  },
+  "scoring_100pt": {
+    "eng": 15,
+    "comp": 16,
+    "imp": 10,
+    "acc": 6,
+    "ev": 11,
+    "loc": 4,
+    "total": 62,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-090-1",
+      "problem": "Anechoic chamber test-slot scheduling bottlenecks and pre-test DUT readiness/document verification delays for medical device OEMs",
+      "process": "Lab Scheduling & Client Portal",
+      "evidence": "Public-sector specialized compliance lab with high instrumentation sophistication (3m SAC) serving medical device manufacturers seeking CDSCO/BIS clearance. Procurement and client slot booking follow PSU administrative processes.",
+      "url": "https://www.lifecarehll.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: anechoic chamber test-slot scheduling bottlenecks and pre-test dut readiness/document verification delays for medical device oems",
+      "question": "During your day-to-day operations at HLL EMC-EMI Testing Lab, how does your team currently handle anechoic chamber test-slot scheduling bottlenecks and pre-test dut readiness/document verification delays for medical device oems?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-090-2",
+      "problem": "Manual compilation of multi-standard (IEC 60601-1-2 / CISPR 11) raw instrument logs into ISO/IEC 17025 NABL-compliant test reports",
+      "process": "Automated Test Report Generation (LIMS)",
+      "evidence": "Public-sector specialized compliance lab with high instrumentation sophistication (3m SAC) serving medical device manufacturers seeking CDSCO/BIS clearance. Procurement and client slot booking follow PSU administrative processes.",
+      "url": "https://www.lifecarehll.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual compilation of multi-standard (iec 60601-1-2 / cispr 11) raw instrument logs into iso/iec 17025 nabl-compliant test reports",
+      "question": "During your day-to-day operations at HLL EMC-EMI Testing Lab, how does your team currently handle manual compilation of multi-standard (iec 60601-1-2 / cispr 11) raw instrument logs into iso/iec 17025 nabl-compliant test reports?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://www.lifecarehll.com",
+    "https://www.bis.gov.in",
+    "https://emclatest.com"
+  ]
+}

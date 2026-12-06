@@ -1,12 +1,14 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
+  Award,
   Bookmark,
   CheckCircle2,
   Clock,
   MapPin,
   Send,
+  ShieldAlert,
   ShieldCheck,
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
@@ -17,6 +19,7 @@ import {
   submitGigApplication,
   toggleGigBookmark,
 } from '@/services/marketplaceService';
+import { computeTransparentGigMatch } from '@/services/ecosystemService';
 import { formatDateShort } from '@/lib/utils';
 import type { GigApplication, MarketplaceGig } from '@/types/marketplace';
 import {
@@ -31,7 +34,7 @@ import {
 export function GigDetailPage() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const { authUser, profile } = useAuth();
+  const { authUser, profile, engineer, skills, certifications } = useAuth();
 
   const [gig, setGig] = useState<MarketplaceGig | null>(null);
   const [loading, setLoading] = useState(true);
@@ -43,6 +46,9 @@ export function GigDetailPage() {
   const [problemUnderstanding, setProblemUnderstanding] = useState('');
   const [proposedSolution, setProposedSolution] = useState('');
   const [technicalApproach, setTechnicalApproach] = useState('');
+  const [techStackText, setTechStackText] = useState('');
+  const [implementationPlan, setImplementationPlan] = useState('');
+  const [risksDependencies, setRisksDependencies] = useState('');
   const [relevantExperience, setRelevantExperience] = useState('');
   const [portfolioRefs, setPortfolioRefs] = useState('');
   const [clarifications, setClarifications] = useState('');
@@ -83,6 +89,11 @@ export function GigDetailPage() {
       active = false;
     };
   }, [id, profile]);
+
+  const compatibility = useMemo(() => {
+    if (!gig || profile?.role !== 'engineer') return null;
+    return computeTransparentGigMatch(gig, engineer, skills, certifications);
+  }, [gig, profile, engineer, skills, certifications]);
 
   if (loading) {
     return (
@@ -131,6 +142,12 @@ export function GigDetailPage() {
       navigate('/login');
       return;
     }
+    if (compatibility && !compatibility.eligible) {
+      setErrorMsg(
+        `Required certification missing: ${gig.required_certification_category} (${gig.required_certification_level ?? 'LEM Verified'}).`
+      );
+      return;
+    }
     setSubmitting(true);
     setErrorMsg(null);
     try {
@@ -142,6 +159,12 @@ export function GigDetailPage() {
         problem_understanding: problemUnderstanding,
         proposed_solution: proposedSolution,
         technical_approach: technicalApproach,
+        technology_stack: techStackText
+          .split(',')
+          .map((t) => t.trim())
+          .filter(Boolean),
+        implementation_plan: implementationPlan,
+        risks_dependencies: risksDependencies,
         relevant_experience: relevantExperience,
         portfolio_references: portfolioRefs,
         clarifications_needed: clarifications,
@@ -152,14 +175,14 @@ export function GigDetailPage() {
       setExistingApp(app);
       setShowApplyForm(false);
     } catch (err) {
-      setErrorMsg(err instanceof Error ? err.message : 'Failed to submit application.');
+      setErrorMsg(err instanceof Error ? err.message : 'Failed to submit proposal.');
     } finally {
       setSubmitting(false);
     }
   };
 
   return (
-    <div className="mx-auto max-w-4xl space-y-5">
+    <div className="mx-auto max-w-4xl space-y-5 pb-10">
       <div className="flex items-center justify-between gap-2">
         <Button variant="secondary" size="sm" onClick={() => navigate('/gigs')}>
           <ArrowLeft className="h-4 w-4" />
@@ -184,7 +207,13 @@ export function GigDetailPage() {
           {gig.business_verification_status === 'Verified' && (
             <Badge variant="emerald">
               <CheckCircle2 className="h-3 w-3" />
-              Verified Business
+              Verified Organization
+            </Badge>
+          )}
+          {gig.required_certification_category && (
+            <Badge variant="warning">
+              <Award className="h-3 w-3" />
+              Requires {gig.required_certification_category} ({gig.required_certification_level ?? 'LEM Verified'})
             </Badge>
           )}
           <Badge variant="neutral">{gig.publication_status}</Badge>
@@ -201,10 +230,10 @@ export function GigDetailPage() {
             </span>
             <span>·</span>
             <span>{gig.work_mode}</span>
-            {gig.published_at && (
+            {gig.application_deadline && (
               <>
                 <span>·</span>
-                <span>Published {formatDateShort(gig.published_at)}</span>
+                <span>Deadline: {formatDateShort(gig.application_deadline)}</span>
               </>
             )}
           </div>
@@ -233,11 +262,44 @@ export function GigDetailPage() {
         </div>
       </Card>
 
-      {/* Problem Description */}
+      {/* Transparent Compatibility Analysis for Solvers */}
+      {compatibility && (
+        <Card tone={compatibility.eligible ? 'mint' : 'surface'} className="space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="text-sm font-bold">
+              Gig Compatibility Analysis (Transparent Rule Match)
+            </div>
+            <Badge variant={compatibility.eligible ? 'lime' : 'danger'}>
+              {compatibility.score}% Match · {compatibility.certificationStatus}
+            </Badge>
+          </div>
+          <ul className="space-y-1 text-xs opacity-90">
+            {compatibility.explanation.map((line) => (
+              <li key={line}>• {line}</li>
+            ))}
+          </ul>
+          {!compatibility.eligible && (
+            <Button
+              size="sm"
+              variant="accent"
+              onClick={() => navigate('/engineer/skillgate')}
+            >
+              Qualify in {gig.required_certification_category} via SkillGate →
+            </Button>
+          )}
+        </Card>
+      )}
+
+      {/* Problem Statement & Context */}
       <Card className="space-y-4">
-        <h2 className="text-base font-bold">Problem Description</h2>
-        <p className="text-sm leading-relaxed text-zinc-600 dark:text-[#9ca396]">
-          {gig.published_description}
+        <h2 className="text-base font-bold">Problem Statement &amp; Context</h2>
+        {gig.overview && (
+          <p className="text-xs font-semibold text-zinc-500 dark:text-[#9ca396]">
+            {gig.overview}
+          </p>
+        )}
+        <p className="whitespace-pre-line text-sm leading-relaxed text-zinc-600 dark:text-[#9ca396]">
+          {gig.problem_statement || gig.published_description}
         </p>
 
         {gig.current_workflow_summary && (
@@ -259,9 +321,9 @@ export function GigDetailPage() {
         )}
       </Card>
 
-      {/* Project Requirements */}
+      {/* Standardized PIE Requirements & Acceptance Criteria */}
       <Card className="space-y-4">
-        <h2 className="text-base font-bold">Project Requirements</h2>
+        <h2 className="text-base font-bold">Standardized Engineering Specification</h2>
 
         {gig.required_skills.length > 0 && (
           <div>
@@ -276,6 +338,31 @@ export function GigDetailPage() {
           </div>
         )}
 
+        {gig.functional_requirements && gig.functional_requirements.length > 0 && (
+          <div className="space-y-1.5 text-xs">
+            <div className="font-bold">Functional Requirements</div>
+            {gig.functional_requirements.map((fr) => (
+              <div key={fr.id} className="flex items-start gap-2">
+                <Badge variant={fr.origin === 'confirmed' ? 'mint' : 'warning'}>
+                  {fr.origin}
+                </Badge>
+                <span className="text-zinc-600 dark:text-zinc-300">{fr.text}</span>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {gig.acceptance_criteria && gig.acceptance_criteria.length > 0 && (
+          <div className="space-y-1 text-xs">
+            <div className="font-bold">Acceptance Criteria</div>
+            <ul className="list-disc pl-4 space-y-1 text-zinc-500 dark:text-[#9ca396]">
+              {gig.acceptance_criteria.map((ac) => (
+                <li key={ac}>{ac}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         <div className="grid gap-3 text-xs sm:grid-cols-2">
           {gig.approved_requirements?.deliverables && (
             <div>
@@ -285,56 +372,40 @@ export function GigDetailPage() {
               </p>
             </div>
           )}
-          {gig.approved_requirements?.quality_expectations && (
+          {gig.approved_requirements?.known_constraints && (
             <div>
-              <div className="font-bold">Quality Expectations</div>
+              <div className="font-bold">Constraints</div>
               <p className="mt-0.5 text-zinc-500 dark:text-[#9ca396]">
-                {gig.approved_requirements.quality_expectations}
-              </p>
-            </div>
-          )}
-          {gig.approved_requirements?.testing_requirements && (
-            <div>
-              <div className="font-bold">Testing Requirements</div>
-              <p className="mt-0.5 text-zinc-500 dark:text-[#9ca396]">
-                {gig.approved_requirements.testing_requirements}
-              </p>
-            </div>
-          )}
-          {gig.approved_requirements?.documentation_requirements && (
-            <div>
-              <div className="font-bold">Documentation Requirements</div>
-              <p className="mt-0.5 text-zinc-500 dark:text-[#9ca396]">
-                {gig.approved_requirements.documentation_requirements}
+                {gig.approved_requirements.known_constraints}
               </p>
             </div>
           )}
         </div>
       </Card>
 
-      {/* Approved Public Business Information */}
+      {/* Approved Public Organization Information */}
       <Card className="flex items-start gap-3">
         <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#CCF033]" />
         <div className="text-xs">
           <div className="font-bold text-sm">{gig.business_display_name}</div>
           <div className="mt-0.5 text-zinc-500 dark:text-[#9ca396]">
-            {gig.business_industry} · {gig.locality}, {gig.city} · Verification:{' '}
-            {gig.business_verification_status}
+            {gig.business_industry} · {gig.locality}, {gig.city} · Confidentiality:{' '}
+            {gig.confidentiality_level ?? 'Public'}
           </div>
           <p className="mt-1 text-zinc-400">
-            Private phone numbers and internal BTNA survey notes are protected and shared
-            only through authorized project communication.
+            Private BTNA research notes and personal contact numbers are excluded from public
+            gigs and shared only inside authorized ContractFlow workspaces.
           </p>
         </div>
       </Card>
 
-      {/* Application CTA / Status */}
+      {/* Structured Engineering Proposal CTA / Form */}
       <Card tone={existingApp ? 'mint' : 'surface'}>
         {existingApp ? (
           <div className="flex flex-wrap items-center justify-between gap-3 text-[#111310]">
             <div>
               <div className="text-sm font-bold">
-                Application Status: {existingApp.status}
+                Proposal Status: {existingApp.status}
               </div>
               <div className="text-xs opacity-75">
                 Submitted on {formatDateShort(existingApp.created_at)}
@@ -345,7 +416,7 @@ export function GigDetailPage() {
               variant="primary"
               onClick={() => navigate('/engineer/applications')}
             >
-              Manage Applications
+              Manage / Edit Proposal
             </Button>
           </div>
         ) : isClosed ? (
@@ -355,55 +426,64 @@ export function GigDetailPage() {
         ) : !authUser ? (
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <div className="text-sm font-bold">Ready to solve this problem?</div>
+              <div className="text-sm font-bold">Ready to solve this engineering problem?</div>
               <div className="text-xs text-zinc-500 dark:text-[#9ca396]">
-                Sign in or create a free Engineer account to submit your proposal.
+                Sign in or create a Solver account to submit a structured technical proposal.
               </div>
             </div>
             <Button variant="accent" onClick={() => navigate('/join?role=engineer')}>
-              Join & Apply
+              Join &amp; Apply
             </Button>
           </div>
         ) : profile?.role !== 'engineer' ? (
           <div className="text-xs text-zinc-500 dark:text-[#9ca396]">
-            Signed in as <strong>{profile?.role ?? 'user'}</strong>. Only Engineer
-            accounts can submit proposals for marketplace gigs.
+            Signed in as <strong>{profile?.role ?? 'user'}</strong>. Only Solver accounts can
+            submit proposals for marketplace gigs.
+          </div>
+        ) : compatibility && !compatibility.eligible ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-start gap-2 text-xs">
+              <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#FACC15]" />
+              <div>
+                <div className="font-bold">SkillGate Certification Required</div>
+                <div className="text-zinc-500 dark:text-[#9ca396]">
+                  Earn active <strong>{gig.required_certification_category}</strong>{' '}
+                  ({gig.required_certification_level ?? 'LEM Verified'}) before applying.
+                </div>
+              </div>
+            </div>
+            <Button
+              size="sm"
+              variant="accent"
+              onClick={() => navigate('/engineer/skillgate')}
+            >
+              Go to SkillGate
+            </Button>
           </div>
         ) : !showApplyForm ? (
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <div className="text-sm font-bold">Submit Your Engineering Proposal</div>
+              <div className="text-sm font-bold">Submit Structured Engineering Proposal</div>
               <div className="text-xs text-zinc-500 dark:text-[#9ca396]">
-                Propose your technical approach, timeline, and budget directly to the
-                business.
+                Provide your problem understanding, architecture, implementation plan, risks,
+                and timeline.
               </div>
             </div>
             <Button variant="accent" onClick={() => setShowApplyForm(true)}>
-              Apply for This Gig
+              Start Structured Proposal
             </Button>
           </div>
         ) : (
           <form onSubmit={handleApply} className="space-y-4">
-            <h3 className="text-base font-bold">Submit Proposal</h3>
+            <h3 className="text-base font-bold">Structured Engineering Proposal</h3>
 
             <div>
-              <FieldLabel required>Cover Message</FieldLabel>
+              <FieldLabel required>Problem Understanding</FieldLabel>
               <textarea
                 required
                 rows={2}
                 className={textareaBaseClass}
-                placeholder="Introduce yourself and why you are a great fit..."
-                value={coverMessage}
-                onChange={(e) => setCoverMessage(e.target.value)}
-              />
-            </div>
-
-            <div>
-              <FieldLabel>Problem Understanding</FieldLabel>
-              <textarea
-                rows={2}
-                className={textareaBaseClass}
-                placeholder="Summarize your understanding of the operational bottleneck..."
+                placeholder="Summarize the operational bottleneck and critical requirements..."
                 value={problemUnderstanding}
                 onChange={(e) => setProblemUnderstanding(e.target.value)}
               />
@@ -415,27 +495,76 @@ export function GigDetailPage() {
                 required
                 rows={3}
                 className={textareaBaseClass}
-                placeholder="What will you build to solve this problem?"
+                placeholder="What system/artifact will you build to solve this problem?"
                 value={proposedSolution}
                 onChange={(e) => setProposedSolution(e.target.value)}
               />
             </div>
 
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div>
+                <FieldLabel required>Technical Approach</FieldLabel>
+                <textarea
+                  required
+                  rows={2}
+                  className={textareaBaseClass}
+                  placeholder="Architecture, data flow, testing strategy..."
+                  value={technicalApproach}
+                  onChange={(e) => setTechnicalApproach(e.target.value)}
+                />
+              </div>
+              <div>
+                <FieldLabel required>Technology Stack (comma separated)</FieldLabel>
+                <input
+                  required
+                  type="text"
+                  className={inputBaseClass}
+                  placeholder="React, PostgreSQL, Python, FastAPI"
+                  value={techStackText}
+                  onChange={(e) => setTechStackText(e.target.value)}
+                />
+              </div>
+            </div>
+
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div>
+                <FieldLabel required>Implementation Plan (Phases / Milestones)</FieldLabel>
+                <textarea
+                  required
+                  rows={2}
+                  className={textareaBaseClass}
+                  placeholder="Week 1: Schema & auth -> Week 2: Core UI -> Week 3: Testing & handover"
+                  value={implementationPlan}
+                  onChange={(e) => setImplementationPlan(e.target.value)}
+                />
+              </div>
+              <div>
+                <FieldLabel>Risks &amp; Dependencies</FieldLabel>
+                <textarea
+                  rows={2}
+                  className={textareaBaseClass}
+                  placeholder="Sample data format needed, offline edge cases..."
+                  value={risksDependencies}
+                  onChange={(e) => setRisksDependencies(e.target.value)}
+                />
+              </div>
+            </div>
+
             <div>
-              <FieldLabel required>Technical Approach & Stack</FieldLabel>
+              <FieldLabel required>Cover Message &amp; Relevant Experience</FieldLabel>
               <textarea
                 required
                 rows={2}
                 className={textareaBaseClass}
-                placeholder="Architecture, database, APIs, deployment plan..."
-                value={technicalApproach}
-                onChange={(e) => setTechnicalApproach(e.target.value)}
+                placeholder="Why your background fits this operational challenge..."
+                value={coverMessage}
+                onChange={(e) => setCoverMessage(e.target.value)}
               />
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2">
               <div>
-                <FieldLabel>Relevant Experience</FieldLabel>
+                <FieldLabel>Relevant Experience Summary</FieldLabel>
                 <input
                   type="text"
                   className={inputBaseClass}
@@ -444,7 +573,7 @@ export function GigDetailPage() {
                 />
               </div>
               <div>
-                <FieldLabel>Portfolio References (URLs)</FieldLabel>
+                <FieldLabel>Portfolio / Repo References</FieldLabel>
                 <input
                   type="text"
                   className={inputBaseClass}
@@ -454,23 +583,23 @@ export function GigDetailPage() {
                 />
               </div>
               <div>
-                <FieldLabel hint="INR (₹)">Proposed Price</FieldLabel>
+                <FieldLabel hint="INR (₹)">Quoted Amount</FieldLabel>
                 <input
                   type="number"
                   min={0}
                   className={inputBaseClass}
-                  placeholder="e.g. 15000"
+                  placeholder="e.g. 20000"
                   value={proposedBudget}
                   onChange={(e) => setProposedBudget(e.target.value)}
                 />
               </div>
               <div>
-                <FieldLabel required>Proposed Delivery Time</FieldLabel>
+                <FieldLabel required>Estimated Timeline</FieldLabel>
                 <input
                   required
                   type="text"
                   className={inputBaseClass}
-                  placeholder="e.g. 2 weeks"
+                  placeholder="e.g. 3 weeks"
                   value={proposedDuration}
                   onChange={(e) => setProposedDuration(e.target.value)}
                 />
@@ -485,11 +614,11 @@ export function GigDetailPage() {
                 />
               </div>
               <div>
-                <FieldLabel>Required Clarifications</FieldLabel>
+                <FieldLabel>Questions for Problem Pitcher</FieldLabel>
                 <input
                   type="text"
                   className={inputBaseClass}
-                  placeholder="Questions for the business owner"
+                  placeholder="Clarifications needed before contract start"
                   value={clarifications}
                   onChange={(e) => setClarifications(e.target.value)}
                 />
@@ -501,7 +630,7 @@ export function GigDetailPage() {
             <div className="flex gap-2">
               <Button type="submit" variant="accent" disabled={submitting}>
                 <Send className="h-3.5 w-3.5" />
-                {submitting ? 'Submitting...' : 'Submit Proposal'}
+                {submitting ? 'Submitting...' : 'Submit Structured Proposal'}
               </Button>
               <Button
                 type="button"

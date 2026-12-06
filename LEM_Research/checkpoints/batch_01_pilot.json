@@ -1,0 +1,44 @@
+{
+  "batch_id": "batch_01_pilot",
+  "created_at": "2026-12-06",
+  "input_dataset": "research/businesses.csv",
+  "immutable_backup": "LEM_Research/input/business.csv",
+  "total_records": 100,
+  "unique_business_ids": 100,
+  "processed_ids": [
+    "LEM-PROS-001",
+    "LEM-PROS-002",
+    "LEM-PROS-003",
+    "LEM-PROS-004",
+    "LEM-PROS-005",
+    "LEM-PROS-006",
+    "LEM-PROS-007",
+    "LEM-PROS-008",
+    "LEM-PROS-009",
+    "LEM-PROS-010"
+  ],
+  "next_batch_start_id": "LEM-PROS-011",
+  "remaining_count": 90,
+  "audit_notes": {
+    "missing_websites_in_raw_csv": 55,
+    "missing_phones_in_raw_csv": 87,
+    "duplicate_or_shared_entities_flagged": [
+      {
+        "ids": [
+          "LEM-PROS-021",
+          "LEM-PROS-022",
+          "LEM-PROS-023",
+          "LEM-PROS-033"
+        ],
+        "reason": "Shared campus Plot 32-34 Knowledge Park III and/or shared website https://shardahospital.org (Sharda Hospital, Blood Bank, University, Dr Sandeep Nagar Clinic)"
+      },
+      {
+        "ids": [
+          "LEM-PROS-024",
+          "LEM-PROS-025"
+        ],
+        "reason": "Duplicate Plot No. 47, Knowledge Park III address in CSV (verify Surya Hospital actual address in Batch 3)"
+      }
+    ]
+  }
+}

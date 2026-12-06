@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-027",
+  "business_name": "SNH Residency",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "A27, Knowledge Park III, Greater Noida, UP 201310",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91 8707520503",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "business.csv (Overpass/OSM); Justdial & local student housing brochures",
+    "contact_verification": "Phone listed in business.csv (Overpass/OSM); no standalone official website or public email found on web search"
+  },
+  "operational_profile": {
+    "description": "Private male student hostel and PG facility located around Knowledge Park III / Plot A-27 / Tughalpur-Ruhallapur area in Greater Noida, catering to students of nearby colleges such as Delhi Technical Campus. Offers AC and non-AC single, double, triple, and 4-sharing furnished rooms (~INR 1,05,000 to 1,65,000 annually) with mess, Wi-Fi, and 24/7 security.",
+    "industry": "Hostels & PG Operators / Student Hostel",
+    "scale": "Small-Medium (Single-site or local multi-wing student hostel)",
+    "technology_maturity": "Low (No standalone website, email, or resident app; relies on local rental aggregators, PDF/brochure rate cards, and on-site leasing)",
+    "notes": "Admissions and room availability inquiries are handled on-site or via third-party listing directories and PDF fee schedules rather than an owned digital portal."
+  },
+  "scoring_100pt": {
+    "eng": 21,
+    "comp": 16,
+    "imp": 16,
+    "acc": 8,
+    "ev": 14,
+    "loc": 5,
+    "total": 80,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91 8707520503) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-027-1",
+      "problem": "Manual tracking of annual/semester fee installments, security deposits, and sub-meter electricity dues across 1- to 4-sharing rooms",
+      "process": "Hostel Billing & Dues Ledger",
+      "evidence": "Admissions and room availability inquiries are handled on-site or via third-party listing directories and PDF fee schedules rather than an owned digital portal.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: manual tracking of annual/semester fee installments, security deposits, and sub-meter electricity dues across 1- to 4-sharing rooms",
+      "question": "During your day-to-day operations at SNH Residency, how does your team currently handle manual tracking of annual/semester fee installments, security deposits, and sub-meter electricity dues across 1- to 4-sharing rooms?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-027-2",
+      "problem": "Spreadsheet or paper-based room/bed inventory allocation during peak college admission months leading to booking friction",
+      "process": "Bed Inventory & Onboarding Portal",
+      "evidence": "Admissions and room availability inquiries are handled on-site or via third-party listing directories and PDF fee schedules rather than an owned digital portal.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: spreadsheet or paper-based room/bed inventory allocation during peak college admission months leading to booking friction",
+      "question": "During your day-to-day operations at SNH Residency, how does your team currently handle spreadsheet or paper-based room/bed inventory allocation during peak college admission months leading to booking friction?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-027-3",
+      "problem": "Lack of structured maintenance ticketing and mess feedback tracking for residents",
+      "process": "Resident Ticket & Mess Management",
+      "evidence": "Admissions and room availability inquiries are handled on-site or via third-party listing directories and PDF fee schedules rather than an owned digital portal.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: lack of structured maintenance ticketing and mess feedback tracking for residents",
+      "question": "During your day-to-day operations at SNH Residency, how does your team currently handle lack of structured maintenance ticketing and mess feedback tracking for residents?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.justdial.com",
+    "https://www.scribd.com"
+  ]
+}

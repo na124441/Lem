@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-077",
+  "business_name": "Authentic Designers",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 96, Ecotech-12 Industrial Area, Greater Noida, UP 201308",
+    "official_website": "https://www.authenticdesigners.net",
+    "official_email": "info@authenticdesigners.net, prabhav.jakhmola@authenticdesigners.net",
+    "official_phone": "+91 9811272160, +91 9205440639, +91 8318324735, +91 9311047681",
+    "decision_maker_name": "Yash Chopra",
+    "decision_maker_designation": "CEO",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (authenticdesigners.net), authentic-designers.com, IndiaMART, TradeIndia",
+    "contact_verification": "Verified via authenticdesigners.net and authentic-designers.com (CEO: Yash Chopra; Partner: Rishi Jakhmola; Key Contact: Prabhav Jakhmola with verified email prabhav.jakhmola@authenticdesigners.net)"
+  },
+  "operational_profile": {
+    "description": "Industrial packaging machinery, labeling equipment, and special-purpose automation manufacturer and exporter (established 1996) at Plot No. 96, Ecotech-12 Industrial Area, Greater Noida West. Builds automatic/semi-automatic shrink wrap lines, web sealers, FFS pouch machines, liquid/powder filling-capping lines, bottle/sleeve labelers, and bag-making machinery for domestic and export markets (Middle East, Europe, South Africa).",
+    "industry": "Manufacturing & Industrial Suppliers (Packaging & Automation Machinery)",
+    "scale": "Small-Medium",
+    "technology_maturity": "Medium",
+    "notes": "Engineer-to-order (ETO) special-purpose machinery manufacturer with active domestic and export installations. Multiple web domains maintained (authenticdesigners.net, authentic-designers.com, authenticdesigners.in)."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 12,
+    "loc": 5,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@authenticdesigners.net) + Phone (+91 9811272160)",
+  "hypotheses": [
+    {
+      "id": "HYP-077-1",
+      "problem": "Engineer-to-order (ETO) multi-level BOM tracking, bought-out PLC/pneumatic part shortages, and assembly stage WIP visibility",
+      "process": "ETO BOM & Assembly WIP Tracking",
+      "evidence": "Engineer-to-order (ETO) special-purpose machinery manufacturer with active domestic and export installations. Multiple web domains maintained (authenticdesigners.net, authentic-designers.com, authenticdesigners.in).",
+      "url": "https://www.authenticdesigners.net",
+      "confidence": "High",
+      "category": "Automation and Robotics",
+      "intervention": "Practical automation and robotics workflow addressing: engineer-to-order (eto) multi-level bom tracking, bought-out plc/pneumatic part shortages, and assembly stage wip visibility",
+      "question": "During your day-to-day operations at Authentic Designers, how does your team currently handle engineer-to-order (eto) multi-level bom tracking, bought-out plc/pneumatic part shortages, and assembly stage wip visibility?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-077-2",
+      "problem": "Post-installation field service ticketing, warranty spare-part tracking, and remote commissioning support for export clients",
+      "process": "After-Sales Service & Spare-Parts Portal",
+      "evidence": "Engineer-to-order (ETO) special-purpose machinery manufacturer with active domestic and export installations. Multiple web domains maintained (authenticdesigners.net, authentic-designers.com, authenticdesigners.in).",
+      "url": "https://www.authenticdesigners.net",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: post-installation field service ticketing, warranty spare-part tracking, and remote commissioning support for export clients",
+      "question": "During your day-to-day operations at Authentic Designers, how does your team currently handle post-installation field service ticketing, warranty spare-part tracking, and remote commissioning support for export clients?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-077-3",
+      "problem": "Engineering change order (ECO) version control between mechanical design, electrical wiring schematics, and shop-floor assembly",
+      "process": "Engineering Revision Control",
+      "evidence": "Engineer-to-order (ETO) special-purpose machinery manufacturer with active domestic and export installations. Multiple web domains maintained (authenticdesigners.net, authentic-designers.com, authenticdesigners.in).",
+      "url": "https://www.authenticdesigners.net",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: engineering change order (eco) version control between mechanical design, electrical wiring schematics, and shop-floor assembly",
+      "question": "During your day-to-day operations at Authentic Designers, how does your team currently handle engineering change order (eco) version control between mechanical design, electrical wiring schematics, and shop-floor assembly?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.authenticdesigners.net",
+    "https://www.authentic-designers.com",
+    "https://www.indiamart.com",
+    "https://www.tradeindia.com"
+  ]
+}

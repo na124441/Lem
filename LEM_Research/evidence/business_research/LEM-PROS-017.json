@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-017",
+  "business_name": "Mother Dairy Kiosk (Near NIET Old Campus)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "FRANCHISE_MICRO",
+    "note": "Mother Dairy Booth No. 15838; corporate-governed booth supply"
+  },
+  "verified_facts": {
+    "address": "Knowledge Park II (near NIET Old Campus), Greater Noida, UP",
+    "official_website": "https://www.motherdairy.com",
+    "official_email": "Not Found",
+    "official_phone": "1800-180-1018",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Franchisee / Booth Concessionaire (Mother Dairy Booth No. 15838)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official Mother Dairy store locator (motherdairy.com)",
+    "contact_verification": "Verified Booth No. 15838 at NIET Road, KP II via motherdairy.com; individual operator contact not publicly disclosed"
+  },
+  "operational_profile": {
+    "description": "Mother Dairy Milk & Dairy Booth (Booth No. 15838) located on NIET Road, Knowledge Park II, Greater Noida 201306, operating split daily shifts (typically 5:30 AM-1:00 PM and 4:00 PM-10:00 PM) selling milk, dairy, frozen foods, and snacks to students and local residents.",
+    "industry": "Retail Food & Dairy Kiosk (Franchised Booth)",
+    "scale": "Micro (Single kiosk/booth operated by local concessionaire under Mother Dairy corporate allotment)",
+    "technology_maturity": "Low (Corporate-supplied POS/UPI QR at counter; no standalone website, online ordering, or booth-level digital CRM)",
+    "notes": "Individual booth operators are governed by Mother Dairy Fruit & Vegetable Pvt. Ltd. corporate allotment rules and supply chain. Low autonomy for custom B2B software procurement."
+  },
+  "scoring_100pt": {
+    "eng": 11,
+    "comp": 10,
+    "imp": 8,
+    "acc": 8,
+    "ev": 11,
+    "loc": 5,
+    "total": 53,
+    "priority": "Low priority"
+  },
+  "outreach_status": "CONTACT_IDENTIFIED",
+  "recommended_outreach_channel": "Phone / In-Person Visit (1800-180-1018) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-017-1",
+      "problem": "Perishable dairy stock forecasting during college exam/vacation demand swings vs Mother Dairy daily indent cutoffs",
+      "process": "Micro-Retail Inventory & Indent Forecasting",
+      "evidence": "Individual booth operators are governed by Mother Dairy Fruit & Vegetable Pvt. Ltd. corporate allotment rules and supply chain. Low autonomy for custom B2B software procurement.",
+      "url": "https://www.motherdairy.com",
+      "confidence": "Low",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: perishable dairy stock forecasting during college exam/vacation demand swings vs mother dairy daily indent cutoffs",
+      "question": "During your day-to-day operations at Mother Dairy Kiosk (Near NIET Old Campus), how does your team currently handle perishable dairy stock forecasting during college exam/vacation demand swings vs mother dairy daily indent cutoffs?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-017-2",
+      "problem": "Morning/evening rush-hour queue bottlenecks and UPI vs cash reconciliation at peak student break times",
+      "process": "Cold-Chain Monitoring",
+      "evidence": "Individual booth operators are governed by Mother Dairy Fruit & Vegetable Pvt. Ltd. corporate allotment rules and supply chain. Low autonomy for custom B2B software procurement.",
+      "url": "https://www.motherdairy.com",
+      "confidence": "Low",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: morning/evening rush-hour queue bottlenecks and upi vs cash reconciliation at peak student break times",
+      "question": "During your day-to-day operations at Mother Dairy Kiosk (Near NIET Old Campus), how does your team currently handle morning/evening rush-hour queue bottlenecks and upi vs cash reconciliation at peak student break times?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-017-3",
+      "problem": "Cold-chain power/freezer temperature monitoring and spoilage loss tracking",
+      "process": "Micro-Retail Inventory & Indent Forecasting",
+      "evidence": "Individual booth operators are governed by Mother Dairy Fruit & Vegetable Pvt. Ltd. corporate allotment rules and supply chain. Low autonomy for custom B2B software procurement.",
+      "url": "https://www.motherdairy.com",
+      "confidence": "Low",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: cold-chain power/freezer temperature monitoring and spoilage loss tracking",
+      "question": "During your day-to-day operations at Mother Dairy Kiosk (Near NIET Old Campus), how does your team currently handle cold-chain power/freezer temperature monitoring and spoilage loss tracking?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.motherdairy.com"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-030",
+  "business_name": "Shiv Boys Hostel",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "MagicBricks & Justdial local directory listings",
+    "contact_verification": "Unverified direct contact (phone numbers masked behind MagicBricks/Justdial login/lead-routing walls; no standalone website or public email)"
+  },
+  "operational_profile": {
+    "description": "Local independent boys hostel/PG located in Knowledge Park III, Greater Noida, catering to male college students. Markets beds and basic hostel amenities primarily through third-party property portals.",
+    "industry": "Hostels & PG Operators / Boys Hostel",
+    "scale": "Small (Single-property independent hostel)",
+    "technology_maturity": "Low (No standalone website, email, or resident app; dependent entirely on MagicBricks/Justdial lead portals)",
+    "notes": "Note: Do not confuse with 'Shiv Shakti PG' (XU-3 / KP area, shivshaktipg.co.in). Shiv Boys Hostel in KP-III has no independent digital footprint beyond aggregator listings."
+  },
+  "scoring_100pt": {
+    "eng": 21,
+    "comp": 13,
+    "imp": 16,
+    "acc": 3,
+    "ev": 14,
+    "loc": 5,
+    "total": 72,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "RESEARCH_COMPLETED",
+  "recommended_outreach_channel": "Manual Field Visit / Directory Verification Needed (No Verified Email or Phone)",
+  "hypotheses": [
+    {
+      "id": "HYP-030-1",
+      "problem": "High dependence on aggregator lead walls (MagicBricks/Justdial) causing lead leakage and slow direct student conversion",
+      "process": "Lightweight PG Management & Billing App",
+      "evidence": "Note: Do not confuse with 'Shiv Shakti PG' (XU-3 / KP area, shivshaktipg.co.in). Shiv Boys Hostel in KP-III has no independent digital footprint beyond aggregator listings.",
+      "url": "https://www.magicbricks.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: high dependence on aggregator lead walls (magicbricks/justdial) causing lead leakage and slow direct student conversion",
+      "question": "During your day-to-day operations at Shiv Boys Hostel, how does your team currently handle high dependence on aggregator lead walls (magicbricks/justdial) causing lead leakage and slow direct student conversion?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-030-2",
+      "problem": "Paper/Excel tracking of monthly rent, security deposits, and room-wise electricity meter charges",
+      "process": "Direct Booking & Lead Capture Microsite",
+      "evidence": "Note: Do not confuse with 'Shiv Shakti PG' (XU-3 / KP area, shivshaktipg.co.in). Shiv Boys Hostel in KP-III has no independent digital footprint beyond aggregator listings.",
+      "url": "https://www.magicbricks.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: paper/excel tracking of monthly rent, security deposits, and room-wise electricity meter charges",
+      "question": "During your day-to-day operations at Shiv Boys Hostel, how does your team currently handle paper/excel tracking of monthly rent, security deposits, and room-wise electricity meter charges?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-030-3",
+      "problem": "Zero digital self-service for fee receipts, visitor logs, or repair requests",
+      "process": "Digital Receipt & Electricity Ledger",
+      "evidence": "Note: Do not confuse with 'Shiv Shakti PG' (XU-3 / KP area, shivshaktipg.co.in). Shiv Boys Hostel in KP-III has no independent digital footprint beyond aggregator listings.",
+      "url": "https://www.magicbricks.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: zero digital self-service for fee receipts, visitor logs, or repair requests",
+      "question": "During your day-to-day operations at Shiv Boys Hostel, how does your team currently handle zero digital self-service for fee receipts, visitor logs, or repair requests?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://www.magicbricks.com",
+    "https://www.justdial.com"
+  ]
+}

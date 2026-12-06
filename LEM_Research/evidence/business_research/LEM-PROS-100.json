@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-100",
+  "business_name": "DB Engineering Solutions LLP",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "B-113, 114, 115, 131, 132, Sector-6, Noida, UP 201301",
+    "official_website": "https://dbknivesllp.com",
+    "official_email": "sales@dbknivesllp.com, account@dbknivesllp.com",
+    "official_phone": "+91-120-4215922",
+    "decision_maker_name": "Deepak Beri",
+    "decision_maker_designation": "Designated Partner (Co-Partners: Karan Beri, Rekha Beri)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "dbknivesllp.com, zaubacorp.com, tofler.in, indiamart.com",
+    "contact_verification": "Verified via official website (dbknivesllp.com) and MCA/ZaubaCorp LLP filings"
+  },
+  "operational_profile": {
+    "description": "Operating across five contiguous industrial plots (B-113, 114, 115, 131, 132) in Sector 6, Noida (Registered Office in GK-II, New Delhi), DB Engineering Solutions LLP manufactures and exports high-precision industrial machine knives, shear blades, slitting line tooling, tube mill rolls, wood/veneer chipper knives, and recycling shredder blades to 40+ countries, supported by in-house CNC rotary/surface grinders, 1350°C inert-atmosphere heat treatment furnaces (up to 4,500 mm length), and a metallurgical lab.",
+    "industry": "Precision Industrial Knives, Blades & Mill Tooling Manufacturing",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Export-oriented precision metallurgy & CNC machining firm with complex multi-step manufacturing (machining -> 1350°C heat treatment -> triple tempering -> CNC grinding -> metallurgical inspection) across custom drawings."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 12,
+    "loc": 4,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (sales@dbknivesllp.com) + Phone (+91-120-4215922)",
+  "hypotheses": [
+    {
+      "id": "HYP-100-1",
+      "problem": "Shop-floor WIP bottleneck tracking across multi-plot CNC machining, 1350°C heat-treatment furnace batching, triple tempering, and precision grinding",
+      "process": "Job-Shop WIP & Heat-Treatment Scheduling",
+      "evidence": "Export-oriented precision metallurgy & CNC machining firm with complex multi-step manufacturing (machining -> 1350°C heat treatment -> triple tempering -> CNC grinding -> metallurgical inspection) across custom drawings.",
+      "url": "https://dbknivesllp.com",
+      "confidence": "High",
+      "category": "Automation and Robotics",
+      "intervention": "Practical automation and robotics workflow addressing: shop-floor wip bottleneck tracking across multi-plot cnc machining, 1350°c heat-treatment furnace batching, triple tempering, and precision grinding",
+      "question": "During your day-to-day operations at DB Engineering Solutions LLP, how does your team currently handle shop-floor wip bottleneck tracking across multi-plot cnc machining, 1350°c heat-treatment furnace batching, triple tempering, and precision grinding?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-100-2",
+      "problem": "CAD/drawing intake, alloy-steel grade costing, and lead-time estimation for custom export tooling orders across 40+ countries",
+      "process": "CAD-to-Quote BOM Costing",
+      "evidence": "Export-oriented precision metallurgy & CNC machining firm with complex multi-step manufacturing (machining -> 1350°C heat treatment -> triple tempering -> CNC grinding -> metallurgical inspection) across custom drawings.",
+      "url": "https://dbknivesllp.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: cad/drawing intake, alloy-steel grade costing, and lead-time estimation for custom export tooling orders across 40+ countries",
+      "question": "During your day-to-day operations at DB Engineering Solutions LLP, how does your team currently handle cad/drawing intake, alloy-steel grade costing, and lead-time estimation for custom export tooling orders across 40+ countries?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-100-3",
+      "problem": "Metallurgical lab test-certificate linkage and export documentation / shipment milestone tracking per custom knife batch",
+      "process": "Export QA & Order Portal",
+      "evidence": "Export-oriented precision metallurgy & CNC machining firm with complex multi-step manufacturing (machining -> 1350°C heat treatment -> triple tempering -> CNC grinding -> metallurgical inspection) across custom drawings.",
+      "url": "https://dbknivesllp.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: metallurgical lab test-certificate linkage and export documentation / shipment milestone tracking per custom knife batch",
+      "question": "During your day-to-day operations at DB Engineering Solutions LLP, how does your team currently handle metallurgical lab test-certificate linkage and export documentation / shipment milestone tracking per custom knife batch?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://dbknivesllp.com",
+    "https://www.zaubacorp.com",
+    "https://www.tofler.in",
+    "https://www.indiamart.com"
+  ]
+}

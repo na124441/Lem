@@ -1,0 +1,84 @@
+{
+  "business_id": "LEM-PROS-051",
+  "business_name": "Holiday Inn Express Greater Noida Knowledge Park",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CORPORATE_CHAIN",
+    "note": "IHG Holiday Inn Express (SAMHI); global Opera/CRS stack"
+  },
+  "verified_facts": {
+    "address": "Knowledge Park III / Gujarpur KP2 Border, Greater Noida, UP 201308",
+    "official_website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/greater-noida/urpgn/hoteldetail",
+    "official_email": "stay@hiexpress.co.in",
+    "official_phone": "+91 120 6651711",
+    "decision_maker_name": "Sumit Sehgal",
+    "decision_maker_designation": "General Manager",
+    "decision_maker_email": "Not Found",
+    "contact_source": "IHG official website, SAMHI Hotels, HotelierBuzz, IndiaCustomerCare",
+    "contact_verification": "IHG property URL, phone (+91 120 6651711), official guest/reservation email (stay@hiexpress.co.in), and GM Sumit Sehgal verified via HotelierBuzz and IHG listings. Personal GM email is not published publicly."
+  },
+  "operational_profile": {
+    "description": "Branded select-service IHG hotel (owned by SAMHI portfolio) located in Knowledge Park III / Gujarpur, Greater Noida (201308). Caters to international exhibition delegates at India Expo Mart, corporate travelers in Greater Noida/Noida, and institutional visitors.",
+    "industry": "IT, Professional & Commercial Venues (International Hotel Chain)",
+    "scale": "Large (Global IHG chain property, SAMHI asset)",
+    "technology_maturity": "High (Global IHG central reservation system, Opera/enterprise PMS, standardized corporate IT stack)",
+    "notes": "Enterprise IHG franchise/managed property with rigid global IT procurement standards; low suitability for bespoke SMB software unless positioned as a localized B2B/expo-shuttle/corporate-tie-up utility."
+  },
+  "scoring_100pt": {
+    "eng": 12,
+    "comp": 19,
+    "imp": 8,
+    "acc": 6,
+    "ev": 4,
+    "loc": 2,
+    "total": 51,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-051-1",
+      "problem": "Managing rapid surge pricing, corporate allotment blocks, and group check-in bottlenecks during major India Expo Centre trade fairs.",
+      "process": "Corporate Account & Group Block Automation",
+      "evidence": "Enterprise IHG franchise/managed property with rigid global IT procurement standards; low suitability for bespoke SMB software unless positioned as a localized B2B/expo-shuttle/corporate-tie-up utility.",
+      "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/greater-noida/urpgn/hoteldetail",
+      "confidence": "Low",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: managing rapid surge pricing, corporate allotment blocks, and group check-in bottlenecks during major india expo centre trade fairs.",
+      "question": "During your day-to-day operations at Holiday Inn Express Greater Noida Knowledge Park, how does your team currently handle managing rapid surge pricing, corporate allotment blocks, and group check-in bottlenecks during major india expo centre trade fairs?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-051-2",
+      "problem": "Local corporate account onboarding and manual travel-desk billing reconciliation with nearby Knowledge Park universities and industrial units.",
+      "process": "Local Concierge & Shuttle Dispatch Integration",
+      "evidence": "Enterprise IHG franchise/managed property with rigid global IT procurement standards; low suitability for bespoke SMB software unless positioned as a localized B2B/expo-shuttle/corporate-tie-up utility.",
+      "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/greater-noida/urpgn/hoteldetail",
+      "confidence": "Low",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: local corporate account onboarding and manual travel-desk billing reconciliation with nearby knowledge park universities and industrial units.",
+      "question": "During your day-to-day operations at Holiday Inn Express Greater Noida Knowledge Park, how does your team currently handle local corporate account onboarding and manual travel-desk billing reconciliation with nearby knowledge park universities and industrial units?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-051-3",
+      "problem": "Fragmented local vendor coordination for airport transfers, expo shuttles, and ancillary guest services outside core IHG PMS.",
+      "process": "B2B Expo Delegate Workflow Tooling",
+      "evidence": "Enterprise IHG franchise/managed property with rigid global IT procurement standards; low suitability for bespoke SMB software unless positioned as a localized B2B/expo-shuttle/corporate-tie-up utility.",
+      "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/greater-noida/urpgn/hoteldetail",
+      "confidence": "Low",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented local vendor coordination for airport transfers, expo shuttles, and ancillary guest services outside core ihg pms.",
+      "question": "During your day-to-day operations at Holiday Inn Express Greater Noida Knowledge Park, how does your team currently handle fragmented local vendor coordination for airport transfers, expo shuttles, and ancillary guest services outside core ihg pms?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.ihg.com/holidayinnexpress/hotels/us/en/greater-noida/urpgn/hoteldetail",
+    "https://www.hotelierbuzz.com",
+    "https://www.samhi.co.in",
+    "https://www.indiacustomercare.com"
+  ]
+}

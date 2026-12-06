@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-085",
+  "business_name": "Pack Care India Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "B-146, Sector 63, Noida, UP 201301",
+    "official_website": "https://www.packcareindia.com",
+    "official_email": "packcareindia@gmail.com, packcareabhishek@gmail.com",
+    "official_phone": "+91-9810170343, +91-9871677096, +91-120-4276096",
+    "decision_maker_name": "Anoop Kapoor",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (packcareindia.com), ZaubaCorp, IndiaMART, Justdial",
+    "contact_verification": "Verified via official website packcareindia.com and ZaubaCorp (Directors: Anoop Kapoor, Abhishek Kapoor, Ritu Kapoor; Abhishek Kapoor's public email packcareabhishek@gmail.com is listed on site)"
+  },
+  "operational_profile": {
+    "description": "Corrugated, mono-carton, and rigid PVC packaging manufacturer and exporter at B-146, Sector 63, Noida. Operates two production unit lines with automatic/semi-automatic box-making setups and an in-house quality testing lab supplying global retail buyers and buying houses including Walmart, Target, Zara, Gap, Pottery Barn, Pier One, Li & Fung, and Matalan.",
+    "industry": "Printing, Packaging & Stationery (Corrugated, Mono Carton & PVC Box Manufacturing)",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Supplies strict global retail export buyers (Walmart, Target, Zara, Gap) yet still uses Gmail addresses for corporate correspondence. Operates two production unit lines and an in-house testing unit."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 13,
+    "loc": 4,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (packcareindia@gmail.com) + Phone (+91-9810170343)",
+  "hypotheses": [
+    {
+      "id": "HYP-085-1",
+      "problem": "Export buyer compliance documentation, packaging test-report traceability (drop/compression/PVC clarity), and vendor audit readiness",
+      "process": "Export QA & Compliance Traceability",
+      "evidence": "Supplies strict global retail export buyers (Walmart, Target, Zara, Gap) yet still uses Gmail addresses for corporate correspondence. Operates two production unit lines and an in-house testing unit.",
+      "url": "https://www.packcareindia.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: export buyer compliance documentation, packaging test-report traceability (drop/compression/pvc clarity), and vendor audit readiness",
+      "question": "During your day-to-day operations at Pack Care India Pvt. Ltd., how does your team currently handle export buyer compliance documentation, packaging test-report traceability (drop/compression/pvc clarity), and vendor audit readiness?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-085-2",
+      "problem": "Order and capacity balancing across two separate production lines and mixed substrates (corrugated, mono cartons, PVC boxes, bottles/jars)",
+      "process": "Dual-Line Production & Substrate Scheduling",
+      "evidence": "Supplies strict global retail export buyers (Walmart, Target, Zara, Gap) yet still uses Gmail addresses for corporate correspondence. Operates two production unit lines and an in-house testing unit.",
+      "url": "https://www.packcareindia.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: order and capacity balancing across two separate production lines and mixed substrates (corrugated, mono cartons, pvc boxes, bottles/jars)",
+      "question": "During your day-to-day operations at Pack Care India Pvt. Ltd., how does your team currently handle order and capacity balancing across two separate production lines and mixed substrates (corrugated, mono cartons, pvc boxes, bottles/jars)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-085-3",
+      "problem": "Centralizing buyer RFQs, sample approvals, and production milestones currently handled across personal/Gmail accounts and phone lines",
+      "process": "Client Sample & Order Lifecycle Portal",
+      "evidence": "Supplies strict global retail export buyers (Walmart, Target, Zara, Gap) yet still uses Gmail addresses for corporate correspondence. Operates two production unit lines and an in-house testing unit.",
+      "url": "https://www.packcareindia.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: centralizing buyer rfqs, sample approvals, and production milestones currently handled across personal/gmail accounts and phone lines",
+      "question": "During your day-to-day operations at Pack Care India Pvt. Ltd., how does your team currently handle centralizing buyer rfqs, sample approvals, and production milestones currently handled across personal/gmail accounts and phone lines?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.packcareindia.com",
+    "https://www.zaubacorp.com",
+    "https://www.indiamart.com",
+    "https://www.justdial.com"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "business_id": "LEM-PROS-091",
+  "business_name": "CPRI Regional Testing Laboratory",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "PSU_GOVT",
+    "note": "CPRI Ministry of Power Govt testing lab"
+  },
+  "verified_facts": {
+    "address": "No. 3A, Institutional Area, Sector 62, Noida, UP 201309",
+    "official_website": "https://cpri.res.in",
+    "official_email": "rtlnoida@cpri.in",
+    "official_phone": "+91-120-2402823, +91-120-2402058",
+    "decision_maker_name": "Manoher Singh Takkher",
+    "decision_maker_designation": "Additional Director & Unit Head (Group Head: Dr. Amit Jain, Additional Director)",
+    "decision_maker_email": "takkher@cpri.in",
+    "contact_source": "cpri.res.in",
+    "contact_verification": "Verified via official CPRI government portal (cpri.res.in)"
+  },
+  "operational_profile": {
+    "description": "Regional Testing Laboratory (RTL) Noida of the Central Power Research Institute (Ministry of Power, Govt. of India), located at No. 3A, Institutional Area, Sector 62, Noida. NABL accredited under ISO/IEC 17025, it operates dedicated High Voltage (transformers up to 1 MVA routine / type tests, insulators, CT/PT up to 66 kV), Cables (1.1 kV to 33 kV), Energy Meter Testing (EMTL incl. DLMS smart meters & EMI/EMC), and Transformer Oil Testing laboratories.",
+    "industry": "Power & Electrical Equipment Testing Laboratory (Government)",
+    "scale": "Large",
+    "technology_maturity": "Medium-High",
+    "notes": "Major national power testing hub serving utilities, switchgear/cable/meter OEMs, and international clients (South Asia, Middle East, SE Asia). Government tender/PSU governance slows external custom SaaS adoption."
+  },
+  "scoring_100pt": {
+    "eng": 15,
+    "comp": 18,
+    "imp": 10,
+    "acc": 6,
+    "ev": 11,
+    "loc": 4,
+    "total": 64,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-091-1",
+      "problem": "Long client turnaround times and sample-queue visibility gaps across HV, Cable, Oil, and Smart Meter testing bays",
+      "process": "Lab Queue & Sample Lifecycle Tracking",
+      "evidence": "Major national power testing hub serving utilities, switchgear/cable/meter OEMs, and international clients (South Asia, Middle East, SE Asia). Government tender/PSU governance slows external custom SaaS adoption.",
+      "url": "https://cpri.res.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: long client turnaround times and sample-queue visibility gaps across hv, cable, oil, and smart meter testing bays",
+      "question": "During your day-to-day operations at CPRI Regional Testing Laboratory, how does your team currently handle long client turnaround times and sample-queue visibility gaps across hv, cable, oil, and smart meter testing bays?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-091-2",
+      "problem": "Cross-department sample handoff tracking and IS/IEC multi-lab test certificate compilation",
+      "process": "Automated Compliance Reporting",
+      "evidence": "Major national power testing hub serving utilities, switchgear/cable/meter OEMs, and international clients (South Asia, Middle East, SE Asia). Government tender/PSU governance slows external custom SaaS adoption.",
+      "url": "https://cpri.res.in",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: cross-department sample handoff tracking and is/iec multi-lab test certificate compilation",
+      "question": "During your day-to-day operations at CPRI Regional Testing Laboratory, how does your team currently handle cross-department sample handoff tracking and is/iec multi-lab test certificate compilation?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://cpri.res.in",
+    "https://cprijournal.in"
+  ]
+}

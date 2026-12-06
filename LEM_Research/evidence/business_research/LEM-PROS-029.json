@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-029",
+  "business_name": "Saraswati Niwas Group of Hostels",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Near Dronacharya College & UIM, Knowledge Park III, Greater Noida, UP",
+    "official_website": "https://www.saraswatiniwashostel.in",
+    "official_email": "info@saraswatiniwashostel.in",
+    "official_phone": "+91 92119 34081",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (saraswatiniwashostel.in)",
+    "contact_verification": "Verified on official website; no named leadership published on official site"
+  },
+  "operational_profile": {
+    "description": "Multi-branch boys and girls student hostel and PG group operating across Knowledge Park II (B1 Boys, Knowledge Hub Girls), Knowledge Park III (B10, B16 Boys, B17 Girls near DTC/KCC/IIMT/UIM), Sector Beta-1, and Pari Chowk. Individual KP-III properties scale to 270+ beds with single/double/triple sharing, mess, Wi-Fi, and warden supervision.",
+    "industry": "Hostels & PG Operators / Multi-Branch Student Hostel Group",
+    "scale": "Medium (Multiple dedicated boys & girls branches across KP-II, KP-III, and Greater Noida, 270+ beds per major branch)",
+    "technology_maturity": "Medium (Official multi-branch web portal with availability inquiry forms and WhatsApp integration, plus MagicBricks/LiveInRented listings; no standalone native mobile app)",
+    "notes": "Note: A Delhi-registered entity 'Saraswati Niwas Private Limited' (1997) appears in corporate registries with directors Prakash Gupta and Nirmal Gupta, but its affiliation with the Greater Noida hostel group is not confirmed on saraswatiniwashostel.in, so leadership is recorded as Not Found."
+  },
+  "scoring_100pt": {
+    "eng": 21,
+    "comp": 17,
+    "imp": 16,
+    "acc": 10,
+    "ev": 12,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@saraswatiniwashostel.in) + Phone (+91 92119 34081)",
+  "hypotheses": [
+    {
+      "id": "HYP-029-1",
+      "problem": "Managing cross-branch bed availability, transfers, and waitlists across 6+ separate boys and girls buildings without a centralized resident app",
+      "process": "Multi-Branch Hostel ERP & Inventory",
+      "evidence": "Note: A Delhi-registered entity 'Saraswati Niwas Private Limited' (1997) appears in corporate registries with directors Prakash Gupta and Nirmal Gupta, but its affiliation with the Greater Noida hostel group is not confirmed on saraswatiniwashostel.in, so leadership is recorded as Not Found.",
+      "url": "https://www.saraswatiniwashostel.in",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: managing cross-branch bed availability, transfers, and waitlists across 6+ separate boys and girls buildings without a centralized resident app",
+      "question": "During your day-to-day operations at Saraswati Niwas Group of Hostels, how does your team currently handle managing cross-branch bed availability, transfers, and waitlists across 6+ separate boys and girls buildings without a centralized resident app?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-029-2",
+      "problem": "Manual monthly rent collection, electricity sub-meter billing, and warden cash/UPI reconciliation across decentralized branches",
+      "process": "Automated Rent & Sub-Meter Billing",
+      "evidence": "Note: A Delhi-registered entity 'Saraswati Niwas Private Limited' (1997) appears in corporate registries with directors Prakash Gupta and Nirmal Gupta, but its affiliation with the Greater Noida hostel group is not confirmed on saraswatiniwashostel.in, so leadership is recorded as Not Found.",
+      "url": "https://www.saraswatiniwashostel.in",
+      "confidence": "High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: manual monthly rent collection, electricity sub-meter billing, and warden cash/upi reconciliation across decentralized branches",
+      "question": "During your day-to-day operations at Saraswati Niwas Group of Hostels, how does your team currently handle manual monthly rent collection, electricity sub-meter billing, and warden cash/upi reconciliation across decentralized branches?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-029-3",
+      "problem": "Handling resident maintenance complaints and mess feedback via WhatsApp/calls instead of trackable SLA tickets",
+      "process": "WhatsApp-Integrated Ticketing Portal",
+      "evidence": "Note: A Delhi-registered entity 'Saraswati Niwas Private Limited' (1997) appears in corporate registries with directors Prakash Gupta and Nirmal Gupta, but its affiliation with the Greater Noida hostel group is not confirmed on saraswatiniwashostel.in, so leadership is recorded as Not Found.",
+      "url": "https://www.saraswatiniwashostel.in",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: handling resident maintenance complaints and mess feedback via whatsapp/calls instead of trackable sla tickets",
+      "question": "During your day-to-day operations at Saraswati Niwas Group of Hostels, how does your team currently handle handling resident maintenance complaints and mess feedback via whatsapp/calls instead of trackable sla tickets?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.saraswatiniwashostel.in",
+    "https://www.magicbricks.com",
+    "https://www.liveinrented.com"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-075",
+  "business_name": "Unipack Packaging Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Ecotech III, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "pinki@unipackindia.com",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Alok Kedia",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "ZaubaCorp (MCA records), Tofler, TradeIndia, IndiaMART, Justdial",
+    "contact_verification": "Verified via MCA/ZaubaCorp filings (Directors: Alok Kedia, Rashmi Kedia; registered office C-8/8289 Vasant Kunj, New Delhi; TradeIndia lists Sanjay Jalan as Manager and Manish Jain; phone numbers on Justdial/IndiaMART are masked behind platform forms)"
+  },
+  "operational_profile": {
+    "description": "Private limited manufacturer and exporter of plastic molded components (trays, technical OEM parts), industrial protective foams (PU, PE, XLPE, EVA, EPE, EPDM, nitrile rubber, felt insulation), and adhesive/insulation tapes at Plot No. 9, Mahila Udyami Park-II, Toy City Road, Ecotech III, Greater Noida.",
+    "industry": "Printing, Packaging & Stationery (Foam Cushioning, Tapes & Plastic Molding)",
+    "scale": "Small-Medium",
+    "technology_maturity": "Low-Medium",
+    "notes": "Operates factory in Ecotech III (Mahila Udyami Park-II) with registered office in New Delhi. Minimal direct web presence despite MCA domain reference (unipackindia.com) and active B2B directory listings."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 11,
+    "ev": 13,
+    "loc": 5,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (pinki@unipackindia.com)",
+  "hypotheses": [
+    {
+      "id": "HYP-075-1",
+      "problem": "Multi-material die-cutting/molding job tracking across diverse polymer foams (XLPE, EVA, EPE, EPDM) and OEM tolerance specs",
+      "process": "Shop-Floor WIP & Job Tracking",
+      "evidence": "Operates factory in Ecotech III (Mahila Udyami Park-II) with registered office in New Delhi. Minimal direct web presence despite MCA domain reference (unipackindia.com) and active B2B directory listings.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: multi-material die-cutting/molding job tracking across diverse polymer foams (xlpe, eva, epe, epdm) and oem tolerance specs",
+      "question": "During your day-to-day operations at Unipack Packaging Pvt. Ltd., how does your team currently handle multi-material die-cutting/molding job tracking across diverse polymer foams (xlpe, eva, epe, epdm) and oem tolerance specs?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-075-2",
+      "problem": "Disconnected order coordination between New Delhi registered office, Ecotech III factory floor, and B2B marketplace leads",
+      "process": "Material Yield & Scrap Analytics",
+      "evidence": "Operates factory in Ecotech III (Mahila Udyami Park-II) with registered office in New Delhi. Minimal direct web presence despite MCA domain reference (unipackindia.com) and active B2B directory listings.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "Medium-High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: disconnected order coordination between new delhi registered office, ecotech iii factory floor, and b2b marketplace leads",
+      "question": "During your day-to-day operations at Unipack Packaging Pvt. Ltd., how does your team currently handle disconnected order coordination between new delhi registered office, ecotech iii factory floor, and b2b marketplace leads?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-075-3",
+      "problem": "Sheet/foam offcut scrap tracking and yield optimization for custom gasket and cushioning orders",
+      "process": "B2B Order Intake & Dispatch Sync",
+      "evidence": "Operates factory in Ecotech III (Mahila Udyami Park-II) with registered office in New Delhi. Minimal direct web presence despite MCA domain reference (unipackindia.com) and active B2B directory listings.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "Medium-High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: sheet/foam offcut scrap tracking and yield optimization for custom gasket and cushioning orders",
+      "question": "During your day-to-day operations at Unipack Packaging Pvt. Ltd., how does your team currently handle sheet/foam offcut scrap tracking and yield optimization for custom gasket and cushioning orders?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.zaubacorp.com",
+    "https://www.tofler.in",
+    "https://www.indiamart.com",
+    "https://www.tradeindia.com",
+    "https://www.justdial.com"
+  ]
+}

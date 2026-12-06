@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-079",
+  "business_name": "Adarsh Thermopack Ind. Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "E-106, Site-B, Surajpur Industrial Area, Greater Noida, UP 201306",
+    "official_website": "Not Found",
+    "official_email": "kapilkchawla@gmail.com",
+    "official_phone": "+91-9810077547",
+    "decision_maker_name": "Vipin Mahna",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Indian Industries Association (iiaonline.in), TradeIndia, IndiaTimes/MCA records, Scribd/IIA directory",
+    "contact_verification": "Verified via MCA corporate filings and IIA Greater Noida directory (Directors: Vipin Mahna, Kapil Kumar Chawla, Adarsh Chawla, Madan Lal Mahna, Bharati Chawla; kapilkchawla@gmail.com is MCA filing email; +91-9810077547 listed for Vipin Mahna in IIA directory)"
+  },
+  "operational_profile": {
+    "description": "Private limited industrial packaging manufacturer operating its factory at E-106, Site-B, Surajpur Industrial Area, Greater Noida (registered office in Kirti Nagar, New Delhi). Listed in Indian Industries Association (IIA) Greater Noida chapter and B2B industrial directories for thermocol/EPS and protective industrial packaging.",
+    "industry": "Printing, Packaging & Stationery (Industrial Thermocol / EPS Packaging)",
+    "scale": "Medium",
+    "technology_maturity": "Low",
+    "notes": "Traditional industrial manufacturer active in IIA Greater Noida (Vipin Mahna noted as IIA Treasurer) with no standalone corporate website and Gmail/Hotmail MCA contact emails. Voluminous EPS/thermocol products require tight dispatch and mold scheduling."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 14,
+    "loc": 5,
+    "total": 88,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (kapilkchawla@gmail.com) + Phone (+91-9810077547)",
+  "hypotheses": [
+    {
+      "id": "HYP-079-1",
+      "problem": "Volumetric warehouse and truck-load planning for bulky, low-density molded EPS/thermocol packaging consignments",
+      "process": "Load & Dispatch Volume Optimization",
+      "evidence": "Traditional industrial manufacturer active in IIA Greater Noida (Vipin Mahna noted as IIA Treasurer) with no standalone corporate website and Gmail/Hotmail MCA contact emails. Voluminous EPS/thermocol products require tight dispatch and mold scheduling.",
+      "url": "https://iiaonline.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: volumetric warehouse and truck-load planning for bulky, low-density molded eps/thermocol packaging consignments",
+      "question": "During your day-to-day operations at Adarsh Thermopack Ind. Pvt. Ltd., how does your team currently handle volumetric warehouse and truck-load planning for bulky, low-density molded eps/thermocol packaging consignments?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-079-2",
+      "problem": "Mould changeover scheduling, steam/boiler energy cost allocation per batch, and raw EPS bead inventory control",
+      "process": "Batch Energy & Mould Scheduling",
+      "evidence": "Traditional industrial manufacturer active in IIA Greater Noida (Vipin Mahna noted as IIA Treasurer) with no standalone corporate website and Gmail/Hotmail MCA contact emails. Voluminous EPS/thermocol products require tight dispatch and mold scheduling.",
+      "url": "https://iiaonline.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: mould changeover scheduling, steam/boiler energy cost allocation per batch, and raw eps bead inventory control",
+      "question": "During your day-to-day operations at Adarsh Thermopack Ind. Pvt. Ltd., how does your team currently handle mould changeover scheduling, steam/boiler energy cost allocation per batch, and raw eps bead inventory control?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-079-3",
+      "problem": "Absence of a digital B2B catalog/inquiry portal and structured order-status communication for OEM appliance/electronics buyers",
+      "process": "B2B Digital Presence & Order Portal",
+      "evidence": "Traditional industrial manufacturer active in IIA Greater Noida (Vipin Mahna noted as IIA Treasurer) with no standalone corporate website and Gmail/Hotmail MCA contact emails. Voluminous EPS/thermocol products require tight dispatch and mold scheduling.",
+      "url": "https://iiaonline.in",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: absence of a digital b2b catalog/inquiry portal and structured order-status communication for oem appliance/electronics buyers",
+      "question": "During your day-to-day operations at Adarsh Thermopack Ind. Pvt. Ltd., how does your team currently handle absence of a digital b2b catalog/inquiry portal and structured order-status communication for oem appliance/electronics buyers?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://iiaonline.in",
+    "https://www.tradeindia.com",
+    "https://www.justdial.com",
+    "https://www.indiamart.com"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-067",
+  "business_name": "Ecotech Instruments",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Ecotech Industrial Zone, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91-8043883887",
+    "decision_maker_name": "Dr. Rajendra Prasad",
+    "decision_maker_designation": "Founder / CEO / Proprietor",
+    "decision_maker_email": "Not Found",
+    "contact_source": "indiamart.com; tradeindia.com; justdial.com",
+    "contact_verification": "Verified (IndiaMART/TradeIndia listings, address K-127/K-126 UPSIDC Site-V Kasna Greater Noida, and CEO Rajendra Prasad verified; no standalone website or direct email published)"
+  },
+  "operational_profile": {
+    "description": "Established in 2009 at K-127/K-126, UPSIDC Industrial Area, Site-V, Kasna, Greater Noida (CSV references Ecotech Industrial Zone). Manufactures and calibrates air pollution and environmental monitoring instruments (PM2.5/PM10 samplers, benzene/gas samplers, high-volume samplers, stack emission monitors, meteorological systems, and NABL/ISO 17025 calibration audits).",
+    "industry": "Manufacturing & Industrial Suppliers / Environmental Monitoring Instruments",
+    "scale": "Small-Medium",
+    "technology_maturity": "Low-Medium",
+    "notes": "Operates exclusively through B2B marketplaces (IndiaMART, TradeIndia) and local directories without a dedicated corporate website or public email. Combines precision instrument assembly with recurring NABL/ISO 17025 calibration service contracts."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 11,
+    "ev": 14,
+    "loc": 5,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-8043883887) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-067-1",
+      "problem": "Manual tracking of serial-numbered instruments, recurring annual NABL calibration due dates, and ISO 17025 compliance certificates.",
+      "process": "Calibration & Asset Compliance Management",
+      "evidence": "Operates exclusively through B2B marketplaces (IndiaMART, TradeIndia) and local directories without a dedicated corporate website or public email. Combines precision instrument assembly with recurring NABL/ISO 17025 calibration service contracts.",
+      "url": "https://www.indiamart.com/ecotech-instruments-greater-noida/",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual tracking of serial-numbered instruments, recurring annual nabl calibration due dates, and iso 17025 compliance certificates.",
+      "question": "During your day-to-day operations at Ecotech Instruments, how does your team currently handle manual tracking of serial-numbered instruments, recurring annual nabl calibration due dates, and iso 17025 compliance certificates?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-067-2",
+      "problem": "BOM/component procurement and assembly WIP tracking for specialized samplers and sensors.",
+      "process": "Assembly/BOM Inventory Tracking",
+      "evidence": "Operates exclusively through B2B marketplaces (IndiaMART, TradeIndia) and local directories without a dedicated corporate website or public email. Combines precision instrument assembly with recurring NABL/ISO 17025 calibration service contracts.",
+      "url": "https://www.indiamart.com/ecotech-instruments-greater-noida/",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: bom/component procurement and assembly wip tracking for specialized samplers and sensors.",
+      "question": "During your day-to-day operations at Ecotech Instruments, how does your team currently handle bom/component procurement and assembly wip tracking for specialized samplers and sensors?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-067-3",
+      "problem": "Dependence on IndiaMART/TradeIndia virtual phone routing with no owned digital catalog, RFQ portal, or automated AMC renewal workflow.",
+      "process": "Owned B2B Quote & AMC Renewal Portal",
+      "evidence": "Operates exclusively through B2B marketplaces (IndiaMART, TradeIndia) and local directories without a dedicated corporate website or public email. Combines precision instrument assembly with recurring NABL/ISO 17025 calibration service contracts.",
+      "url": "https://www.indiamart.com/ecotech-instruments-greater-noida/",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: dependence on indiamart/tradeindia virtual phone routing with no owned digital catalog, rfq portal, or automated amc renewal workflow.",
+      "question": "During your day-to-day operations at Ecotech Instruments, how does your team currently handle dependence on indiamart/tradeindia virtual phone routing with no owned digital catalog, rfq portal, or automated amc renewal workflow?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.indiamart.com/ecotech-instruments-greater-noida/",
+    "https://www.tradeindia.com",
+    "https://www.justdial.com"
+  ]
+}

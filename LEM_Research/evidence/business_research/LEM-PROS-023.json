@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-023",
+  "business_name": "Dr Sandeep Nagar Clinic (Rheumatology)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "STALE_LOCATION",
+    "note": "Personal domain offline; Dr. Nagar relocated to Yatharth Hospital Omega-I"
+  },
+  "verified_facts": {
+    "address": "Sharda Hospital, Plot No. 32–34, Knowledge Park III, Greater Noida, UP 201310",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Dr. Sandeep Nagar",
+    "decision_maker_designation": "Consultant Clinical Immunologist & Rheumatologist",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Yatharth Hospitals official doctor profile (yatharthhospitals.com) and HexaHealth; CSV domain drsandeeprheumatologist.com verified inactive",
+    "contact_verification": "Verified that drsandeeprheumatologist.com is no longer indexed/active and Dr. Sandeep Nagar is now primarily affiliated with Yatharth Super Speciality Hospital (Sector Omega-I, Greater Noida; +91-8800447777; info@yatharthhospitals.com), having previously been associated with Sharda Hospital (KP III)"
+  },
+  "operational_profile": {
+    "description": "Specialist Clinical Immunology & Rheumatology medical practice of Dr. Sandeep Nagar (MBBS, MD, DM Rheumatology, SCE UK, EULAR certified) treating autoimmune and musculoskeletal conditions (RA, SLE, Ankylosing Spondylitis, Gout, Vasculitis, Pediatric Rheumatology).",
+    "industry": "Healthcare (Specialist Rheumatology Practice)",
+    "scale": "Micro (Individual specialist OPD practice embedded within a tertiary hospital)",
+    "technology_maturity": "Low-Medium (Previous personal domain drsandeeprheumatologist.com is inactive/offline; appointments and records currently run via host hospital Yatharth Super Speciality Hospital and aggregator listings like HexaHealth)",
+    "notes": "STALE / SHARED-ENTITY FLAG: The CSV lists Dr. Sandeep Nagar at Sharda Hospital (LEM-PROS-021, Plot 32-34 KP III) with website drsandeeprheumatologist.com. Current public records show he is a former consultant at Sharda Hospital and now practices primarily at Yatharth Super Speciality Hospital, Plot No. 32, Sector Omega-I, Greater Noida (Mon-Sat 10 AM-4 PM), with his standalone site inactive."
+  },
+  "scoring_100pt": {
+    "eng": 14,
+    "comp": 10,
+    "imp": 10,
+    "acc": 3,
+    "ev": 13,
+    "loc": 5,
+    "total": 55,
+    "priority": "Low priority"
+  },
+  "outreach_status": "RESEARCH_COMPLETED",
+  "recommended_outreach_channel": "Manual Field Visit / Directory Verification Needed (No Verified Email or Phone)",
+  "hypotheses": [
+    {
+      "id": "HYP-023-1",
+      "problem": "Patient discovery confusion and lost follow-ups caused by inactive personal website (drsandeeprheumatologist.com) and outdated Sharda Hospital directory listings",
+      "process": "Chronic Care Follow-Up & Patient Portal",
+      "evidence": "STALE / SHARED-ENTITY FLAG: The CSV lists Dr. Sandeep Nagar at Sharda Hospital (LEM-PROS-021, Plot 32-34 KP III) with website drsandeeprheumatologist.com. Current public records show he is a former consultant at Sharda Hospital and now practices primarily at Yatharth Super Speciality Hospital, Plot No. 32, Sector Omega-I, Greater Noida (Mon-Sat 10 AM-4 PM), with his standalone site inactive.",
+      "url": "https://www.yatharthhospitals.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: patient discovery confusion and lost follow-ups caused by inactive personal website (drsandeeprheumatologist.com) and outdated sharda hospital directory listings",
+      "question": "During your day-to-day operations at Dr Sandeep Nagar Clinic (Rheumatology), how does your team currently handle patient discovery confusion and lost follow-ups caused by inactive personal website (drsandeeprheumatologist.com) and outdated sharda hospital directory listings?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-023-2",
+      "problem": "Long-term chronic autoimmune disease tracking (DAS28/flare logs, biologic infusion schedules, periodic lab monitoring) across hospital switches",
+      "process": "Specialist Practice Digital Presence",
+      "evidence": "STALE / SHARED-ENTITY FLAG: The CSV lists Dr. Sandeep Nagar at Sharda Hospital (LEM-PROS-021, Plot 32-34 KP III) with website drsandeeprheumatologist.com. Current public records show he is a former consultant at Sharda Hospital and now practices primarily at Yatharth Super Speciality Hospital, Plot No. 32, Sector Omega-I, Greater Noida (Mon-Sat 10 AM-4 PM), with his standalone site inactive.",
+      "url": "https://www.yatharthhospitals.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: long-term chronic autoimmune disease tracking (das28/flare logs, biologic infusion schedules, periodic lab monitoring) across hospital switches",
+      "question": "During your day-to-day operations at Dr Sandeep Nagar Clinic (Rheumatology), how does your team currently handle long-term chronic autoimmune disease tracking (das28/flare logs, biologic infusion schedules, periodic lab monitoring) across hospital switches?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-023-3",
+      "problem": "Independent specialist brand and referral tracking outside host hospital aggregators",
+      "process": "Chronic Care Follow-Up & Patient Portal",
+      "evidence": "STALE / SHARED-ENTITY FLAG: The CSV lists Dr. Sandeep Nagar at Sharda Hospital (LEM-PROS-021, Plot 32-34 KP III) with website drsandeeprheumatologist.com. Current public records show he is a former consultant at Sharda Hospital and now practices primarily at Yatharth Super Speciality Hospital, Plot No. 32, Sector Omega-I, Greater Noida (Mon-Sat 10 AM-4 PM), with his standalone site inactive.",
+      "url": "https://www.yatharthhospitals.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: independent specialist brand and referral tracking outside host hospital aggregators",
+      "question": "During your day-to-day operations at Dr Sandeep Nagar Clinic (Rheumatology), how does your team currently handle independent specialist brand and referral tracking outside host hospital aggregators?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.yatharthhospitals.com",
+    "https://www.hexahealth.com"
+  ]
+}

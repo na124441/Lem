@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-080",
+  "business_name": "Inno Color & Compounds Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Site-C, F-49, Surajpur Industrial Area, Greater Noida, UP 201306",
+    "official_website": "https://www.innocolor.in",
+    "official_email": "info@innocolor.in, marketing@innocolor.in, sarveshgupta@innocolor.in",
+    "official_phone": "+91-9810158238, +91-9560099434, +91-9560099432",
+    "decision_maker_name": "Sarvesh Gupta",
+    "decision_maker_designation": "Director / CEO",
+    "decision_maker_email": "sarveshgupta@innocolor.in",
+    "contact_source": "Official website (innocolor.in / innocolors.in), TradeIndia, ZaubaCorp",
+    "contact_verification": "Verified via official website innocolor.in, TradeIndia, and ZaubaCorp (co-director listed on ZaubaCorp: Anuradha Goyal)"
+  },
+  "operational_profile": {
+    "description": "ISO 9001 and RoHS-compliant manufacturer of color, white, black, and additive masterbatches (~1,500 MT/year capacity), custom polymer compounds (~1,000 MT/year capacity, e.g., EPDM-modified PP), and ABS/HIPS/HDPE/PP/ESD plastic sheets at F-49, Site-C, UPSIDC Surajpur Industrial Area, Greater Noida (established 2006, rooted in 2003; ~26–50 employees).",
+    "industry": "Manufacturing & Industrial Suppliers (Polymer Masterbatches, Compounds & Sheets)",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Process-manufacturing plant requiring tight color-matching Lab/QC formulation control, RoHS compliance documentation, and batch-level pigment/polymer traceability."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 12,
+    "loc": 5,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (sarveshgupta@innocolor.in) + Phone (+91-9810158238, +91-9560099434, +91-9560099432)",
+  "hypotheses": [
+    {
+      "id": "HYP-080-1",
+      "problem": "Custom shade-matching recipe formulation database, lab-sample approval tracking, and scale-up variance between lab trials and extruder batches",
+      "process": "Formulation & Shade-Matching PLM",
+      "evidence": "Process-manufacturing plant requiring tight color-matching Lab/QC formulation control, RoHS compliance documentation, and batch-level pigment/polymer traceability.",
+      "url": "https://www.innocolor.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: custom shade-matching recipe formulation database, lab-sample approval tracking, and scale-up variance between lab trials and extruder batches",
+      "question": "During your day-to-day operations at Inno Color & Compounds Pvt. Ltd., how does your team currently handle custom shade-matching recipe formulation database, lab-sample approval tracking, and scale-up variance between lab trials and extruder batches?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-080-2",
+      "problem": "Batch-level raw pigment/additive lot traceability and automated Certificate of Analysis (CoA) / RoHS compliance generation",
+      "process": "Batch Traceability & CoA Automation",
+      "evidence": "Process-manufacturing plant requiring tight color-matching Lab/QC formulation control, RoHS compliance documentation, and batch-level pigment/polymer traceability.",
+      "url": "https://www.innocolor.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: batch-level raw pigment/additive lot traceability and automated certificate of analysis (coa) / rohs compliance generation",
+      "question": "During your day-to-day operations at Inno Color & Compounds Pvt. Ltd., how does your team currently handle batch-level raw pigment/additive lot traceability and automated certificate of analysis (coa) / rohs compliance generation?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-080-3",
+      "problem": "Extruder line scheduling and purge-loss minimization when sequencing light-to-dark masterbatch color runs",
+      "process": "Extrusion Line Sequencing & Purge Reduction",
+      "evidence": "Process-manufacturing plant requiring tight color-matching Lab/QC formulation control, RoHS compliance documentation, and batch-level pigment/polymer traceability.",
+      "url": "https://www.innocolor.in",
+      "confidence": "High",
+      "category": "Automation and Robotics",
+      "intervention": "Practical automation and robotics workflow addressing: extruder line scheduling and purge-loss minimization when sequencing light-to-dark masterbatch color runs",
+      "question": "During your day-to-day operations at Inno Color & Compounds Pvt. Ltd., how does your team currently handle extruder line scheduling and purge-loss minimization when sequencing light-to-dark masterbatch color runs?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.innocolor.in",
+    "https://innocolors.in",
+    "https://www.tradeindia.com",
+    "https://www.indiamart.com",
+    "https://www.zaubacorp.com"
+  ]
+}

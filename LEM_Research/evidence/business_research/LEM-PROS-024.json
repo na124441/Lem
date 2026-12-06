@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-024",
+  "business_name": "I.T.S. Dental Hospital & Research Centre",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 47, Knowledge Park III, Greater Noida, UP 201308",
+    "official_website": "https://www.itsdentalhospitals.com",
+    "official_email": "info@itsdentalhospitals.com; dental.gn@its.edu.in",
+    "official_phone": "+91-7035670356; +91-7840001650; +91-7840001439; 0120-2331089",
+    "decision_maker_name": "Dr. Devi Charan Shetty; Sohil Chadha; B. K. Arora",
+    "decision_maker_designation": "Director-Principal (Dr. Devi Charan Shetty); Vice Chairman - Greater Noida Campus (Sohil Chadha); Secretary - I.T.S. Education Group (B. K. Arora)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official websites (itsdentalhospitals.com, itsdentalcollege.com, itsdentalcollege.edu.in, its-jds.in)",
+    "contact_verification": "Verified via official I.T.S. Dental College & Hospital domains"
+  },
+  "operational_profile": {
+    "description": "Teaching dental college, multi-specialty dental hospital, and research centre established in 2006 under the I.T.S. Education Group / Durga Charitable Society at Plot No. 47, Knowledge Park III, Greater Noida, operating specialty dental clinics alongside Prime Dental Clinic.",
+    "industry": "Healthcare & Dental Education (Dental College & Multi-Specialty Hospital)",
+    "scale": "Large (Full BDS/MDS dental college and multi-chair teaching hospital + research centre)",
+    "technology_maturity": "Medium (Multiple institutional websites — itsdentalhospitals.com, itsdentalcollege.com, itsdentalcollege.edu.in, its-jds.in — with phone-based OPD booking and basic digital presence, no prominent self-service patient portal)",
+    "notes": "SHARED-CAMPUS FLAG: Shares Plot No. 47, Knowledge Park III with LEM-PROS-025 (ITS Surya Hospital / Surya Hospital - Vedansh Medicare), which functions as the 100-bedded general medical hospital wing on the same campus."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 19,
+    "imp": 16,
+    "acc": 13,
+    "ev": 11,
+    "loc": 5,
+    "total": 84,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@itsdentalhospitals.com) + Phone (+91-7035670356)",
+  "hypotheses": [
+    {
+      "id": "HYP-024-1",
+      "problem": "High-volume multi-chair dental OPD scheduling, student-clinician case assignment, and multi-visit root-canal/prosthodontic/orthodontic follow-up tracking",
+      "process": "Dental Clinic & Chair Scheduling",
+      "evidence": "SHARED-CAMPUS FLAG: Shares Plot No. 47, Knowledge Park III with LEM-PROS-025 (ITS Surya Hospital / Surya Hospital - Vedansh Medicare), which functions as the 100-bedded general medical hospital wing on the same campus.",
+      "url": "https://www.itsdentalhospitals.com",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: high-volume multi-chair dental opd scheduling, student-clinician case assignment, and multi-visit root-canal/prosthodontic/orthodontic follow-up tracking",
+      "question": "During your day-to-day operations at I.T.S. Dental Hospital & Research Centre, how does your team currently handle high-volume multi-chair dental opd scheduling, student-clinician case assignment, and multi-visit root-canal/prosthodontic/orthodontic follow-up tracking?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-024-2",
+      "problem": "Dental lab prosthetics/appliance work-order tracking and consumables inventory across teaching clinics",
+      "process": "Prosthetic Lab Job-Order Tracking",
+      "evidence": "SHARED-CAMPUS FLAG: Shares Plot No. 47, Knowledge Park III with LEM-PROS-025 (ITS Surya Hospital / Surya Hospital - Vedansh Medicare), which functions as the 100-bedded general medical hospital wing on the same campus.",
+      "url": "https://www.itsdentalhospitals.com",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: dental lab prosthetics/appliance work-order tracking and consumables inventory across teaching clinics",
+      "question": "During your day-to-day operations at I.T.S. Dental Hospital & Research Centre, how does your team currently handle dental lab prosthetics/appliance work-order tracking and consumables inventory across teaching clinics?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-024-3",
+      "problem": "Fragmented digital identity and patient intake across separate college, hospital, and Prime Dental websites",
+      "process": "Patient Follow-Up Automation",
+      "evidence": "SHARED-CAMPUS FLAG: Shares Plot No. 47, Knowledge Park III with LEM-PROS-025 (ITS Surya Hospital / Surya Hospital - Vedansh Medicare), which functions as the 100-bedded general medical hospital wing on the same campus.",
+      "url": "https://www.itsdentalhospitals.com",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented digital identity and patient intake across separate college, hospital, and prime dental websites",
+      "question": "During your day-to-day operations at I.T.S. Dental Hospital & Research Centre, how does your team currently handle fragmented digital identity and patient intake across separate college, hospital, and prime dental websites?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.itsdentalhospitals.com",
+    "https://www.itsdentalcollege.com",
+    "https://www.itsdentalcollege.edu.in"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-056",
+  "business_name": "Galactic City (KP5 Commercial IT Hub)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park V, 130m Road Corridor, Greater Noida West, UP",
+    "official_website": "https://galacticcityhub.com",
+    "official_email": "care@galacticcityhub.com; gcpl.rera@gmail.com",
+    "official_phone": "+91-011-69312815; +91-7827058890; +91-9311179604",
+    "decision_maker_name": "Ramveer Singh; Akshit Poddar; Siddharth Jain; Rishabh Jain",
+    "decision_maker_designation": "Directors (Galactic City Private Limited)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "galacticcityhub.com; up-rera.in; zaubacorp.com",
+    "contact_verification": "Verified"
+  },
+  "operational_profile": {
+    "description": "Large IT/ITES commercial real estate development and office/retail complex (including Terminal and Universal Hub blocks) at Plot No. 6, Knowledge Park V, Greater Noida West, developed by Galactic City Private Limited with co-promoter Elegant IT Solutions Pvt. Ltd. and registered under UP-RERA.",
+    "industry": "IT, Professional & Commercial Venues / Commercial Real Estate",
+    "scale": "Large (multi-tower RERA-registered commercial IT/ITES project; corporate office in Sector 64 Noida and site office in KP5)",
+    "technology_maturity": "Medium",
+    "notes": "Operates multiple project marketing domains (galacticcityhub.com, galacticcity.org) and UP-RERA registrations (UPRERAPRJ223203, UPRERAPRJ194193, UPRERAPRJ841410). Sales, investor allotment, broker/channel partner coordination, and tenant/facility handover workflows span multiple blocks and legal entities."
+  },
+  "scoring_100pt": {
+    "eng": 19,
+    "comp": 18,
+    "imp": 15,
+    "acc": 13,
+    "ev": 12,
+    "loc": 5,
+    "total": 82,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (care@galacticcityhub.com) + Phone (+91-011-69312815)",
+  "hypotheses": [
+    {
+      "id": "HYP-056-1",
+      "problem": "Fragmented lead capture and allotment/booking tracking across multiple project microsites, brokers, and RERA-registered phases.",
+      "process": "CRM & Lead Management",
+      "evidence": "Operates multiple project marketing domains (galacticcityhub.com, galacticcity.org) and UP-RERA registrations (UPRERAPRJ223203, UPRERAPRJ194193, UPRERAPRJ841410). Sales, investor allotment, broker/channel partner coordination, and tenant/facility handover workflows span multiple blocks and legal entities.",
+      "url": "https://galacticcityhub.com",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented lead capture and allotment/booking tracking across multiple project microsites, brokers, and rera-registered phases.",
+      "question": "During your day-to-day operations at Galactic City (KP5 Commercial IT Hub), how does your team currently handle fragmented lead capture and allotment/booking tracking across multiple project microsites, brokers, and rera-registered phases?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-056-2",
+      "problem": "Manual investor milestone billing, payment reconciliation, and possession/fit-out handover coordination for commercial unit buyers.",
+      "process": "Property/Tenant & Billing Automation",
+      "evidence": "Operates multiple project marketing domains (galacticcityhub.com, galacticcity.org) and UP-RERA registrations (UPRERAPRJ223203, UPRERAPRJ194193, UPRERAPRJ841410). Sales, investor allotment, broker/channel partner coordination, and tenant/facility handover workflows span multiple blocks and legal entities.",
+      "url": "https://galacticcityhub.com",
+      "confidence": "Medium-High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual investor milestone billing, payment reconciliation, and possession/fit-out handover coordination for commercial unit buyers.",
+      "question": "During your day-to-day operations at Galactic City (KP5 Commercial IT Hub), how does your team currently handle manual investor milestone billing, payment reconciliation, and possession/fit-out handover coordination for commercial unit buyers?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-056-3",
+      "problem": "Lack of unified tenant onboarding, facility maintenance ticketing, and common-area utility sub-metering across commercial blocks.",
+      "process": "Facility Operations Portal",
+      "evidence": "Operates multiple project marketing domains (galacticcityhub.com, galacticcity.org) and UP-RERA registrations (UPRERAPRJ223203, UPRERAPRJ194193, UPRERAPRJ841410). Sales, investor allotment, broker/channel partner coordination, and tenant/facility handover workflows span multiple blocks and legal entities.",
+      "url": "https://galacticcityhub.com",
+      "confidence": "Medium-High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: lack of unified tenant onboarding, facility maintenance ticketing, and common-area utility sub-metering across commercial blocks.",
+      "question": "During your day-to-day operations at Galactic City (KP5 Commercial IT Hub), how does your team currently handle lack of unified tenant onboarding, facility maintenance ticketing, and common-area utility sub-metering across commercial blocks?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://galacticcityhub.com",
+    "https://galacticcity.org",
+    "https://www.up-rera.in",
+    "https://www.zaubacorp.com"
+  ]
+}

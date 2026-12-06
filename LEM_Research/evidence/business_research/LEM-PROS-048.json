@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-048",
+  "business_name": "Sarojini Stationery & Snack Shop",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Sharda University Area, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "CSV OpenStreetMap baseline; web search across Justdial/local directories returned no listing",
+    "contact_verification": "Unverified online: 'Sarojini' corresponds to Sarojini Girls Hostel inside Sharda University (KP3), and no standalone web or Justdial listing exists for 'Sarojini Stationery & Snack Shop'."
+  },
+  "operational_profile": {
+    "description": "Micro campus tuck shop / stationery and snack kiosk situated in the Sharda University / Sarojini Hostel area in Knowledge Park III, serving hostel students with daily stationery, print/photocopy needs, and packaged snacks.",
+    "industry": "Printing, Packaging & Stationery / Campus Retail",
+    "scale": "Micro (Single campus kiosk / tuck shop)",
+    "technology_maturity": "Low (Zero verifiable web, directory, or social footprint)",
+    "notes": "Originates from OpenStreetMap (overpass-api.de) in the Sharda University campus cluster. Very likely an informal/captive hostel kiosk; extremely low willingness/capacity to pay for custom software."
+  },
+  "scoring_100pt": {
+    "eng": 11,
+    "comp": 11,
+    "imp": 9,
+    "acc": 3,
+    "ev": 11,
+    "loc": 5,
+    "total": 50,
+    "priority": "Low priority"
+  },
+  "outreach_status": "RESEARCH_COMPLETED",
+  "recommended_outreach_channel": "Manual Field Visit / Directory Verification Needed (No Verified Email or Phone)",
+  "hypotheses": [
+    {
+      "id": "HYP-048-1",
+      "problem": "Manual WhatsApp/USB print file intake and page-count pricing delays during morning assignment submission rushes.",
+      "process": "Campus Print-Queue & File Intake Tool",
+      "evidence": "Originates from OpenStreetMap (overpass-api.de) in the Sharda University campus cluster. Very likely an informal/captive hostel kiosk; extremely low willingness/capacity to pay for custom software.",
+      "url": "https://www.sharda.ac.in",
+      "confidence": "Low",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual whatsapp/usb print file intake and page-count pricing delays during morning assignment submission rushes.",
+      "question": "During your day-to-day operations at Sarojini Stationery & Snack Shop, how does your team currently handle manual whatsapp/usb print file intake and page-count pricing delays during morning assignment submission rushes?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-048-2",
+      "problem": "Cash/UPI khata (credit) tracking and stock-outs across fast-moving snacks and stationery SKUs.",
+      "process": "Micro-Retail POS & UPI Khata Ledger",
+      "evidence": "Originates from OpenStreetMap (overpass-api.de) in the Sharda University campus cluster. Very likely an informal/captive hostel kiosk; extremely low willingness/capacity to pay for custom software.",
+      "url": "https://www.sharda.ac.in",
+      "confidence": "Low",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: cash/upi khata (credit) tracking and stock-outs across fast-moving snacks and stationery skus.",
+      "question": "During your day-to-day operations at Sarojini Stationery & Snack Shop, how does your team currently handle cash/upi khata (credit) tracking and stock-outs across fast-moving snacks and stationery skus?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-048-3",
+      "problem": "Zero digital catalog or pre-order workflow for hostel residents during evening curfew or exam periods.",
+      "process": "WhatsApp Catalog & Pre-Order Bot",
+      "evidence": "Originates from OpenStreetMap (overpass-api.de) in the Sharda University campus cluster. Very likely an informal/captive hostel kiosk; extremely low willingness/capacity to pay for custom software.",
+      "url": "https://www.sharda.ac.in",
+      "confidence": "Low",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: zero digital catalog or pre-order workflow for hostel residents during evening curfew or exam periods.",
+      "question": "During your day-to-day operations at Sarojini Stationery & Snack Shop, how does your team currently handle zero digital catalog or pre-order workflow for hostel residents during evening curfew or exam periods?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.sharda.ac.in",
+    "https://www.justdial.com"
+  ]
+}

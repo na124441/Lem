@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-049",
+  "business_name": "Sangvi Palace Hotel",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "33/2D, Knowledge Park III, Greater Noida, UP 201310",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91 80478 40752",
+    "decision_maker_name": "Shubham",
+    "decision_maker_designation": "Owner / Contact Person",
+    "decision_maker_email": "Not Found",
+    "contact_source": "IndiaMART, Justdial, EaseMyTrip, HotelPlanner, GetARoom",
+    "contact_verification": "Address (H.No. 33/2D, Knowledge Park III, 201310) verified across OTAs; IndiaMART lists 'Shubham' as contact person with masked routing phone +91 80478 40752 (alt +91 80478 40587). No standalone website or public email."
+  },
+  "operational_profile": {
+    "description": "Budget partner hotel (often listed as Collection O / OYO Sangvi Palace) at H.No. 33/2D, Knowledge Park III, Greater Noida (201310), near Pari Chowk, India Expo Mart, and Kailash Hospital. Relies heavily on OYO and OTA aggregators (MakeMyTrip, Goibibo, EaseMyTrip, Trip.com) for room distribution.",
+    "industry": "IT, Professional & Commercial Venues (Budget Hotel & Hospitality)",
+    "scale": "Small-Medium (Independent budget hotel operating under OYO/Collection O distribution)",
+    "technology_maturity": "Low-Medium (No independent website; completely reliant on OYO/OTA portals and directory listings)",
+    "notes": "Heavy dependence on OYO/OTA channels limits direct booking margins and guest data ownership; direct contact details are obfuscated behind aggregator routing numbers."
+  },
+  "scoring_100pt": {
+    "eng": 19,
+    "comp": 17,
+    "imp": 15,
+    "acc": 11,
+    "ev": 14,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91 80478 40752) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-049-1",
+      "problem": "Heavy OTA/OYO commission dependency and frequent payout/reconciliation disputes without an independent direct booking engine.",
+      "process": "Direct Booking Engine & Channel Manager",
+      "evidence": "Heavy dependence on OYO/OTA channels limits direct booking margins and guest data ownership; direct contact details are obfuscated behind aggregator routing numbers.",
+      "url": "https://www.indiamart.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: heavy ota/oyo commission dependency and frequent payout/reconciliation disputes without an independent direct booking engine.",
+      "question": "During your day-to-day operations at Sangvi Palace Hotel, how does your team currently handle heavy ota/oyo commission dependency and frequent payout/reconciliation disputes without an independent direct booking engine?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-049-2",
+      "problem": "Manual check-in KYC (Aadhaar/ID verification), C-Form foreign guest compliance during India Expo Mart events, and front-desk shift handovers.",
+      "process": "Digital Guest KYC & Front-Desk PMS",
+      "evidence": "Heavy dependence on OYO/OTA channels limits direct booking margins and guest data ownership; direct contact details are obfuscated behind aggregator routing numbers.",
+      "url": "https://www.indiamart.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual check-in kyc (aadhaar/id verification), c-form foreign guest compliance during india expo mart events, and front-desk shift handovers.",
+      "question": "During your day-to-day operations at Sangvi Palace Hotel, how does your team currently handle manual check-in kyc (aadhaar/id verification), c-form foreign guest compliance during india expo mart events, and front-desk shift handovers?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-049-3",
+      "problem": "Overbooking and room-readiness sync delays between walk-in/corporate guests and multiple OTA extranets.",
+      "process": "OTA Commission & Payout Reconciliation",
+      "evidence": "Heavy dependence on OYO/OTA channels limits direct booking margins and guest data ownership; direct contact details are obfuscated behind aggregator routing numbers.",
+      "url": "https://www.indiamart.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: overbooking and room-readiness sync delays between walk-in/corporate guests and multiple ota extranets.",
+      "question": "During your day-to-day operations at Sangvi Palace Hotel, how does your team currently handle overbooking and room-readiness sync delays between walk-in/corporate guests and multiple ota extranets?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.indiamart.com",
+    "https://www.easemytrip.com",
+    "https://www.justdial.com",
+    "https://www.hotelplanner.com"
+  ]
+}

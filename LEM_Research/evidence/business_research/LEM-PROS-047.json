@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-047",
+  "business_name": "Vision Spaces Coworking",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "https://visionspaces.co",
+    "official_email": "v.agarwal@visionspaces.co",
+    "official_phone": "+91 88533 25675; +91 90445 78401",
+    "decision_maker_name": "Vaibhav Aggarwal",
+    "decision_maker_designation": "Founder",
+    "decision_maker_email": "v.agarwal@visionspaces.co",
+    "contact_source": "Official website (visionspaces.co / visionspaces.com) and aggregator listings (Stylework, Qdesq, MyHQ)",
+    "contact_verification": "Verified via official website: Founder Vaibhav Aggarwal, email v.agarwal@visionspaces.co, phone numbers +91 8853325675 / +91 9044578401, and address Plot No. 21, Knowledge Park III, Greater Noida (201308)."
+  },
+  "operational_profile": {
+    "description": "Flexible coworking and managed office provider at Plot No. 21, Knowledge Park III, Greater Noida (also operates centers in Lucknow). Offers private cabins, custom managed offices for teams up to 50+ seats, dedicated desks, flexi desks (~INR 6,500-7,500+/month), day passes, virtual offices, and meeting/conference/training rooms with 24/7 access.",
+    "industry": "IT, Professional & Commercial Venues (Coworking & Managed Office Space)",
+    "scale": "Small-Medium (Multi-city boutique operator with Greater Noida KP3 and Lucknow locations)",
+    "technology_maturity": "Medium (Custom website visionspaces.co/visionspaces.com, presence on Stylework, Qdesq, MyHQ, and NewOfficeAsia)",
+    "notes": "Founder Vaibhav Aggarwal's direct email is publicly exposed on the website, making this a high-accessibility founder-led prospect for B2B SaaS/ops tooling."
+  },
+  "scoring_100pt": {
+    "eng": 19,
+    "comp": 16,
+    "imp": 15,
+    "acc": 14,
+    "ev": 12,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (v.agarwal@visionspaces.co) + Phone (+91 88533 25675)",
+  "hypotheses": [
+    {
+      "id": "HYP-047-1",
+      "problem": "Lead leakage and double-booking friction across third-party aggregators (MyHQ, Qdesq, Stylework) and direct day-pass/meeting-room inquiries.",
+      "process": "Workspace Booking & Aggregator Inventory Sync",
+      "evidence": "Founder Vaibhav Aggarwal's direct email is publicly exposed on the website, making this a high-accessibility founder-led prospect for B2B SaaS/ops tooling.",
+      "url": "https://visionspaces.co",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: lead leakage and double-booking friction across third-party aggregators (myhq, qdesq, stylework) and direct day-pass/meeting-room inquiries.",
+      "question": "During your day-to-day operations at Vision Spaces Coworking, how does your team currently handle lead leakage and double-booking friction across third-party aggregators (myhq, qdesq, stylework) and direct day-pass/meeting-room inquiries?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-047-2",
+      "problem": "Manual monthly invoicing, GST billing, security deposit tracking, and virtual-office compliance documentation across multi-city tenants.",
+      "process": "Automated Tenant Billing & GST Compliance",
+      "evidence": "Founder Vaibhav Aggarwal's direct email is publicly exposed on the website, making this a high-accessibility founder-led prospect for B2B SaaS/ops tooling.",
+      "url": "https://visionspaces.co",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual monthly invoicing, gst billing, security deposit tracking, and virtual-office compliance documentation across multi-city tenants.",
+      "question": "During your day-to-day operations at Vision Spaces Coworking, how does your team currently handle manual monthly invoicing, gst billing, security deposit tracking, and virtual-office compliance documentation across multi-city tenants?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-047-3",
+      "problem": "Disconnected access control, Wi-Fi bandwidth provisioning, and conference-room credit metering for hybrid flexi-desk members.",
+      "process": "Smart Access & Meeting Room Resource Management",
+      "evidence": "Founder Vaibhav Aggarwal's direct email is publicly exposed on the website, making this a high-accessibility founder-led prospect for B2B SaaS/ops tooling.",
+      "url": "https://visionspaces.co",
+      "confidence": "High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: disconnected access control, wi-fi bandwidth provisioning, and conference-room credit metering for hybrid flexi-desk members.",
+      "question": "During your day-to-day operations at Vision Spaces Coworking, how does your team currently handle disconnected access control, wi-fi bandwidth provisioning, and conference-room credit metering for hybrid flexi-desk members?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://visionspaces.co",
+    "https://www.stylework.city",
+    "https://www.qdesq.com",
+    "https://www.myhq.in"
+  ]
+}

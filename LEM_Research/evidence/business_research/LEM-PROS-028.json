@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-028",
+  "business_name": "Annapurna Hostels",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park, near Sharda & Galgotia University, Greater Noida, UP",
+    "official_website": "https://annapurnahostels.com",
+    "official_email": "annapurnahostels1@gmail.com; annapurna.warden@gmail.com; annapurnahostelkp3@gmail.com",
+    "official_phone": "+91 8575123123; +91 8906123123; +91 9097777779",
+    "decision_maker_name": "Kunwar Gaurav Giri (Founder & Chairperson); Parmeshwar Giri & Swati Giri (Directors)",
+    "decision_maker_designation": "Founder & Chairperson / Directors",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (annapurnahostels.com), Google Play Store listing, Tracxn/ZaubaCorp",
+    "contact_verification": "Verified across official website, corporate filings, and Google Play app profile"
+  },
+  "operational_profile": {
+    "description": "Annapurna Hostel Private Limited operates structured student housing and mess facilities at Plot C-26 / Plot 33C in Knowledge Park III (opposite IIMT College, near Sharda & Galgotias Universities). Provides furnished shared/private rooms, customized meal plans, campus transport, smart security, and resident community events.",
+    "industry": "Hostels & PG Operators / Student Hostel & Mess",
+    "scale": "Medium (Private Limited operator with multi-wing KP-III campus presence)",
+    "technology_maturity": "Medium-High (Official website, dedicated invite-only 'Annapurna Hostels' Android resident app on Google Play for digital rent payments, notices, events, and maintenance requests)",
+    "notes": "Despite having a Google Play resident app, public support/warden/billing emails still rely on multiple Gmail addresses (annapurnahostels1@gmail.com, annapurna.warden@gmail.com, annapurnahostelkp3@gmail.com)."
+  },
+  "scoring_100pt": {
+    "eng": 21,
+    "comp": 16,
+    "imp": 16,
+    "acc": 13,
+    "ev": 12,
+    "loc": 5,
+    "total": 83,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (annapurnahostels1@gmail.com) + Phone (+91 8575123123)",
+  "hypotheses": [
+    {
+      "id": "HYP-028-1",
+      "problem": "Fragmented internal communications across multiple Gmail inboxes (warden, billing, general support) vs. in-app resident tickets",
+      "process": "Unified Support & Ticket Routing",
+      "evidence": "Despite having a Google Play resident app, public support/warden/billing emails still rely on multiple Gmail addresses (annapurnahostels1@gmail.com, annapurna.warden@gmail.com, annapurnahostelkp3@gmail.com).",
+      "url": "https://annapurnahostels.com",
+      "confidence": "Medium-High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: fragmented internal communications across multiple gmail inboxes (warden, billing, general support) vs. in-app resident tickets",
+      "question": "During your day-to-day operations at Annapurna Hostels, how does your team currently handle fragmented internal communications across multiple gmail inboxes (warden, billing, general support) vs. in-app resident tickets?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-028-2",
+      "problem": "Reconciling sub-meter electricity readings, transport add-ons, and security deposit deductions per resident across academic cycles",
+      "process": "Utility Metering & Settlement Automation",
+      "evidence": "Despite having a Google Play resident app, public support/warden/billing emails still rely on multiple Gmail addresses (annapurnahostels1@gmail.com, annapurna.warden@gmail.com, annapurnahostelkp3@gmail.com).",
+      "url": "https://annapurnahostels.com",
+      "confidence": "Medium-High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: reconciling sub-meter electricity readings, transport add-ons, and security deposit deductions per resident across academic cycles",
+      "question": "During your day-to-day operations at Annapurna Hostels, how does your team currently handle reconciling sub-meter electricity readings, transport add-ons, and security deposit deductions per resident across academic cycles?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-028-3",
+      "problem": "Synchronizing live bed availability across walk-in inquiries, aggregator portals (StaySetu), and internal allotment systems",
+      "process": "Inventory & Channel Sync",
+      "evidence": "Despite having a Google Play resident app, public support/warden/billing emails still rely on multiple Gmail addresses (annapurnahostels1@gmail.com, annapurna.warden@gmail.com, annapurnahostelkp3@gmail.com).",
+      "url": "https://annapurnahostels.com",
+      "confidence": "Medium-High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: synchronizing live bed availability across walk-in inquiries, aggregator portals (staysetu), and internal allotment systems",
+      "question": "During your day-to-day operations at Annapurna Hostels, how does your team currently handle synchronizing live bed availability across walk-in inquiries, aggregator portals (staysetu), and internal allotment systems?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://annapurnahostels.com",
+    "https://play.google.com",
+    "https://tracxn.com",
+    "https://www.zaubacorp.com"
+  ]
+}

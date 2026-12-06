@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-012",
+  "business_name": "GNIOT (Greater Noida Institute of Technology)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 7, Knowledge Park II, Greater Noida, UP 201310",
+    "official_website": "https://www.gniotgroup.edu.in",
+    "official_email": "admission@gniot.net.in; gniot@gniot.net.in; campuserp@gniot.net.in",
+    "official_phone": "+91-120-2320210; +91-120-2328214; +91-8470022022; +91-8860606661; 1800-274-6969",
+    "decision_maker_name": "Dr. Dhiraj Gupta; Dr. Rajesh Kumar Gupta; Ramesh Bhardwaj",
+    "decision_maker_designation": "Director - Engineering Institute (Dr. Dhiraj Gupta); Chairman (Dr. Rajesh Kumar Gupta); Head ERP / Sr. Software Engineer (Ramesh Bhardwaj)",
+    "decision_maker_email": "director@gniot.net.in; campuserp@gniot.net.in",
+    "contact_source": "Official websites (gniotgroup.edu.in, gniot.net.in, gniotmbajournal.com)",
+    "contact_verification": "Verified via official GNIOT Group and Engineering Institute websites"
+  },
+  "operational_profile": {
+    "description": "Multi-institute higher education campus at Plot No. 7, Knowledge Park II offering AICTE-approved and AKTU-affiliated B.Tech (CSE, AI/ML, Data Science, Cyber Security, IT, ECE, Civil, Mechanical, Electrical), M.Tech, MCA, MBA, BBA, and BCA programs.",
+    "industry": "Higher Education (Engineering, Management & Computer Applications)",
+    "scale": "Large (Multi-institute group with >1,000+ annual sanctioned intake across B.Tech CSE/specializations, MCA, MBA, BBA, BCA)",
+    "technology_maturity": "Medium-High (Operates GNIOT Campus ERP web portal/gnioterp.com and Android mobile app for attendance, internal marks, timetables, and hostel/mess updates, backed by an internal ERP engineering team)",
+    "notes": "Maintains dual web domains (gniotgroup.edu.in and gniot.net.in) and an in-house Head of ERP (campuserp@gniot.net.in), indicating custom/semi-custom IT operations rather than purely outsourced SaaS."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 14,
+    "ev": 11,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (director@gniot.net.in; campuserp@gniot.net.in) + Phone (+91-120-2320210)",
+  "hypotheses": [
+    {
+      "id": "HYP-012-1",
+      "problem": "Data synchronization friction between in-house GNIOT Campus ERP across multiple sister institutes (Engineering, MBA, MCA, IPS) and mandatory AKTU university ERP submissions",
+      "process": "ERP Integration & Middleware",
+      "evidence": "Maintains dual web domains (gniotgroup.edu.in and gniot.net.in) and an in-house Head of ERP (campuserp@gniot.net.in), indicating custom/semi-custom IT operations rather than purely outsourced SaaS.",
+      "url": "https://www.gniotgroup.edu.in",
+      "confidence": "Medium-High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: data synchronization friction between in-house gniot campus erp across multiple sister institutes (engineering, mba, mca, ips) and mandatory aktu university erp submissions",
+      "question": "During your day-to-day operations at GNIOT (Greater Noida Institute of Technology), how does your team currently handle data synchronization friction between in-house gniot campus erp across multiple sister institutes (engineering, mba, mca, ips) and mandatory aktu university erp submissions?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-012-2",
+      "problem": "Cross-campus student hostel/mess fee reconciliation and parent communication delays across diverse UG/PG cohorts",
+      "process": "Academic & Hostel Operations",
+      "evidence": "Maintains dual web domains (gniotgroup.edu.in and gniot.net.in) and an in-house Head of ERP (campuserp@gniot.net.in), indicating custom/semi-custom IT operations rather than purely outsourced SaaS.",
+      "url": "https://www.gniotgroup.edu.in",
+      "confidence": "Medium-High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: cross-campus student hostel/mess fee reconciliation and parent communication delays across diverse ug/pg cohorts",
+      "question": "During your day-to-day operations at GNIOT (Greater Noida Institute of Technology), how does your team currently handle cross-campus student hostel/mess fee reconciliation and parent communication delays across diverse ug/pg cohorts?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-012-3",
+      "problem": "Decentralized tracking of student industry projects, FDP records, and lab equipment calibration across engineering departments",
+      "process": "Student Lifecycle Analytics",
+      "evidence": "Maintains dual web domains (gniotgroup.edu.in and gniot.net.in) and an in-house Head of ERP (campuserp@gniot.net.in), indicating custom/semi-custom IT operations rather than purely outsourced SaaS.",
+      "url": "https://www.gniotgroup.edu.in",
+      "confidence": "Medium-High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: decentralized tracking of student industry projects, fdp records, and lab equipment calibration across engineering departments",
+      "question": "During your day-to-day operations at GNIOT (Greater Noida Institute of Technology), how does your team currently handle decentralized tracking of student industry projects, fdp records, and lab equipment calibration across engineering departments?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.gniotgroup.edu.in",
+    "https://www.gniot.net.in"
+  ]
+}

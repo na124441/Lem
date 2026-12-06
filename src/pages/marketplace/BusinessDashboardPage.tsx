@@ -1,16 +1,33 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Building2, CheckCircle2, Clock, Plus, Search } from 'lucide-react';
+import {
+  Building2,
+  CheckCircle2,
+  ClipboardList,
+  Clock,
+  Plus,
+  Search,
+  Send,
+} from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import {
-  createMarketplaceBusiness,
   fetchBusinessApplications,
   fetchMyProjects,
   requestBusinessClaim,
   searchClaimableBusinesses,
 } from '@/services/marketplaceService';
+import {
+  fetchMyProblemSubmissions,
+  registerPitcherOrganization,
+} from '@/services/ecosystemService';
 import { INDUSTRIES, KP2_LOCALITIES, BUSINESS_SIZES } from '@/types/lem';
-import type { GigApplication, Project } from '@/types/marketplace';
+import {
+  PITCHER_ACCOUNT_TYPES,
+  type GigApplication,
+  type PitcherAccountType,
+  type ProblemSubmission,
+  type Project,
+} from '@/types/marketplace';
 import {
   Badge,
   Button,
@@ -23,12 +40,12 @@ import {
 
 export function BusinessDashboardPage() {
   const navigate = useNavigate();
-  const { authUser, profile, memberships, refreshProfile } = useAuth();
+  const { authUser, profile, pitcherProfile, memberships, refreshProfile } = useAuth();
 
   const [apps, setApps] = useState<GigApplication[]>([]);
   const [projects, setProjects] = useState<Project[]>([]);
+  const [submissions, setSubmissions] = useState<ProblemSubmission[]>([]);
 
-  // Claim / Onboarding state
   const [claimQuery, setClaimQuery] = useState('');
   const [claimResults, setClaimResults] = useState<
     {
@@ -43,7 +60,9 @@ export function BusinessDashboardPage() {
   const [claimNotes, setClaimNotes] = useState('');
   const [showCreateForm, setShowCreateForm] = useState(false);
 
+  const [accountType, setAccountType] = useState<PitcherAccountType>('Business');
   const [bizName, setBizName] = useState('');
+  const [designation, setDesignation] = useState('');
   const [industry, setIndustry] = useState<string>(INDUSTRIES[0]);
   const [bizSize, setBizSize] = useState<(typeof BUSINESS_SIZES)[number]>('Small');
   const [address, setAddress] = useState('');
@@ -59,15 +78,22 @@ export function BusinessDashboardPage() {
     .map((m) => m.business_id);
 
   useEffect(() => {
-    if (verifiedBizIds.length === 0) return;
+    if (!profile) return;
+    let active = true;
     void Promise.all([
-      fetchBusinessApplications(verifiedBizIds),
+      verifiedBizIds.length > 0 ? fetchBusinessApplications(verifiedBizIds) : Promise.resolve([]),
       fetchMyProjects(),
-    ]).then(([a, p]) => {
+      fetchMyProblemSubmissions(profile.id),
+    ]).then(([a, p, subRes]) => {
+      if (!active) return;
       setApps(a);
       setProjects(p);
+      setSubmissions(subRes.submissions);
     });
-  }, [memberships]);
+    return () => {
+      active = false;
+    };
+  }, [profile, verifiedBizIds.join(',')]);
 
   const handleSearchClaim = async () => {
     const res = await searchClaimableBusinesses(claimQuery);
@@ -81,7 +107,7 @@ export function BusinessDashboardPage() {
       await requestBusinessClaim(
         profile.id,
         businessId,
-        claimNotes || 'Requested ownership verification via Business Portal'
+        claimNotes || 'Requested ownership verification via Problem Pitcher Portal'
       );
       await refreshProfile();
       setClaimResults([]);
@@ -96,8 +122,10 @@ export function BusinessDashboardPage() {
     if (!profile) return;
     setBusy(true);
     try {
-      await createMarketplaceBusiness(profile.id, {
-        business_name: bizName,
+      await registerPitcherOrganization({
+        account_type: accountType,
+        organization_name: bizName,
+        designation,
         industry,
         business_size: bizSize,
         address,
@@ -117,7 +145,7 @@ export function BusinessDashboardPage() {
   if (!authUser) {
     return (
       <Card className="py-12 text-center">
-        <p className="text-sm">Sign in to view the Business Dashboard.</p>
+        <p className="text-sm">Sign in to view the Problem Pitcher Dashboard.</p>
         <Button className="mt-3" variant="accent" onClick={() => navigate('/login')}>
           Sign In
         </Button>
@@ -125,34 +153,86 @@ export function BusinessDashboardPage() {
     );
   }
 
+  const awaitingActionCount = submissions.filter(
+    (s) => s.status === 'Clarification Required' || s.status === 'Awaiting Approval' || s.status === 'Gig Draft'
+  ).length;
+
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 pb-10">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-xl font-bold">Business Dashboard</h1>
+          <div className="flex flex-wrap items-center gap-2">
+            <h1 className="text-xl font-bold">Problem Pitcher Dashboard</h1>
+            {pitcherProfile && (
+              <Badge variant="mint">{pitcherProfile.account_type}</Badge>
+            )}
+          </div>
           <p className="text-xs text-zinc-500 dark:text-[#9ca396]">
-            Manage technical requirements, review proposals, and track engineering
-            delivery.
+            {pitcherProfile?.organization_name
+              ? `${pitcherProfile.organization_name} · ${pitcherProfile.designation ?? 'Member'}`
+              : 'Submit operational challenges, review PIE gig specifications, and hire qualified solvers.'}
           </p>
         </div>
 
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
+          <Button
+            size="sm"
+            variant="accent"
+            onClick={() => navigate('/business/submit-problem')}
+          >
+            <Send className="h-3.5 w-3.5" />
+            Submit Problem
+          </Button>
+          <Button
+            size="sm"
+            variant="mint"
+            onClick={() => navigate('/business/problems')}
+          >
+            <ClipboardList className="h-3.5 w-3.5" />
+            My Problems ({submissions.length})
+          </Button>
           <Button
             size="sm"
             variant="secondary"
             onClick={() => navigate('/business/gigs')}
           >
-            My Gigs & Applications
+            Proposals ({apps.length})
           </Button>
           <Button
             size="sm"
-            variant="accent"
+            variant="secondary"
             onClick={() => setShowCreateForm((s) => !s)}
           >
-            <Plus className="h-4 w-4" />
-            Register Business
+            <Plus className="h-3.5 w-3.5" />
+            Organization Profile
           </Button>
         </div>
+      </div>
+
+      {/* KPIs */}
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <Card tone="white" onClick={() => navigate('/business/problems')}>
+          <div className="text-xs font-bold text-zinc-600">Submitted Problems</div>
+          <div className="mt-2 text-2xl font-bold tabular-nums text-[#111310]">
+            {submissions.length}
+          </div>
+        </Card>
+        <Card tone="mint" onClick={() => navigate('/business/problems')}>
+          <div className="text-xs font-bold text-[#111310]/80">Needs Your Input</div>
+          <div className="mt-2 text-2xl font-bold tabular-nums text-[#111310]">
+            {awaitingActionCount}
+          </div>
+        </Card>
+        <Card onClick={() => navigate('/business/gigs')}>
+          <div className="text-xs font-bold text-zinc-500">Solver Proposals</div>
+          <div className="mt-2 text-2xl font-bold tabular-nums">{apps.length}</div>
+        </Card>
+        <Card tone="lime" onClick={() => navigate('/projects')}>
+          <div className="text-xs font-bold text-[#111310]/80">Active Contracts</div>
+          <div className="mt-2 text-2xl font-bold tabular-nums text-[#111310]">
+            {projects.filter((p) => p.project_status !== 'Completed').length}
+          </div>
+        </Card>
       </div>
 
       {/* Verification / Membership Status */}
@@ -163,7 +243,7 @@ export function BusinessDashboardPage() {
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2 text-sm font-bold">
                   <Building2 className="h-4 w-4" />
-                  Membership ({m.membership_role})
+                  Organization Membership ({m.membership_role})
                 </div>
                 <Badge
                   variant={
@@ -184,42 +264,11 @@ export function BusinessDashboardPage() {
               </div>
               {m.verification_status === 'Pending Verification' && (
                 <p className="mt-1.5 text-xs text-zinc-500 dark:text-[#9ca396]">
-                  An administrator will verify your business ownership before full access is
-                  enabled.
+                  An administrator will verify your organization ownership before granting access to surveyed BTNA records.
                 </p>
               )}
             </Card>
           ))}
-        </div>
-      )}
-
-      {/* KPIs for Verified Business */}
-      {verifiedBizIds.length > 0 && (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <Card tone="white">
-            <div className="text-xs font-bold text-zinc-600">Applications Received</div>
-            <div className="mt-2 text-2xl font-bold tabular-nums text-[#111310]">
-              {apps.length}
-            </div>
-          </Card>
-          <Card tone="mint">
-            <div className="text-xs font-bold text-[#111310]/80">Shortlisted</div>
-            <div className="mt-2 text-2xl font-bold tabular-nums text-[#111310]">
-              {apps.filter((a) => a.status === 'Shortlisted').length}
-            </div>
-          </Card>
-          <Card>
-            <div className="text-xs font-bold text-zinc-500">Active Projects</div>
-            <div className="mt-2 text-2xl font-bold tabular-nums">
-              {projects.filter((p) => p.project_status !== 'Completed').length}
-            </div>
-          </Card>
-          <Card tone="lime">
-            <div className="text-xs font-bold text-[#111310]/80">Completed</div>
-            <div className="mt-2 text-2xl font-bold tabular-nums text-[#111310]">
-              {projects.filter((p) => p.project_status === 'Completed').length}
-            </div>
-          </Card>
         </div>
       )}
 
@@ -232,7 +281,7 @@ export function BusinessDashboardPage() {
             </h2>
             <p className="text-xs text-zinc-500 dark:text-[#9ca396]">
               Search by business name to request ownership verification for an existing
-              surveyed record, or register a new business above.
+              surveyed record, or submit a brand-new problem directly above.
             </p>
           </div>
 
@@ -287,20 +336,38 @@ export function BusinessDashboardPage() {
         </Card>
       )}
 
-      {/* New Business Registration Form */}
+      {/* New Pitcher Organization Form */}
       {showCreateForm && (
         <Card>
           <form onSubmit={handleCreateBusiness} className="space-y-4">
-            <h2 className="text-base font-bold">Create Business Profile</h2>
+            <h2 className="text-base font-bold">Register Pitcher Organization</h2>
+            <div>
+              <FieldLabel required>Account Type</FieldLabel>
+              <ToggleGroup
+                options={PITCHER_ACCOUNT_TYPES}
+                value={accountType}
+                onChange={setAccountType}
+                columns={3}
+              />
+            </div>
             <div className="grid gap-3 sm:grid-cols-2">
-              <div className="sm:col-span-2">
-                <FieldLabel required>Business Name</FieldLabel>
+              <div>
+                <FieldLabel required>Organization / Unit Name</FieldLabel>
                 <input
                   type="text"
                   required
                   className={inputBaseClass}
                   value={bizName}
                   onChange={(e) => setBizName(e.target.value)}
+                />
+              </div>
+              <div>
+                <FieldLabel>Your Designation</FieldLabel>
+                <input
+                  type="text"
+                  className={inputBaseClass}
+                  value={designation}
+                  onChange={(e) => setDesignation(e.target.value)}
                 />
               </div>
               <div>
@@ -342,7 +409,7 @@ export function BusinessDashboardPage() {
                 />
               </div>
               <div>
-                <FieldLabel required>Public Contact Number</FieldLabel>
+                <FieldLabel required>Contact Number</FieldLabel>
                 <input
                   type="tel"
                   required
@@ -362,7 +429,7 @@ export function BusinessDashboardPage() {
                 />
               </div>
               <div className="sm:col-span-2">
-                <FieldLabel>Business Size</FieldLabel>
+                <FieldLabel>Organization Size</FieldLabel>
                 <ToggleGroup
                   options={BUSINESS_SIZES}
                   value={bizSize}
@@ -380,7 +447,7 @@ export function BusinessDashboardPage() {
                 />
               </div>
               <div className="sm:col-span-2">
-                <FieldLabel>Public Business Description</FieldLabel>
+                <FieldLabel>Public Description</FieldLabel>
                 <textarea
                   rows={2}
                   className={textareaBaseClass}
@@ -390,7 +457,7 @@ export function BusinessDashboardPage() {
               </div>
             </div>
             <Button type="submit" variant="accent" disabled={busy}>
-              {busy ? 'Creating...' : 'Save Business Profile'}
+              {busy ? 'Creating...' : 'Save Organization Profile'}
             </Button>
           </form>
         </Card>

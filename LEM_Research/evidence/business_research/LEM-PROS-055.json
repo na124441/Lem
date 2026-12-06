@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-055",
+  "business_name": "BabyBloom Hospital (KP5)",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 207, Knowledge Park V, Greater Noida West, UP",
+    "official_website": "https://babybloomhospital.com/",
+    "official_email": "babybloomhospital@gmail.com",
+    "official_phone": "+91 90454 98589; 0120-6545100",
+    "decision_maker_name": "Dr. Namit Singh Tomar (Managing Director); Dr. Naveen Chauhan (Group Director); Sh. Suresh Chand Chauhan (Founder & Chairman); Sh. Lakshman Singh Tomar (Vice Chairman & Finance Head)",
+    "decision_maker_designation": "Managing Director / Group Director / Founder & Chairman / Vice Chairman & Finance Head",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official hospital website (babybloomhospital.com), MediBuddy, HealthFinder",
+    "contact_verification": "Official domain (babybloomhospital.com), email (babybloomhospital@gmail.com), phones (+91 9045498589, 0120-6545100), address (Plot No. 207, Knowledge Park V, Bisrakh Jalalpur, Greater Noida West, 201307), and leadership team verified directly on babybloomhospital.com."
+  },
+  "operational_profile": {
+    "description": "Multispecialty mother, child, and surgical hospital at Plot No. 207, Greater Noida West Road, Chauganpur, Knowledge Park V, Greater Noida West (201307). Provides paediatrics/neonatology, gynaecology & pregnancy care, orthopaedics & spine surgery, laparoscopic & general surgery, and general medicine.",
+    "industry": "Clinics & Healthcare Providers (Pediatric, Maternity & Multispecialty Hospital)",
+    "scale": "Medium (Full multispecialty hospital with named board & specialist doctors)",
+    "technology_maturity": "Medium (Dedicated website babybloomhospital.com, MediBuddy/HealthFinder integrations, Gmail contact address)",
+    "notes": "Strong high-intent LEM prospect: independent medium-scale hospital in rapidly growing Greater Noida West (KP5) with transparent leadership (Dr. Namit Singh Tomar, MD with MBA/PGDPHM) and multi-department OPD/IPD operations."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 17,
+    "imp": 16,
+    "acc": 13,
+    "ev": 13,
+    "loc": 5,
+    "total": 84,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (babybloomhospital@gmail.com) + Phone (+91 90454 98589)",
+  "hypotheses": [
+    {
+      "id": "HYP-055-1",
+      "problem": "Pediatric immunization schedule reminders, prenatal follow-up tracking, and OPD queue delays managed manually via phone/WhatsApp.",
+      "process": "Patient OPD Queue & Vaccination Follow-up Automation",
+      "evidence": "Strong high-intent LEM prospect: independent medium-scale hospital in rapidly growing Greater Noida West (KP5) with transparent leadership (Dr. Namit Singh Tomar, MD with MBA/PGDPHM) and multi-department OPD/IPD operations.",
+      "url": "https://babybloomhospital.com/",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: pediatric immunization schedule reminders, prenatal follow-up tracking, and opd queue delays managed manually via phone/whatsapp.",
+      "question": "During your day-to-day operations at BabyBloom Hospital (KP5), how does your team currently handle pediatric immunization schedule reminders, prenatal follow-up tracking, and opd queue delays managed manually via phone/whatsapp?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-055-2",
+      "problem": "IPD maternity/surgical package billing, TPA/insurance pre-authorization tracking (e.g., MediBuddy panels), and pharmacy-lab reconciliation.",
+      "process": "Hospital HMS, IPD Billing & TPA Claims Workflow",
+      "evidence": "Strong high-intent LEM prospect: independent medium-scale hospital in rapidly growing Greater Noida West (KP5) with transparent leadership (Dr. Namit Singh Tomar, MD with MBA/PGDPHM) and multi-department OPD/IPD operations.",
+      "url": "https://babybloomhospital.com/",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: ipd maternity/surgical package billing, tpa/insurance pre-authorization tracking (e.g., medibuddy panels), and pharmacy-lab reconciliation.",
+      "question": "During your day-to-day operations at BabyBloom Hospital (KP5), how does your team currently handle ipd maternity/surgical package billing, tpa/insurance pre-authorization tracking (e.g., medibuddy panels), and pharmacy-lab reconciliation?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-055-3",
+      "problem": "Fragmented specialist doctor roster scheduling and diagnostic report delivery to patients.",
+      "process": "WhatsApp Appointment & Lab Report Delivery Portal",
+      "evidence": "Strong high-intent LEM prospect: independent medium-scale hospital in rapidly growing Greater Noida West (KP5) with transparent leadership (Dr. Namit Singh Tomar, MD with MBA/PGDPHM) and multi-department OPD/IPD operations.",
+      "url": "https://babybloomhospital.com/",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: fragmented specialist doctor roster scheduling and diagnostic report delivery to patients.",
+      "question": "During your day-to-day operations at BabyBloom Hospital (KP5), how does your team currently handle fragmented specialist doctor roster scheduling and diagnostic report delivery to patients?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://babybloomhospital.com/",
+    "https://www.medibuddy.in",
+    "https://www.healthfinder.in"
+  ]
+}

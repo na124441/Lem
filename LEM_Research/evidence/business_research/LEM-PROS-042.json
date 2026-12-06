@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-042",
+  "business_name": "Saffron Restaurant (KP3)",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Near IIMT College, Knowledge Park III, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Aggregator listings (Swiggy, Justdial, MyBestVenue)",
+    "contact_verification": "Ambiguous entity match: no standalone official website/email verified specifically for a KP3 'Saffron Restaurant' near IIMT College. Two nearby entities exist: 'The Cafe Saffron' (Plot 39A, Knowledge Park II, student fast-food cafe on Swiggy/Justdial) and 'Saffron The Restaurant' (Shri Amrit Plaza, Jagat Farm, Gamma 1; +91 95402 67171)."
+  },
+  "operational_profile": {
+    "description": "Local casual restaurant/cafe serving students and nearby residents around the Knowledge Park / IIMT / Jagat Farm belt. Note: CSV places 'Saffron Restaurant (KP3)' near IIMT College in KP3, while active listings point to 'The Cafe Saffron' (KP2, Plot 39A, fast food/pizza/Chinese snacks, ~INR 300-400 for two) and 'Saffron The Restaurant' (Gamma 1 casual dining & small banquet).",
+    "industry": "Restaurants & Food Services",
+    "scale": "Small (Single-outlet local restaurant/cafe)",
+    "technology_maturity": "Low-Medium (No standalone website; relies on Swiggy, Justdial, EazyDiner, and venue directories)",
+    "notes": "Requires field verification in KP3 near IIMT College to confirm whether the KP3 entity is still active, rebranded, or mapped to The Cafe Saffron (KP2) / Saffron The Restaurant (Gamma 1)."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 13,
+    "imp": 13,
+    "acc": 3,
+    "ev": 13,
+    "loc": 5,
+    "total": 63,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "RESEARCH_COMPLETED",
+  "recommended_outreach_channel": "Manual Field Visit / Directory Verification Needed (No Verified Email or Phone)",
+  "hypotheses": [
+    {
+      "id": "HYP-042-1",
+      "problem": "Lack of direct digital ordering channel forces heavy reliance on Swiggy/Zomato commissions on low-ticket student orders.",
+      "process": "Direct Ordering & WhatsApp Commerce",
+      "evidence": "Requires field verification in KP3 near IIMT College to confirm whether the KP3 entity is still active, rebranded, or mapped to The Cafe Saffron (KP2) / Saffron The Restaurant (Gamma 1).",
+      "url": "https://www.swiggy.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: lack of direct digital ordering channel forces heavy reliance on swiggy/zomato commissions on low-ticket student orders.",
+      "question": "During your day-to-day operations at Saffron Restaurant (KP3), how does your team currently handle lack of direct digital ordering channel forces heavy reliance on swiggy/zomato commissions on low-ticket student orders?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-042-2",
+      "problem": "Fragmented customer discovery across mismatched directory addresses (KP3 vs KP2 vs Gamma 1) leading to lost walk-ins and delivery confusion.",
+      "process": "Local SEO & Directory Presence Management",
+      "evidence": "Requires field verification in KP3 near IIMT College to confirm whether the KP3 entity is still active, rebranded, or mapped to The Cafe Saffron (KP2) / Saffron The Restaurant (Gamma 1).",
+      "url": "https://www.swiggy.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented customer discovery across mismatched directory addresses (kp3 vs kp2 vs gamma 1) leading to lost walk-ins and delivery confusion.",
+      "question": "During your day-to-day operations at Saffron Restaurant (KP3), how does your team currently handle fragmented customer discovery across mismatched directory addresses (kp3 vs kp2 vs gamma 1) leading to lost walk-ins and delivery confusion?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-042-3",
+      "problem": "Manual tracking of daily raw-material inventory and small-party catering bookings without integrated POS analytics.",
+      "process": "Lightweight POS & Inventory Tracking",
+      "evidence": "Requires field verification in KP3 near IIMT College to confirm whether the KP3 entity is still active, rebranded, or mapped to The Cafe Saffron (KP2) / Saffron The Restaurant (Gamma 1).",
+      "url": "https://www.swiggy.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual tracking of daily raw-material inventory and small-party catering bookings without integrated pos analytics.",
+      "question": "During your day-to-day operations at Saffron Restaurant (KP3), how does your team currently handle manual tracking of daily raw-material inventory and small-party catering bookings without integrated pos analytics?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://www.swiggy.com",
+    "https://www.justdial.com",
+    "https://www.eazydiner.com",
+    "https://www.mybestvenue.com"
+  ]
+}

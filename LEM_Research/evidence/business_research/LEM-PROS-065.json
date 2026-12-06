@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-065",
+  "business_name": "Classic Restaurant (Gamma 2)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Sector Gamma 2, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "justdial.com; swiggy.com; district.in; magicpin.in",
+    "contact_verification": "Partially Verified (address HK-2 Main Road, Rampur Jagir, near Old Greater Noida Authority, Sector Gamma 2 verified; direct phone, email, and owner name not publicly exposed)"
+  },
+  "operational_profile": {
+    "description": "Casual dining and delivery restaurant (also listed as Classic Family Restaurant) at HK-2, Main Road, Rampur Jagir, Sector Gamma 2, Greater Noida, serving North Indian, Mughlai, Chinese, Punjabi, and fast food.",
+    "industry": "Restaurants & Food Services",
+    "scale": "Small",
+    "technology_maturity": "Low-Medium",
+    "notes": "Operates almost exclusively through food delivery aggregators (Swiggy, Zomato/District, Magicpin) and local directory listings (Justdial) with no standalone website or published direct contact email/phone."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 13,
+    "imp": 13,
+    "acc": 3,
+    "ev": 14,
+    "loc": 5,
+    "total": 64,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "RESEARCH_COMPLETED",
+  "recommended_outreach_channel": "Manual Field Visit / Directory Verification Needed (No Verified Email or Phone)",
+  "hypotheses": [
+    {
+      "id": "HYP-065-1",
+      "problem": "Manual order consolidation and commission/payout reconciliation across Swiggy, Zomato, Magicpin, and dine-in POS.",
+      "process": "POS & Aggregator Order Integration",
+      "evidence": "Operates almost exclusively through food delivery aggregators (Swiggy, Zomato/District, Magicpin) and local directory listings (Justdial) with no standalone website or published direct contact email/phone.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual order consolidation and commission/payout reconciliation across swiggy, zomato, magicpin, and dine-in pos.",
+      "question": "During your day-to-day operations at Classic Restaurant (Gamma 2), how does your team currently handle manual order consolidation and commission/payout reconciliation across swiggy, zomato, magicpin, and dine-in pos?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-065-2",
+      "problem": "Kitchen ticket delays and menu/item availability sync issues across multiple aggregator platforms during peak hours.",
+      "process": "Commission/Payout Reconciliation",
+      "evidence": "Operates almost exclusively through food delivery aggregators (Swiggy, Zomato/District, Magicpin) and local directory listings (Justdial) with no standalone website or published direct contact email/phone.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: kitchen ticket delays and menu/item availability sync issues across multiple aggregator platforms during peak hours.",
+      "question": "During your day-to-day operations at Classic Restaurant (Gamma 2), how does your team currently handle kitchen ticket delays and menu/item availability sync issues across multiple aggregator platforms during peak hours?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-065-3",
+      "problem": "High aggregator commission dependency due to lack of a direct QR/WhatsApp ordering channel for local Gamma 2 repeat customers.",
+      "process": "Direct WhatsApp/QR Ordering System",
+      "evidence": "Operates almost exclusively through food delivery aggregators (Swiggy, Zomato/District, Magicpin) and local directory listings (Justdial) with no standalone website or published direct contact email/phone.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: high aggregator commission dependency due to lack of a direct qr/whatsapp ordering channel for local gamma 2 repeat customers.",
+      "question": "During your day-to-day operations at Classic Restaurant (Gamma 2), how does your team currently handle high aggregator commission dependency due to lack of a direct qr/whatsapp ordering channel for local gamma 2 repeat customers?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://www.justdial.com",
+    "https://www.swiggy.com",
+    "https://www.district.in",
+    "https://magicpin.in"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "business_id": "LEM-PROS-059",
+  "business_name": "Dr Lal PathLabs (Omega II)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CORPORATE_CHAIN",
+    "note": "Dr Lal PathLabs PSC franchise; centralized national LIMS"
+  },
+  "verified_facts": {
+    "address": "Shop No. 3, Ground Floor, SDS NRI Residency, Omega 2, Near Pari Chowk Mall, Greater Noida, UP 201310",
+    "official_website": "https://www.lalpathlabs.com",
+    "official_email": "Customer.Care@lalpathlabs.com",
+    "official_phone": "+91-8037160185; 011-4988-5050",
+    "decision_maker_name": "(Hony) Brig. Dr. Arvind Lal; Om Prakash Manchanda; Shankha Banerjee",
+    "decision_maker_designation": "Executive Chairman; Managing Director; CEO (Dr Lal PathLabs Ltd. corporate); Local Franchise Owner: Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "lalpathlabs.com; nseindia.com; bseindia.com",
+    "contact_verification": "Verified (official Omega II PSC listing, phone, corporate email, and corporate leadership verified; local franchisee identity not publicly disclosed)"
+  },
+  "operational_profile": {
+    "description": "Franchised Patient Service Centre (PSC) of national diagnostics chain Dr Lal PathLabs Ltd., located at Shop No. 3, Ground Floor, SDS NRI Residency, Omega 2, Near Pari Chowk Mall, Greater Noida.",
+    "industry": "Clinics & Healthcare Providers / Diagnostic Franchise",
+    "scale": "Small local franchise outlet backed by Large listed national enterprise",
+    "technology_maturity": "High",
+    "notes": "Core LIMS, online booking, and report delivery are centrally standardized via lalpathlabs.com. Local franchise-level operational friction centers around neighborhood home-collection coordination, residential society tie-ups, and local walk-in wait-time management."
+  },
+  "scoring_100pt": {
+    "eng": 12,
+    "comp": 18,
+    "imp": 8,
+    "acc": 6,
+    "ev": 5,
+    "loc": 2,
+    "total": 51,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-059-1",
+      "problem": "Local last-mile home-collection slot coordination and phlebotomist routing around Omega II / Pari Chowk residential societies.",
+      "process": "Last-Mile Phlebotomy Scheduling",
+      "evidence": "Core LIMS, online booking, and report delivery are centrally standardized via lalpathlabs.com. Local franchise-level operational friction centers around neighborhood home-collection coordination, residential society tie-ups, and local walk-in wait-time management.",
+      "url": "https://www.lalpathlabs.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: local last-mile home-collection slot coordination and phlebotomist routing around omega ii / pari chowk residential societies.",
+      "question": "During your day-to-day operations at Dr Lal PathLabs (Omega II), how does your team currently handle local last-mile home-collection slot coordination and phlebotomist routing around omega ii / pari chowk residential societies?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-059-2",
+      "problem": "Local franchise partner P&L, corporate test-package reconciliation, and walk-in patient queue visibility outside central ERP.",
+      "process": "Franchise Commission & Settlement Reconciliation",
+      "evidence": "Core LIMS, online booking, and report delivery are centrally standardized via lalpathlabs.com. Local franchise-level operational friction centers around neighborhood home-collection coordination, residential society tie-ups, and local walk-in wait-time management.",
+      "url": "https://www.lalpathlabs.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: local franchise partner p&l, corporate test-package reconciliation, and walk-in patient queue visibility outside central erp.",
+      "question": "During your day-to-day operations at Dr Lal PathLabs (Omega II), how does your team currently handle local franchise partner p&l, corporate test-package reconciliation, and walk-in patient queue visibility outside central erp?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-059-3",
+      "problem": "Limited autonomous digital marketing or local WhatsApp retention workflows independent of corporate channels.",
+      "process": "Local Patient Retention Tools",
+      "evidence": "Core LIMS, online booking, and report delivery are centrally standardized via lalpathlabs.com. Local franchise-level operational friction centers around neighborhood home-collection coordination, residential society tie-ups, and local walk-in wait-time management.",
+      "url": "https://www.lalpathlabs.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: limited autonomous digital marketing or local whatsapp retention workflows independent of corporate channels.",
+      "question": "During your day-to-day operations at Dr Lal PathLabs (Omega II), how does your team currently handle limited autonomous digital marketing or local whatsapp retention workflows independent of corporate channels?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.lalpathlabs.com",
+    "https://www.nseindia.com",
+    "https://www.bseindia.com"
+  ]
+}

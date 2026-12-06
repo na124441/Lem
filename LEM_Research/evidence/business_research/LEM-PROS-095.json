@@ -1,0 +1,72 @@
+{
+  "business_id": "LEM-PROS-095",
+  "business_name": "Precision Electronics Limited (PEL)",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "ENTERPRISE_LOW_FIT",
+    "note": "Precision Electronics Ltd listed defense/telecom OEM"
+  },
+  "verified_facts": {
+    "address": "D-10, Sector-3, Noida, UP 201301",
+    "official_website": "https://www.pel-india.in",
+    "official_email": "contacts@pel-india.in, cs@pel-india.in",
+    "official_phone": "+91-120-2551556, +91-120-2551557, +91-120-2555176, +91-120-2555177",
+    "decision_maker_name": "Nikhil Kanodia",
+    "decision_maker_designation": "Managing Director (Chairman: Ashok Kumar Kanodia)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "pel-india.in, zaubacorp.com, business-standard.com, choiceindia.com",
+    "contact_verification": "Verified via official website (pel-india.in) and BSE/corporate regulatory disclosures"
+  },
+  "operational_profile": {
+    "description": "Established in 1979 and headquartered at D-10, Sector 3, Noida, Precision Electronics Limited (PEL) is a publicly listed Make-in-India defense, aerospace, and telecom equipment OEM and build-to-print manufacturer. With ₹78+ Cr annual revenue and 90-150+ employees (~50% engineers), PEL designs and builds telescopic tactical masts/pedestals, secure ICT/EW communication networks, small-arms precision machined parts, power electronics, and provides turnkey ESS/environmental testing and lifecycle AMC services.",
+    "industry": "Defense, Aerospace & Telecom Electronics Manufacturing",
+    "scale": "Large",
+    "technology_maturity": "High",
+    "notes": "Listed defense/telecom OEM operating CNC machining, electronic box-build assembly, environmental testing labs, and expanding heavy machining capacity in NCR (Ballabhgarh/Faridabad) alongside Noida Sector 3 HQ."
+  },
+  "scoring_100pt": {
+    "eng": 15,
+    "comp": 19,
+    "imp": 10,
+    "acc": 6,
+    "ev": 5,
+    "loc": 2,
+    "total": 57,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-095-1",
+      "problem": "Multi-site (Noida + Faridabad/Ballabhgarh) BOM traceability, serial-number genealogy, and defense/MHA tender milestone compliance",
+      "process": "Defense/Discrete Manufacturing Traceability",
+      "evidence": "Listed defense/telecom OEM operating CNC machining, electronic box-build assembly, environmental testing labs, and expanding heavy machining capacity in NCR (Ballabhgarh/Faridabad) alongside Noida Sector 3 HQ.",
+      "url": "https://www.pel-india.in",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: multi-site (noida + faridabad/ballabhgarh) bom traceability, serial-number genealogy, and defense/mha tender milestone compliance",
+      "question": "During your day-to-day operations at Precision Electronics Limited (PEL), how does your team currently handle multi-site (noida + faridabad/ballabhgarh) bom traceability, serial-number genealogy, and defense/mha tender milestone compliance?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-095-2",
+      "problem": "Field-deployed tactical mast/ICT system AMC ticketing, warranty spares forecasting, and ESS lab test-log management",
+      "process": "Field AMC & Spares Telemetry",
+      "evidence": "Listed defense/telecom OEM operating CNC machining, electronic box-build assembly, environmental testing labs, and expanding heavy machining capacity in NCR (Ballabhgarh/Faridabad) alongside Noida Sector 3 HQ.",
+      "url": "https://www.pel-india.in",
+      "confidence": "Medium",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: field-deployed tactical mast/ict system amc ticketing, warranty spares forecasting, and ess lab test-log management",
+      "question": "During your day-to-day operations at Precision Electronics Limited (PEL), how does your team currently handle field-deployed tactical mast/ict system amc ticketing, warranty spares forecasting, and ess lab test-log management?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.pel-india.in",
+    "https://www.zaubacorp.com",
+    "https://www.screener.in",
+    "https://trendlyne.com"
+  ]
+}

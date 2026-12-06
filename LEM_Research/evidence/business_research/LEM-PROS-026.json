@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-026",
+  "business_name": "Clanbridge Living",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "001, A/4, Knowledge Park III, Greater Noida, UP 201310",
+    "official_website": "https://www.clanbridge.com/",
+    "official_email": "sales@clanbridge.com",
+    "official_phone": "+91 99533 98502",
+    "decision_maker_name": "Amitesh Kumar (Founder & CEO); Sanjay Jain & Raj Kumar Jain (Directors); Saksham Jain (CMO)",
+    "decision_maker_designation": "Founder & CEO / Directors",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (clanbridge.com) & ZaubaCorp MCA corporate filing",
+    "contact_verification": "Verified on official website & business.csv"
+  },
+  "operational_profile": {
+    "description": "Clanbridge Living Private Limited (incorporated May 2019) operates managed luxury female student hostels and co-living spaces in Greater Noida, serving students from nearby universities including Sharda, GL Bajaj, IILM, and Galgotias. Amenities include furnished split-bed rooms, 4 meals daily, 24x7 cafe, gym, salon, laundry, and 3-tier security.",
+    "industry": "Hostels & PG Operators / Managed Student Housing",
+    "scale": "Medium (Private Limited company with multi-amenity managed student residence)",
+    "technology_maturity": "Medium-High (Official web portal, biometric/smart access, CCTV, app-based living system for service requests, passes, and utility tracking)",
+    "notes": "While business.csv lists 001, A/4, Knowledge Park III, clanbridge.com lists its corporate/property hub at 1A/4 near Ishan Ayurved Medical College, Knowledge Park I, and registered office at Plot 18 & 19, Ecotech Extension-I, Greater Noida."
+  },
+  "scoring_100pt": {
+    "eng": 21,
+    "comp": 16,
+    "imp": 16,
+    "acc": 13,
+    "ev": 11,
+    "loc": 5,
+    "total": 82,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (sales@clanbridge.com) + Phone (+91 99533 98502)",
+  "hypotheses": [
+    {
+      "id": "HYP-026-1",
+      "problem": "Reconciling multi-component billing across monthly rent, sub-meter AC/electricity usage, tuck shop/24x7 cafe tabs, and laundry add-ons",
+      "process": "Billing & Utility Metering Automation",
+      "evidence": "While business.csv lists 001, A/4, Knowledge Park III, clanbridge.com lists its corporate/property hub at 1A/4 near Ishan Ayurved Medical College, Knowledge Park I, and registered office at Plot 18 & 19, Ecotech Extension-I, Greater Noida.",
+      "url": "https://www.clanbridge.com/",
+      "confidence": "Medium-High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: reconciling multi-component billing across monthly rent, sub-meter ac/electricity usage, tuck shop/24x7 cafe tabs, and laundry add-ons",
+      "question": "During your day-to-day operations at Clanbridge Living, how does your team currently handle reconciling multi-component billing across monthly rent, sub-meter ac/electricity usage, tuck shop/24x7 cafe tabs, and laundry add-ons?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-026-2",
+      "problem": "Managing high-volume parent-student gate pass approvals, visitor logs, and biometric attendance alerts in real time",
+      "process": "Resident Operations & Gate-Pass Workflow",
+      "evidence": "While business.csv lists 001, A/4, Knowledge Park III, clanbridge.com lists its corporate/property hub at 1A/4 near Ishan Ayurved Medical College, Knowledge Park I, and registered office at Plot 18 & 19, Ecotech Extension-I, Greater Noida.",
+      "url": "https://www.clanbridge.com/",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: managing high-volume parent-student gate pass approvals, visitor logs, and biometric attendance alerts in real time",
+      "question": "During your day-to-day operations at Clanbridge Living, how does your team currently handle managing high-volume parent-student gate pass approvals, visitor logs, and biometric attendance alerts in real time?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-026-3",
+      "problem": "Coordinating food wastage and daily headcount forecasting across 4 meals/day for fluctuating student occupancy",
+      "process": "Mess Demand Forecasting",
+      "evidence": "While business.csv lists 001, A/4, Knowledge Park III, clanbridge.com lists its corporate/property hub at 1A/4 near Ishan Ayurved Medical College, Knowledge Park I, and registered office at Plot 18 & 19, Ecotech Extension-I, Greater Noida.",
+      "url": "https://www.clanbridge.com/",
+      "confidence": "Medium-High",
+      "category": "AI / Machine Learning",
+      "intervention": "Practical ai / machine learning workflow addressing: coordinating food wastage and daily headcount forecasting across 4 meals/day for fluctuating student occupancy",
+      "question": "During your day-to-day operations at Clanbridge Living, how does your team currently handle coordinating food wastage and daily headcount forecasting across 4 meals/day for fluctuating student occupancy?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.clanbridge.com/",
+    "https://www.zaubacorp.com"
+  ]
+}

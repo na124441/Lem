@@ -1,0 +1,84 @@
+{
+  "business_id": "LEM-PROS-043",
+  "business_name": "Sagar Ratna (KP3 Campus Area)",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CORPORATE_CHAIN",
+    "note": "Sagar Ratna branded chain outlet (India Expo Plaza KP2)"
+  },
+  "verified_facts": {
+    "address": "Knowledge Park III, Sharda Campus Area, Greater Noida, UP",
+    "official_website": "https://www.sagarratna.com",
+    "official_email": "info@sagarratna.in",
+    "official_phone": "+91 92209 07837",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official chain domain (sagarratna.com / sagarratna.in), ZaubaCorp corporate filing, Magicpin outlet listing",
+    "contact_verification": "Corporate site and email (info@sagarratna.in) verified; outlet phone (+91 92209 07837) corresponds to the verified Knowledge Park outlet at 3rd Floor Food Court, India Expo Plaza, Knowledge Park II (nearest active KP branch). No independent branch confirmed inside KP3 Sharda Campus."
+  },
+  "operational_profile": {
+    "description": "Established pure-vegetarian South Indian restaurant chain (also serving North Indian and Chinese dishes) operating in Greater Noida's Knowledge Park institutional and expo corridor (verified outlet at India Expo Plaza Food Court, KP2; CSV mapped near KP3 Sharda Campus area).",
+    "industry": "Restaurants & Food Services (Branded QSR / Casual Dining Chain)",
+    "scale": "Small-Medium (Franchise/chain outlet within a larger national brand; corporate HQ in Malviya Nagar, New Delhi)",
+    "technology_maturity": "Medium-High (Corporate website, standardized POS/ERP at chain level, aggregator integration on Magicpin/EazyDiner/delivery apps)",
+    "notes": "CSV source was OpenStreetMap (overpass-api.de) in KP3, while official store locators and Magicpin place the active Knowledge Park branch at India Expo Plaza (KP2) alongside Pari Chowk / Omaxe NRI City Centre outlets. Chain-level tech procurement likely centralized."
+  },
+  "scoring_100pt": {
+    "eng": 12,
+    "comp": 18,
+    "imp": 8,
+    "acc": 6,
+    "ev": 5,
+    "loc": 2,
+    "total": 51,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-043-1",
+      "problem": "Expo-driven footfall spikes at India Expo Plaza create severe queue wait times and kitchen throughput strain during trade shows versus low non-event weekdays.",
+      "process": "Queue & Peak-Demand Kitchen Forecasting",
+      "evidence": "CSV source was OpenStreetMap (overpass-api.de) in KP3, while official store locators and Magicpin place the active Knowledge Park branch at India Expo Plaza (KP2) alongside Pari Chowk / Omaxe NRI City Centre outlets. Chain-level tech procurement likely centralized.",
+      "url": "https://www.sagarratna.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: expo-driven footfall spikes at india expo plaza create severe queue wait times and kitchen throughput strain during trade shows versus low non-event weekdays.",
+      "question": "During your day-to-day operations at Sagar Ratna (KP3 Campus Area), how does your team currently handle expo-driven footfall spikes at india expo plaza create severe queue wait times and kitchen throughput strain during trade shows versus low non-event weekdays?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-043-2",
+      "problem": "Reconciling franchise royalty reporting, food-court revenue share, and third-party aggregator commissions across dine-in and delivery.",
+      "process": "Multi-Channel Franchise & Commission Reconciliation",
+      "evidence": "CSV source was OpenStreetMap (overpass-api.de) in KP3, while official store locators and Magicpin place the active Knowledge Park branch at India Expo Plaza (KP2) alongside Pari Chowk / Omaxe NRI City Centre outlets. Chain-level tech procurement likely centralized.",
+      "url": "https://www.sagarratna.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: reconciling franchise royalty reporting, food-court revenue share, and third-party aggregator commissions across dine-in and delivery.",
+      "question": "During your day-to-day operations at Sagar Ratna (KP3 Campus Area), how does your team currently handle reconciling franchise royalty reporting, food-court revenue share, and third-party aggregator commissions across dine-in and delivery?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-043-3",
+      "problem": "Managing perishable South Indian batter/prep inventory across highly variable institutional and exhibition demand cycles.",
+      "process": "Demand-Driven Prep & Inventory Planning",
+      "evidence": "CSV source was OpenStreetMap (overpass-api.de) in KP3, while official store locators and Magicpin place the active Knowledge Park branch at India Expo Plaza (KP2) alongside Pari Chowk / Omaxe NRI City Centre outlets. Chain-level tech procurement likely centralized.",
+      "url": "https://www.sagarratna.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: managing perishable south indian batter/prep inventory across highly variable institutional and exhibition demand cycles.",
+      "question": "During your day-to-day operations at Sagar Ratna (KP3 Campus Area), how does your team currently handle managing perishable south indian batter/prep inventory across highly variable institutional and exhibition demand cycles?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.sagarratna.com",
+    "https://www.sagarratna.in",
+    "https://www.magicpin.in",
+    "https://www.zaubacorp.com"
+  ]
+}

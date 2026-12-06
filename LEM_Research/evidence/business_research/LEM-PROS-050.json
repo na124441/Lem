@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-050",
+  "business_name": "Ashira Inn",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "https://ashirainn.com",
+    "official_email": "ashira.inn@gmail.com",
+    "official_phone": "+91 98100 14623; +91 88009 58309",
+    "decision_maker_name": "Not Found (referenced as 'Mr. Arora' in guest reviews; full legal name Not Found)",
+    "decision_maker_designation": "Management / Ownership (unverified full title)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (ashirainn.com), Justdial, EaseMyTrip",
+    "contact_verification": "Website (ashirainn.com), Gmail address (ashira.inn@gmail.com), phone numbers (+91 9810014623, +91 8800958309), and Plot No. 17, Namauli, APJ Abdul Kalam Road (Opposite Dronacharya College), KP3 verified directly on ashirainn.com."
+  },
+  "operational_profile": {
+    "description": "Boutique budget hotel and guest inn at Plot No. 17, Namauli, APJ Abdul Kalam Road (opposite Dronacharya College), Knowledge Park III, Greater Noida (201310). Serves visiting college parents, corporate guests, and India Expo visitors.",
+    "industry": "IT, Professional & Commercial Venues (Boutique Inn / Hospitality)",
+    "scale": "Small (Independent single-property boutique inn)",
+    "technology_maturity": "Low-Medium (Basic website ashirainn.com, Gmail business email, OTA presence on EaseMyTrip/Justdial)",
+    "notes": "Unlike Sangvi Palace, Ashira Inn maintains its own domain and direct mobile contact numbers, indicating owner-managed willingness to capture direct bookings."
+  },
+  "scoring_100pt": {
+    "eng": 19,
+    "comp": 14,
+    "imp": 15,
+    "acc": 10,
+    "ev": 15,
+    "loc": 5,
+    "total": 78,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (ashira.inn@gmail.com) + Phone (+91 98100 14623)",
+  "hypotheses": [
+    {
+      "id": "HYP-050-1",
+      "problem": "Static website without automated real-time room availability or instant UPI/card direct booking confirmation, pushing guests back to commission-heavy OTAs.",
+      "process": "Direct Reservation & Payment Widget",
+      "evidence": "Unlike Sangvi Palace, Ashira Inn maintains its own domain and direct mobile contact numbers, indicating owner-managed willingness to capture direct bookings.",
+      "url": "https://ashirainn.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: static website without automated real-time room availability or instant upi/card direct booking confirmation, pushing guests back to commission-heavy otas.",
+      "question": "During your day-to-day operations at Ashira Inn, how does your team currently handle static website without automated real-time room availability or instant upi/card direct booking confirmation, pushing guests back to commission-heavy otas?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-050-2",
+      "problem": "Manual WhatsApp/phone quote follow-ups for corporate group blocks and visiting university parent stays.",
+      "process": "Lightweight Property Management & GST Invoicing",
+      "evidence": "Unlike Sangvi Palace, Ashira Inn maintains its own domain and direct mobile contact numbers, indicating owner-managed willingness to capture direct bookings.",
+      "url": "https://ashirainn.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual whatsapp/phone quote follow-ups for corporate group blocks and visiting university parent stays.",
+      "question": "During your day-to-day operations at Ashira Inn, how does your team currently handle manual whatsapp/phone quote follow-ups for corporate group blocks and visiting university parent stays?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-050-3",
+      "problem": "Inconsistent housekeeping/room-turn tracking and manual GST corporate invoicing at checkout.",
+      "process": "Corporate & Parent Group Booking Portal",
+      "evidence": "Unlike Sangvi Palace, Ashira Inn maintains its own domain and direct mobile contact numbers, indicating owner-managed willingness to capture direct bookings.",
+      "url": "https://ashirainn.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: inconsistent housekeeping/room-turn tracking and manual gst corporate invoicing at checkout.",
+      "question": "During your day-to-day operations at Ashira Inn, how does your team currently handle inconsistent housekeeping/room-turn tracking and manual gst corporate invoicing at checkout?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://ashirainn.com",
+    "https://www.justdial.com",
+    "https://www.easemytrip.com"
+  ]
+}

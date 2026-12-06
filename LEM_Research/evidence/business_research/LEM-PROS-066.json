@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-066",
+  "business_name": "3I Tech Engineers",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 139 / 182, Udyog Kendra Extension 2, Ecotech III, Greater Noida, UP 201306",
+    "official_website": "https://3itechengineers.com",
+    "official_email": "chandra.mohan@3itechengineer.com; sales@3itechengineer.com; customercare@3itechengineers.com; customercare@3itechengineer.com",
+    "official_phone": "+91-9312333666; +91-9311908156; +91-8047768415",
+    "decision_maker_name": "Chandra Mohan",
+    "decision_maker_designation": "Founder / CEO / Managing Director",
+    "decision_maker_email": "chandra.mohan@3itechengineer.com",
+    "contact_source": "3itechengineers.com; 3itechengineer.com; indiamart.com; tradeindia.com; exportersindia.com",
+    "contact_verification": "Verified"
+  },
+  "operational_profile": {
+    "description": "Established in 2017 at Plot 139/182, Udyog Kendra Extension, Ecotech III, Greater Noida. Manufactures and exports dairy, food, bakery, namkeen, and industrial refrigeration equipment (bulk milk coolers, HTST pasteurizers, mini dairy plants, industrial chillers, cold rooms, khoya/paneer/ghee machinery) with domestic and export reach (Nepal, Bangladesh, Gulf, Africa).",
+    "industry": "Manufacturing & Industrial Suppliers / Dairy & Cold Storage Machinery",
+    "scale": "Medium (approx. 51-100 employees; estimated annual turnover INR 5-50 Cr)",
+    "technology_maturity": "Medium",
+    "notes": "Operates dual domain variants (3itechengineers.com and 3itechengineer.com) alongside active B2B portals (IndiaMART, TradeIndia, ExportersIndia). Executes custom turnkey dairy/cold-room projects requiring multi-stage fabrication, BOM costing, and after-sales commissioning."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 12,
+    "loc": 5,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (chandra.mohan@3itechengineer.com) + Phone (+91-9312333666)",
+  "hypotheses": [
+    {
+      "id": "HYP-066-1",
+      "problem": "Job-order BOM costing variances and shop-floor work-in-progress (WIP) tracking across custom dairy and refrigeration machinery builds.",
+      "process": "Custom Manufacturing ERP (BOM",
+      "evidence": "Operates dual domain variants (3itechengineers.com and 3itechengineer.com) alongside active B2B portals (IndiaMART, TradeIndia, ExportersIndia). Executes custom turnkey dairy/cold-room projects requiring multi-stage fabrication, BOM costing, and after-sales commissioning.",
+      "url": "https://3itechengineers.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: job-order bom costing variances and shop-floor work-in-progress (wip) tracking across custom dairy and refrigeration machinery builds.",
+      "question": "During your day-to-day operations at 3I Tech Engineers, how does your team currently handle job-order bom costing variances and shop-floor work-in-progress (wip) tracking across custom dairy and refrigeration machinery builds?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-066-2",
+      "problem": "Fragmented B2B RFQ/lead follow-up across dual websites, IndiaMART, TradeIndia, ExportersIndia, and direct mobile lines.",
+      "process": "Job-Order & WIP)",
+      "evidence": "Operates dual domain variants (3itechengineers.com and 3itechengineer.com) alongside active B2B portals (IndiaMART, TradeIndia, ExportersIndia). Executes custom turnkey dairy/cold-room projects requiring multi-stage fabrication, BOM costing, and after-sales commissioning.",
+      "url": "https://3itechengineers.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: fragmented b2b rfq/lead follow-up across dual websites, indiamart, tradeindia, exportersindia, and direct mobile lines.",
+      "question": "During your day-to-day operations at 3I Tech Engineers, how does your team currently handle fragmented b2b rfq/lead follow-up across dual websites, indiamart, tradeindia, exportersindia, and direct mobile lines?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-066-3",
+      "problem": "Manual tracking of field installation schedules, warranty claims, and spare-parts service calls across domestic and export clients.",
+      "process": "Multi-Channel B2B Lead/Quote CRM",
+      "evidence": "Operates dual domain variants (3itechengineers.com and 3itechengineer.com) alongside active B2B portals (IndiaMART, TradeIndia, ExportersIndia). Executes custom turnkey dairy/cold-room projects requiring multi-stage fabrication, BOM costing, and after-sales commissioning.",
+      "url": "https://3itechengineers.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual tracking of field installation schedules, warranty claims, and spare-parts service calls across domestic and export clients.",
+      "question": "During your day-to-day operations at 3I Tech Engineers, how does your team currently handle manual tracking of field installation schedules, warranty claims, and spare-parts service calls across domestic and export clients?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://3itechengineers.com",
+    "https://3itechengineer.com",
+    "https://www.indiamart.com",
+    "https://www.tradeindia.com",
+    "https://www.exportersindia.com"
+  ]
+}

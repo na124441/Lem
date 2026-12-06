@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-082",
+  "business_name": "Swap India Mobility Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "H-045, Site-C, Surajpur Industrial Area, Greater Noida, UP 201306",
+    "official_website": "https://swapindia.in",
+    "official_email": "info@swapindia.in, anuraggkp2011@gmail.com",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Anurag Mishra",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "anuraggkp2011@gmail.com",
+    "contact_source": "Official website (swapindia.in), ZaubaCorp, Tracxn, FalconeBiz, WiseBooks",
+    "contact_verification": "Verified via MCA/Tracxn/ZaubaCorp (CIN U35100UP2024PTC212831; incorporated Dec 2, 2024; paid-up capital INR 5,00,000; co-directors: Rocky Singh, Akash Ali). Note: phone numbers shown on swapindia.in (+91-800-123-4567 / +91 123-456-7890) are template placeholders and excluded."
+  },
+  "operational_profile": {
+    "description": "Early-stage electric vehicle (EV) battery-swapping and Battery-as-a-Service (BaaS) startup (incorporated December 2024, paid-up capital INR 5 lakh) registered at H-045, Site-C, Surajpur Industrial Area, Greater Noida. Developing lithium-ion battery rental subscriptions for 2W/3W EVs, automated swap stations, last-mile fleet energy support, and smart BMS diagnostics.",
+    "industry": "Manufacturing & Industrial Suppliers / EV Mobility & Energy Infrastructure",
+    "scale": "Micro-Small",
+    "technology_maturity": "Medium",
+    "notes": "Very young entity (incorporated Dec 2024) with placeholder phone numbers still live on its marketing site. Core business depends heavily on IoT telemetry, swap-station uptime, and recurring B2B/driver billing."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 14,
+    "imp": 17,
+    "acc": 11,
+    "ev": 12,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@swapindia.in)",
+  "hypotheses": [
+    {
+      "id": "HYP-082-1",
+      "problem": "Real-time IoT BMS telemetry ingestion (SoC/SoH, thermal alerts, geo-fencing) and predictive battery pack degradation analytics",
+      "process": "IoT Telemetry & BMS Fleet Monitoring",
+      "evidence": "Very young entity (incorporated Dec 2024) with placeholder phone numbers still live on its marketing site. Core business depends heavily on IoT telemetry, swap-station uptime, and recurring B2B/driver billing.",
+      "url": "https://swapindia.in",
+      "confidence": "Medium-High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: real-time iot bms telemetry ingestion (soc/soh, thermal alerts, geo-fencing) and predictive battery pack degradation analytics",
+      "question": "During your day-to-day operations at Swap India Mobility Pvt. Ltd., how does your team currently handle real-time iot bms telemetry ingestion (soc/soh, thermal alerts, geo-fencing) and predictive battery pack degradation analytics?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-082-2",
+      "problem": "Automated rider/fleet BaaS subscription billing, swap-credit metering, and payment delinquency lockouts",
+      "process": "Subscription Billing & Asset Control",
+      "evidence": "Very young entity (incorporated Dec 2024) with placeholder phone numbers still live on its marketing site. Core business depends heavily on IoT telemetry, swap-station uptime, and recurring B2B/driver billing.",
+      "url": "https://swapindia.in",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: automated rider/fleet baas subscription billing, swap-credit metering, and payment delinquency lockouts",
+      "question": "During your day-to-day operations at Swap India Mobility Pvt. Ltd., how does your team currently handle automated rider/fleet baas subscription billing, swap-credit metering, and payment delinquency lockouts?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-082-3",
+      "problem": "Swap station slot availability routing, energy load balancing, and field maintenance dispatch for cabinet downtime",
+      "process": "Station Network & Field Ops Tooling",
+      "evidence": "Very young entity (incorporated Dec 2024) with placeholder phone numbers still live on its marketing site. Core business depends heavily on IoT telemetry, swap-station uptime, and recurring B2B/driver billing.",
+      "url": "https://swapindia.in",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: swap station slot availability routing, energy load balancing, and field maintenance dispatch for cabinet downtime",
+      "question": "During your day-to-day operations at Swap India Mobility Pvt. Ltd., how does your team currently handle swap station slot availability routing, energy load balancing, and field maintenance dispatch for cabinet downtime?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://swapindia.in",
+    "https://tracxn.com",
+    "https://www.zaubacorp.com",
+    "https://www.falconebiz.com"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-063",
+  "business_name": "Aashirwad Diagnostics (Jagat Farm)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "A-237, First Floor, Shri Amrit Plaza, Amritpuram, Jagat Farm, Sector Gamma 1, Greater Noida, UP 201310",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91-9958340010; +91-8047764386",
+    "decision_maker_name": "Amit Chauhan",
+    "decision_maker_designation": "Owner",
+    "decision_maker_email": "Not Found",
+    "contact_source": "doctorc.in; indiamart.com; exportersindia.com",
+    "contact_verification": "Verified (address, direct mobile +91-9958340010, and owner Amit Chauhan verified on trade/medical directories; no standalone website or email)"
+  },
+  "operational_profile": {
+    "description": "Independent pathology and diagnostic testing center located at A-237, First Floor, Shri Amrit Plaza, Amritpuram, Jagat Farm, Sector Gamma 1, Greater Noida, providing blood, urine, sputum, semen, and hormone panel testing (open ~7:00 AM - 8:30 PM).",
+    "industry": "Clinics & Healthcare Providers / Independent Pathology Lab",
+    "scale": "Small",
+    "technology_maturity": "Low-Medium",
+    "notes": "Listed across IndiaMART, ExportersIndia, DoctorC, and IndianYellowPages without a dedicated website or published email address. Operates in high-footfall Jagat Farm market."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 13,
+    "imp": 16,
+    "acc": 11,
+    "ev": 14,
+    "loc": 5,
+    "total": 79,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-9958340010) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-063-1",
+      "problem": "Manual sample registration, barcoding, and physical/WhatsApp PDF report distribution to walk-in patients and referring doctors.",
+      "process": "Lightweight Lab Information System (LIS)",
+      "evidence": "Listed across IndiaMART, ExportersIndia, DoctorC, and IndianYellowPages without a dedicated website or published email address. Operates in high-footfall Jagat Farm market.",
+      "url": "https://www.doctorc.in",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual sample registration, barcoding, and physical/whatsapp pdf report distribution to walk-in patients and referring doctors.",
+      "question": "During your day-to-day operations at Aashirwad Diagnostics (Jagat Farm), how does your team currently handle manual sample registration, barcoding, and physical/whatsapp pdf report distribution to walk-in patients and referring doctors?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-063-2",
+      "problem": "Reagent/consumable inventory tracking and lab analyzer-to-report data entry errors.",
+      "process": "Automated WhatsApp/PDF Report Dispatch",
+      "evidence": "Listed across IndiaMART, ExportersIndia, DoctorC, and IndianYellowPages without a dedicated website or published email address. Operates in high-footfall Jagat Farm market.",
+      "url": "https://www.doctorc.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: reagent/consumable inventory tracking and lab analyzer-to-report data entry errors.",
+      "question": "During your day-to-day operations at Aashirwad Diagnostics (Jagat Farm), how does your team currently handle reagent/consumable inventory tracking and lab analyzer-to-report data entry errors?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-063-3",
+      "problem": "Absence of an online test-catalog booking portal or automated B2B referral billing reconciliation with nearby clinics.",
+      "process": "Clinic Referral & Reagent Inventory Tracker",
+      "evidence": "Listed across IndiaMART, ExportersIndia, DoctorC, and IndianYellowPages without a dedicated website or published email address. Operates in high-footfall Jagat Farm market.",
+      "url": "https://www.doctorc.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: absence of an online test-catalog booking portal or automated b2b referral billing reconciliation with nearby clinics.",
+      "question": "During your day-to-day operations at Aashirwad Diagnostics (Jagat Farm), how does your team currently handle absence of an online test-catalog booking portal or automated b2b referral billing reconciliation with nearby clinics?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.doctorc.in",
+    "https://www.indiamart.com",
+    "https://www.exportersindia.com",
+    "https://www.indianyellowpages.com"
+  ]
+}

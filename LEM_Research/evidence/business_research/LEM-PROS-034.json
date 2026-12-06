@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-034",
+  "business_name": "G.L. Bajaj Institute of Technology & Management",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "APJ Abdul Kalam Road, Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://www.glbitm.org",
+    "official_email": "office@glbitm.ac.in; accounts@glbitm.ac.in; system.admin@glbitm.ac.in",
+    "official_phone": "+91 8010 000 234; +91 7290008310; +91 7290008390",
+    "decision_maker_name": "Dr. Preeti Bajaj (Director); Mr. Kartikay Agarwal (CEO); Dr. Ram Kishore Agarwal (Chairman); Mr. Pankaj Agarwal (Vice-Chairman)",
+    "decision_maker_designation": "Director / CEO / Chairman",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (glbitm.org)",
+    "contact_verification": "Verified directly on glbitm.org"
+  },
+  "operational_profile": {
+    "description": "Major private engineering and management institute located at Plot No. 2, APJ Abdul Kalam Road, Knowledge Park III, Greater Noida. Annual sanctioned intake includes ~1,380 B.Tech seats, ~540 MBA seats, and ~180 MCA seats, supported by 500+ faculty members and an active Corporate Resource Center (Training & Placement cell).",
+    "industry": "Educational Institutions / Engineering & Management College",
+    "scale": "Large (Several thousand active students, ~2,100+ annual UG/PG intake, 500+ faculty)",
+    "technology_maturity": "High (Websim/SIM Student Information & ERP portal for admissions, academic tracking, fee workflows, and mandatory placement cell registration)",
+    "notes": "Strongly placement-driven technical institute enforcing strict placement policies (One Student One Offer, Dream Status upgrades) managed via institutional portals."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 13,
+    "ev": 6,
+    "loc": 5,
+    "total": 75,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (office@glbitm.ac.in) + Phone (+91 8010 000 234)",
+  "hypotheses": [
+    {
+      "id": "HYP-034-1",
+      "problem": "Automating complex placement eligibility, 'Dream Status' upgrade rules, and company drive shortlisting across thousands of B.Tech/MBA/MCA candidates",
+      "process": "Placement Policy & Drive Automation",
+      "evidence": "Strongly placement-driven technical institute enforcing strict placement policies (One Student One Offer, Dream Status upgrades) managed via institutional portals.",
+      "url": "https://www.glbitm.org",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: automating complex placement eligibility, 'dream status' upgrade rules, and company drive shortlisting across thousands of b.tech/mba/mca candidates",
+      "question": "During your day-to-day operations at G.L. Bajaj Institute of Technology & Management, how does your team currently handle automating complex placement eligibility, 'dream status' upgrade rules, and company drive shortlisting across thousands of b.tech/mba/mca candidates?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-034-2",
+      "problem": "Tracking student final-year projects, hackathons, and lab hardware/IoT kit checkouts across large engineering departments",
+      "process": "Lab Equipment & Project Repository",
+      "evidence": "Strongly placement-driven technical institute enforcing strict placement policies (One Student One Offer, Dream Status upgrades) managed via institutional portals.",
+      "url": "https://www.glbitm.org",
+      "confidence": "Medium",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: tracking student final-year projects, hackathons, and lab hardware/iot kit checkouts across large engineering departments",
+      "question": "During your day-to-day operations at G.L. Bajaj Institute of Technology & Management, how does your team currently handle tracking student final-year projects, hackathons, and lab hardware/iot kit checkouts across large engineering departments?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-034-3",
+      "problem": "Consolidating mentor-mentee counseling logs and attendance intervention alerts for 1:20–1:25 faculty batches",
+      "process": "Faculty Mentor-Mentee Analytics",
+      "evidence": "Strongly placement-driven technical institute enforcing strict placement policies (One Student One Offer, Dream Status upgrades) managed via institutional portals.",
+      "url": "https://www.glbitm.org",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: consolidating mentor-mentee counseling logs and attendance intervention alerts for 1:20–1:25 faculty batches",
+      "question": "During your day-to-day operations at G.L. Bajaj Institute of Technology & Management, how does your team currently handle consolidating mentor-mentee counseling logs and attendance intervention alerts for 1:20–1:25 faculty batches?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.glbitm.org",
+    "https://www.shiksha.com",
+    "https://collegedunia.com"
+  ]
+}

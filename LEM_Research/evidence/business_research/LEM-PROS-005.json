@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-005",
+  "business_name": "ASUS Exclusive Store - Park Network Pvt Ltd",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park II, Greater Noida, UP",
+    "official_website": "https://parknetwork.in",
+    "official_email": "support@parknetwork.in",
+    "official_phone": "+91 98100 92417",
+    "decision_maker_name": "Ajaya Kumar (Managing Director); Rajiv Kumar Gupta (Director); Neeraj Gupta (Director)",
+    "decision_maker_designation": "Managing Director & Directors",
+    "decision_maker_email": "support@parknetwork.in",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Website, Official Email, Phone & MCA Directors Verified"
+  },
+  "operational_profile": {
+    "description": "Authorized ASUS Exclusive Store operated by Park Network Pvt. Ltd., an IT retail and corporate hardware partner running ASUS and Lenovo exclusive stores and regional operations across Greater Noida (Knowledge Park II, Sector 4/Gamma-1), Noida Sector 18, and Nehru Place.",
+    "industry": "IT Hardware & Electronics Retail",
+    "scale": "Small-Medium (Multi-store regional private limited IT retailer)",
+    "technology_maturity": "Medium (Official website & brand store locator presence; multi-store operations)",
+    "notes": "Strong LEM target: Park Network Pvt. Ltd. operates multiple exclusive brand outlets (ASUS, Lenovo) in a student-heavy laptop market (KP II) plus regional branches. Note: Original CSV source_url had a printing/stationery Bing search artifact, which our direct verification corrected to ASUS/Park Network IT retail."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 11,
+    "loc": 5,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (support@parknetwork.in) + Phone (+91 98100 92417)",
+  "hypotheses": [
+    {
+      "id": "HYP-005-1",
+      "problem": "Real-time SKU, configuration & serial-number inventory sync across multiple Greater Noida/Noida/Delhi stores and WhatsApp inquiries",
+      "process": "Multi-Branch Inventory & Order Allocation",
+      "evidence": "Park Network operates multiple ASUS & Lenovo stores across Greater Noida, Noida Sector 18, and Nehru Place.",
+      "url": "https://parknetwork.in",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Unified multi-store stock lookup & inter-branch transfer tracker accessible to floor sales and WhatsApp leads.",
+      "question": "When a student or corporate buyer in Knowledge Park II asks for a specific laptop configuration, how quickly can staff confirm stock across your other Greater Noida or Noida stores?",
+      "feasibility": "High — clean POS/inventory API or scheduled sync dashboard"
+    },
+    {
+      "id": "HYP-005-2",
+      "problem": "Manual quote, student-discount verification & post-sale warranty/RMA follow-up tracking",
+      "process": "Customer Quote & After-Sales Service Tracking",
+      "evidence": "High-ticket electronics retail near 10+ engineering colleges with student offers, GST billing, and warranty support.",
+      "url": "https://www.asus.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Lightweight lead-to-quote & RMA status tracker with automated WhatsApp/email milestone updates.",
+      "question": "How do your store managers currently track walk-in quotes that haven’t closed yet or laptops sent for warranty/service follow-ups?",
+      "feasibility": "High — custom CRM/service-ticket layer"
+    },
+    {
+      "id": "HYP-005-3",
+      "problem": "Admission-season demand forecasting across GPU/RAM SKUs to prevent stockouts or slow-moving depreciation",
+      "process": "Merchandising & Procurement Analytics",
+      "evidence": "Electronics hardware depreciates rapidly across new CPU/GPU generations while college intake creates sharp demand spikes.",
+      "url": "https://parknetwork.in",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "SKU aging & semester-cohort demand dashboard from historical sales data.",
+      "question": "How do you forecast SKU mix ahead of college admission peaks so high-demand configurations don’t stock out while older models sit in inventory?",
+      "feasibility": "High — BI dashboard over existing sales exports"
+    }
+  ],
+  "source_urls": [
+    "https://parknetwork.in",
+    "https://www.asus.com",
+    "https://www.tofler.in",
+    "https://www.zaubacorp.com"
+  ]
+}

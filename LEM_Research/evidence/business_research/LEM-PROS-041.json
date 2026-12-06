@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-041",
+  "business_name": "Sovana By Trees and Treats",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Opposite JIMS College, AMITY Road, Knowledge Park III, Greater Noida, UP",
+    "official_website": "https://sovana.in",
+    "official_email": "treesandtreats2019@gmail.com",
+    "official_phone": "+91 96505 53204",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (sovana.in)",
+    "contact_verification": "Verified via official website sovana.in; operated by Trees & Treats Hospitality Services, individual owner/director names not publicly listed."
+  },
+  "operational_profile": {
+    "description": "Pure-vegetarian garden-themed multi-cuisine restaurant, cafe, and boutique event venue (lawn & indoor spaces) located opposite JIMS College on Amity University Road, Knowledge Park III, Greater Noida (201308/201310). Serves North Indian, Continental, Chinese, Italian, and Mediterranean cuisines; open 11 AM - 11 PM daily; average cost ~INR 1,400 for two.",
+    "industry": "Restaurants & Food Services / Event Venue",
+    "scale": "Small (Single-location boutique garden restaurant & party venue)",
+    "technology_maturity": "Medium (Custom domain website sovana.in, listed on Swiggy/District/Vedding, Gmail business contact)",
+    "notes": "Positioned strongly as an aesthetic student/couple dining spot and small-to-midsize celebration venue (birthdays, anniversaries). Operated under parent entity Trees & Treats Hospitality Services."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 13,
+    "imp": 13,
+    "acc": 10,
+    "ev": 12,
+    "loc": 5,
+    "total": 69,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (treesandtreats2019@gmail.com) + Phone (+91 96505 53204)",
+  "hypotheses": [
+    {
+      "id": "HYP-041-1",
+      "problem": "Private party, lawn/indoor table booking, and custom event menu quoting handled manually via phone/WhatsApp without real-time slot or deposit management.",
+      "process": "Booking & Event Workflow Automation",
+      "evidence": "Positioned strongly as an aesthetic student/couple dining spot and small-to-midsize celebration venue (birthdays, anniversaries). Operated under parent entity Trees & Treats Hospitality Services.",
+      "url": "https://sovana.in",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: private party, lawn/indoor table booking, and custom event menu quoting handled manually via phone/whatsapp without real-time slot or deposit management.",
+      "question": "During your day-to-day operations at Sovana By Trees and Treats, how does your team currently handle private party, lawn/indoor table booking, and custom event menu quoting handled manually via phone/whatsapp without real-time slot or deposit management?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-041-2",
+      "problem": "Margin erosion and payout reconciliation friction across dine-in POS, District/aggregator dining deals, and Swiggy delivery orders.",
+      "process": "POS & Multi-Channel Order Reconciliation",
+      "evidence": "Positioned strongly as an aesthetic student/couple dining spot and small-to-midsize celebration venue (birthdays, anniversaries). Operated under parent entity Trees & Treats Hospitality Services.",
+      "url": "https://sovana.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: margin erosion and payout reconciliation friction across dine-in pos, district/aggregator dining deals, and swiggy delivery orders.",
+      "question": "During your day-to-day operations at Sovana By Trees and Treats, how does your team currently handle margin erosion and payout reconciliation friction across dine-in pos, district/aggregator dining deals, and swiggy delivery orders?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-041-3",
+      "problem": "High table-turn variability during peak college evenings and weekend events causing kitchen KOT bottlenecks between lawn and indoor seating.",
+      "process": "Table & Kitchen Operations Tooling",
+      "evidence": "Positioned strongly as an aesthetic student/couple dining spot and small-to-midsize celebration venue (birthdays, anniversaries). Operated under parent entity Trees & Treats Hospitality Services.",
+      "url": "https://sovana.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: high table-turn variability during peak college evenings and weekend events causing kitchen kot bottlenecks between lawn and indoor seating.",
+      "question": "During your day-to-day operations at Sovana By Trees and Treats, how does your team currently handle high table-turn variability during peak college evenings and weekend events causing kitchen kot bottlenecks between lawn and indoor seating?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://sovana.in",
+    "https://www.district.in",
+    "https://www.swiggy.com",
+    "https://www.vedding.in"
+  ]
+}

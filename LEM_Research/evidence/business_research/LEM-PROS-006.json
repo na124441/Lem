@@ -1,0 +1,67 @@
+{
+  "business_id": "LEM-PROS-006",
+  "business_name": "Propenzyme Realty Pvt Ltd",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "UGF 24, 24, 26, SNG Plaza, near Knowledge Park 2 Metro, Knowledge Park II, Greater Noida, UP 201310",
+    "official_website": "https://propenzymerealty.com/",
+    "official_email": "contact@propenzymerealty.com; propenzyme@gmail.com",
+    "official_phone": "+91 8510856300",
+    "decision_maker_name": "Unknown (Founder / Managing Director — verify via official email/phone)",
+    "decision_maker_designation": "Founder / Managing Director",
+    "decision_maker_email": "contact@propenzymerealty.com",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Website, Emails, Phone & CIN Verified; Individual Director Names Not Publicly Indexed"
+  },
+  "operational_profile": {
+    "description": "Real estate advisory and property brokerage firm (Prop Enzyme Realty Pvt. Ltd., CIN U68200UP2025PTC233859) operating from UGF 24–26, SNG Plaza near KP2 Metro, handling residential flats, villas, plots, and commercial properties across Greater Noida, Noida Extension, and Yamuna Expressway.",
+    "industry": "Real Estate Advisory & Brokerage",
+    "scale": "Small (Newly incorporated 2025 private limited advisory)",
+    "technology_maturity": "Medium (Dedicated brochure/listing website; phone/email lead capture; uses Gmail alongside domain email)",
+    "notes": "Important correction to original CSV: CSV misclassified Propenzyme’s top problem as \"Event/Space Booking, Exhibitor Onboarding & Desk Allocation\" because it shared the commercial-venues bucket. Actual business is residential/commercial property brokerage across Greater Noida & Jewar/Yamuna Expressway corridors."
+  },
+  "scoring_100pt": {
+    "eng": 19,
+    "comp": 14,
+    "imp": 16,
+    "acc": 11,
+    "ev": 10,
+    "loc": 5,
+    "total": 75,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (contact@propenzymerealty.com) + Phone (+91 8510856300)",
+  "hypotheses": [
+    {
+      "id": "HYP-006-1",
+      "problem": "Manual lead qualification, site-visit scheduling & follow-up tracking across portal, website, and WhatsApp inquiries",
+      "process": "Sales Pipeline & Site-Visit Operations",
+      "evidence": "Website uses basic contact/inquiry forms and lists both Gmail and domain emails, suggesting lightweight/manual lead routing.",
+      "url": "https://propenzymerealty.com/",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Automated lead-capture CRM with site-visit calendar booking, agent assignment, and follow-up reminders.",
+      "question": "When inquiries come in from your website, portals, or phone calls, how does your team track site visits and follow-ups over multi-month buying cycles?",
+      "feasibility": "High — lightweight real-estate CRM / workflow automation"
+    },
+    {
+      "id": "HYP-006-2",
+      "problem": "Stale or manually updated builder inventory, floor plans, and price-sheets across multiple projects",
+      "process": "Inventory & Collateral Management",
+      "evidence": "Advises across apartments, studio units, villas, plots, and commercial spaces in 3+ NCR corridors.",
+      "url": "https://propenzymerealty.com/",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Centralized internal project-comparison & live unit-sheet portal for advisors during client meetings.",
+      "question": "How much time do advisors spend verifying latest builder availability, pricing revisions, and sharing project comparisons with buyers?",
+      "feasibility": "High — internal web catalog & sheet-sync tool"
+    }
+  ],
+  "source_urls": [
+    "https://propenzymerealty.com/",
+    "https://www.falconebiz.com"
+  ]
+}

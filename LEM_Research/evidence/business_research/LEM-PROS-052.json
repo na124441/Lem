@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-052",
+  "business_name": "Globus IT Park",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "opg_ca2003@yahoo.com",
+    "official_phone": "Not Found",
+    "decision_maker_name": "Atul Gupta; Krishan Kumar; Nitin Rekhan; Ankit Gupta; Gautam Chugh",
+    "decision_maker_designation": "Directors (Developer Entity: ARN Infrastructures India Limited)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "ZaubaCorp (MCA filings), 99acres, MagicBricks, SquareYards, IndianKanoon",
+    "contact_verification": "No active official website or dedicated building management phone exists. Email opg_ca2003@yahoo.com and directors (Atul Gupta, Krishan Kumar, Nitin Rekhan, Ankit Gupta, Gautam Chugh) are verified from MCA filings for developer ARN Infrastructures India Limited (Plot No. 22, KP3). Legacy entity has faced legal/strike-off issues; leasing is handled by fragmented unit owners/brokers."
+  },
+  "operational_profile": {
+    "description": "Commercial/IT office complex ('ARN The Globus') at Plot No. 22, Knowledge Park III, Greater Noida (201310), originally launched around 2008 by ARN Infrastructures India Limited. Currently operates via decentralized unit owners, facility associations, and commercial brokers rather than a unified corporate park operator.",
+    "industry": "IT, Professional & Commercial Venues (Commercial IT Office Hub)",
+    "scale": "Medium (Multi-acre commercial/IT building complex)",
+    "technology_maturity": "Low-Medium (No official building portal; all leasing and discovery occurs via 99acres, MagicBricks, SquareYards, and Justdial)",
+    "notes": "High risk/complexity: developer entity ARN Infrastructures India Ltd has vintage legal/compliance proceedings, meaning decision-making sits with individual unit owners or the building RWA/facility management committee rather than the original builder."
+  },
+  "scoring_100pt": {
+    "eng": 19,
+    "comp": 16,
+    "imp": 15,
+    "acc": 11,
+    "ev": 13,
+    "loc": 5,
+    "total": 79,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (opg_ca2003@yahoo.com)",
+  "hypotheses": [
+    {
+      "id": "HYP-052-1",
+      "problem": "Fragmented tenant onboarding, CAM (Common Area Maintenance) billing, and utility/DG backup sub-metering across independent unit owners.",
+      "process": "Commercial Society CAM & Sub-Meter Billing",
+      "evidence": "High risk/complexity: developer entity ARN Infrastructures India Ltd has vintage legal/compliance proceedings, meaning decision-making sits with individual unit owners or the building RWA/facility management committee rather than the original builder.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "Medium",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: fragmented tenant onboarding, cam (common area maintenance) billing, and utility/dg backup sub-metering across independent unit owners.",
+      "question": "During your day-to-day operations at Globus IT Park, how does your team currently handle fragmented tenant onboarding, cam (common area maintenance) billing, and utility/dg backup sub-metering across independent unit owners?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-052-2",
+      "problem": "Lack of a centralized vacancy directory, lease-expiry tracker, and broker commission management for the complex.",
+      "process": "Facility Ticket & Visitor Management System",
+      "evidence": "High risk/complexity: developer entity ARN Infrastructures India Ltd has vintage legal/compliance proceedings, meaning decision-making sits with individual unit owners or the building RWA/facility management committee rather than the original builder.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: lack of a centralized vacancy directory, lease-expiry tracker, and broker commission management for the complex.",
+      "question": "During your day-to-day operations at Globus IT Park, how does your team currently handle lack of a centralized vacancy directory, lease-expiry tracker, and broker commission management for the complex?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-052-3",
+      "problem": "Manual visitor gate-pass logging, parking allocation, and facility maintenance ticket resolution.",
+      "process": "Commercial Leasing & Tenant Portal",
+      "evidence": "High risk/complexity: developer entity ARN Infrastructures India Ltd has vintage legal/compliance proceedings, meaning decision-making sits with individual unit owners or the building RWA/facility management committee rather than the original builder.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual visitor gate-pass logging, parking allocation, and facility maintenance ticket resolution.",
+      "question": "During your day-to-day operations at Globus IT Park, how does your team currently handle manual visitor gate-pass logging, parking allocation, and facility maintenance ticket resolution?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.zaubacorp.com",
+    "https://www.99acres.com",
+    "https://www.magicbricks.com",
+    "https://www.squareyards.com",
+    "https://indiankanoon.org"
+  ]
+}

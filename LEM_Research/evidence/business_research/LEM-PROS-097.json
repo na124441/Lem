@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-097",
+  "business_name": "Vaishnu Engineers Pvt Ltd",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "A-76, Sector-2, Noida, UP 201301",
+    "official_website": "https://vaishnu.com",
+    "official_email": "info@vaishnu.com",
+    "official_phone": "+91-9871301846, +91-9971698699, +91-9810086167",
+    "decision_maker_name": "R.K. Verma",
+    "decision_maker_designation": "Founder / Chairman / Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "vaishnu.com, tradeindia.com",
+    "contact_verification": "Verified via official website (vaishnu.com) and TradeIndia listing"
+  },
+  "operational_profile": {
+    "description": "Operating since 1971 at Plot A-76, Sector 2, Noida, Vaishnu Engineers Pvt. Ltd. manufactures automotive electrical components and lighting systems—including headlamps, tail lamps, auxiliary/rally LED lights (for commercial vehicles, tractors, and adventure motorcycles), ceramic/bakelite high-wattage bulb holders (H4/H7/H1), wiring harnesses, relay switches, and blade fuses—with 100% in-house tooling/design/assembly serving Tier-1 OEMs, Indian Railways, Defence, SRTCs (UPSRTC/HRTC), and aftermarket/export buyers.",
+    "industry": "Automotive Electrical & Lighting Hardware Manufacturing",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Dual-channel manufacturer running a D2C/aftermarket e-commerce store (`vaishnu.com`) alongside heavy B2B institutional/OEM supply (Railways, Defence, State Transport). In-house tooling and assembly create high SKU and BOM complexity."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 12,
+    "loc": 4,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@vaishnu.com) + Phone (+91-9871301846)",
+  "hypotheses": [
+    {
+      "id": "HYP-097-1",
+      "problem": "Synchronizing inventory and production priorities between D2C aftermarket e-commerce orders and bulk OEM/institutional tender schedules",
+      "process": "Omnichannel Inventory & Production Sync",
+      "evidence": "Dual-channel manufacturer running a D2C/aftermarket e-commerce store (`vaishnu.com`) alongside heavy B2B institutional/OEM supply (Railways, Defence, State Transport). In-house tooling and assembly create high SKU and BOM complexity.",
+      "url": "https://vaishnu.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: synchronizing inventory and production priorities between d2c aftermarket e-commerce orders and bulk oem/institutional tender schedules",
+      "question": "During your day-to-day operations at Vaishnu Engineers Pvt Ltd, how does your team currently handle synchronizing inventory and production priorities between d2c aftermarket e-commerce orders and bulk oem/institutional tender schedules?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-097-2",
+      "problem": "Multi-level BOM costing, tool/die maintenance tracking, and batch QC traceability across wiring harnesses and lighting assemblies",
+      "process": "Shop-Floor WIP & Tooling Maintenance",
+      "evidence": "Dual-channel manufacturer running a D2C/aftermarket e-commerce store (`vaishnu.com`) alongside heavy B2B institutional/OEM supply (Railways, Defence, State Transport). In-house tooling and assembly create high SKU and BOM complexity.",
+      "url": "https://vaishnu.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: multi-level bom costing, tool/die maintenance tracking, and batch qc traceability across wiring harnesses and lighting assemblies",
+      "question": "During your day-to-day operations at Vaishnu Engineers Pvt Ltd, how does your team currently handle multi-level bom costing, tool/die maintenance tracking, and batch qc traceability across wiring harnesses and lighting assemblies?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-097-3",
+      "problem": "Warranty/return defect analysis and dealer network backorder visibility",
+      "process": "BOM/Costing ERP Integration",
+      "evidence": "Dual-channel manufacturer running a D2C/aftermarket e-commerce store (`vaishnu.com`) alongside heavy B2B institutional/OEM supply (Railways, Defence, State Transport). In-house tooling and assembly create high SKU and BOM complexity.",
+      "url": "https://vaishnu.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: warranty/return defect analysis and dealer network backorder visibility",
+      "question": "During your day-to-day operations at Vaishnu Engineers Pvt Ltd, how does your team currently handle warranty/return defect analysis and dealer network backorder visibility?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://vaishnu.com",
+    "https://www.tradeindia.com",
+    "https://www.getdistributors.com"
+  ]
+}

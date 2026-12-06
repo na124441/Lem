@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-039",
+  "business_name": "Cafe Knowledge Park",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot 11/1, Knowledge Park III, Greater Noida, UP 201307",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91 9599147711",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "District.in (Zomato ecosystem) & Justdial listings",
+    "contact_verification": "Phone verified on District/Zomato listing; no standalone official website, email, or owner name publicly disclosed"
+  },
+  "operational_profile": {
+    "description": "Student-oriented cafe and coffee hangout spot at Plot 11/1, Knowledge Park III (near GL Bajaj / GNIBM College, opposite DWP School), Greater Noida. Indexed on Justdial, Magicpin, and Zomato/District with fluctuating online delivery availability.",
+    "industry": "Restaurants & Food Services / Cafe & Coffee Shop",
+    "scale": "Micro-Small (Single-outlet local campus cafe)",
+    "technology_maturity": "Low (No standalone website or email; relies on third-party aggregator/directory listings such as Zomato/District, Justdial, and Magicpin)",
+    "notes": "High student footfall near GL Bajaj/GNIBM; delivery availability on aggregators varies dynamically by hours and local delivery partnerships."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 13,
+    "imp": 13,
+    "acc": 8,
+    "ev": 14,
+    "loc": 5,
+    "total": 69,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91 9599147711) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-039-1",
+      "problem": "Reconciling dine-in counter UPI/cash sales with fluctuating Zomato/Swiggy/Magicpin payouts and commissions",
+      "process": "Lightweight POS & Aggregator Reconciliation",
+      "evidence": "High student footfall near GL Bajaj/GNIBM; delivery availability on aggregators varies dynamically by hours and local delivery partnerships.",
+      "url": "https://www.district.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: reconciling dine-in counter upi/cash sales with fluctuating zomato/swiggy/magicpin payouts and commissions",
+      "question": "During your day-to-day operations at Cafe Knowledge Park, how does your team currently handle reconciling dine-in counter upi/cash sales with fluctuating zomato/swiggy/magicpin payouts and commissions?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-039-2",
+      "problem": "Peak-hour campus break order queues causing slow coffee/snack prep and counter bottlenecks",
+      "process": "QR Table / Pre-Order Queue System",
+      "evidence": "High student footfall near GL Bajaj/GNIBM; delivery availability on aggregators varies dynamically by hours and local delivery partnerships.",
+      "url": "https://www.district.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: peak-hour campus break order queues causing slow coffee/snack prep and counter bottlenecks",
+      "question": "During your day-to-day operations at Cafe Knowledge Park, how does your team currently handle peak-hour campus break order queues causing slow coffee/snack prep and counter bottlenecks?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-039-3",
+      "problem": "Lack of direct student pre-ordering or loyalty/WhatsApp ordering channel to avoid aggregator fees",
+      "process": "Direct Student Loyalty & WhatsApp Ordering",
+      "evidence": "High student footfall near GL Bajaj/GNIBM; delivery availability on aggregators varies dynamically by hours and local delivery partnerships.",
+      "url": "https://www.district.in",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: lack of direct student pre-ordering or loyalty/whatsapp ordering channel to avoid aggregator fees",
+      "question": "During your day-to-day operations at Cafe Knowledge Park, how does your team currently handle lack of direct student pre-ordering or loyalty/whatsapp ordering channel to avoid aggregator fees?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://www.district.in",
+    "https://www.justdial.com",
+    "https://www.magicpin.in"
+  ]
+}

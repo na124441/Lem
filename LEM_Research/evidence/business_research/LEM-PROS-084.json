@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-084",
+  "business_name": "Nakoda Print & Pack",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "C-20, Sector 63, Noida, UP 201301",
+    "official_website": "https://www.nakodaprintpack.com",
+    "official_email": "info@nakodaprintpack.com",
+    "official_phone": "0120-4197777, +91 98112 39955, +91 8043886546",
+    "decision_maker_name": "Vikas Jain",
+    "decision_maker_designation": "Managing Director / Proprietor",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (nakodaprintpack.com), IndiaMART, Justdial",
+    "contact_verification": "Verified via official website nakodaprintpack.com and B2B directories"
+  },
+  "operational_profile": {
+    "description": "Offset printing, label, and mono-carton packaging manufacturer (established ~1998) at C-20, Sector 63, Noida. Operates in-house prepress studios, multi-color offset and screen presses, and post-press die-cutting, foil stamping, lamination, and folding-gluing lines producing folding/litho-laminated/plastic (PP/PVC/PET) mono cartons, rigid boxes, self-adhesive labels, and holographic anti-counterfeit security labels for pharma, cosmetics, and FMCG.",
+    "industry": "Printing, Packaging & Stationery (Prepress, Security Labels & Mono Cartons)",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Specializes in regulated pharma/cosmetics mono cartons and serialized/holographic anti-counterfeit labels, where print-defect tolerance and batch serialization accuracy are critical."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 12,
+    "loc": 4,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@nakodaprintpack.com) + Phone (0120-4197777)",
+  "hypotheses": [
+    {
+      "id": "HYP-084-1",
+      "problem": "Pharma/cosmetics artwork version control, shade-card tolerance tracking, and zero-defect line-clearance checks to prevent mix-ups",
+      "process": "Regulated Print QC & Artwork Versioning",
+      "evidence": "Specializes in regulated pharma/cosmetics mono cartons and serialized/holographic anti-counterfeit labels, where print-defect tolerance and batch serialization accuracy are critical.",
+      "url": "https://www.nakodaprintpack.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: pharma/cosmetics artwork version control, shade-card tolerance tracking, and zero-defect line-clearance checks to prevent mix-ups",
+      "question": "During your day-to-day operations at Nakoda Print & Pack, how does your team currently handle pharma/cosmetics artwork version control, shade-card tolerance tracking, and zero-defect line-clearance checks to prevent mix-ups?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-084-2",
+      "problem": "Serial-numbered and security/holographic label batch reconciliation, rejection logging, and audit-ready dispatch records",
+      "process": "Serialization & Security Label Reconciliation",
+      "evidence": "Specializes in regulated pharma/cosmetics mono cartons and serialized/holographic anti-counterfeit labels, where print-defect tolerance and batch serialization accuracy are critical.",
+      "url": "https://www.nakodaprintpack.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: serial-numbered and security/holographic label batch reconciliation, rejection logging, and audit-ready dispatch records",
+      "question": "During your day-to-day operations at Nakoda Print & Pack, how does your team currently handle serial-numbered and security/holographic label batch reconciliation, rejection logging, and audit-ready dispatch records?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-084-3",
+      "problem": "Complex multi-process job routing across prepress, offset/screen press, foil stamping, die-cutting, and folder-gluer bottlenecks",
+      "process": "Multi-Stage Converting WIP Tracking",
+      "evidence": "Specializes in regulated pharma/cosmetics mono cartons and serialized/holographic anti-counterfeit labels, where print-defect tolerance and batch serialization accuracy are critical.",
+      "url": "https://www.nakodaprintpack.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: complex multi-process job routing across prepress, offset/screen press, foil stamping, die-cutting, and folder-gluer bottlenecks",
+      "question": "During your day-to-day operations at Nakoda Print & Pack, how does your team currently handle complex multi-process job routing across prepress, offset/screen press, foil stamping, die-cutting, and folder-gluer bottlenecks?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.nakodaprintpack.com",
+    "https://www.indiamart.com",
+    "https://www.justdial.com"
+  ]
+}

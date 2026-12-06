@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-064",
+  "business_name": "Solutions Academy (Beta 2)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Sector Beta 2, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91-8800965151; 0120-4218476",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "greaternoidaweb.com; justdial.com",
+    "contact_verification": "Partially Verified (phone numbers and Beta 2 locality found on regional directory greaternoidaweb.com; no official website, email, or founder name published)"
+  },
+  "operational_profile": {
+    "description": "Local academic/competitive coaching institute operating in Sector Beta 2 (F Block residential pocket), Greater Noida.",
+    "industry": "Educational Institutions / Coaching Institute",
+    "scale": "Small",
+    "technology_maturity": "Low-Medium",
+    "notes": "Has no standalone corporate website; the email listed on greaternoidaweb.com (greaternoidaweb@gmail.com) belongs to the directory portal rather than the academy. Relies on local word-of-mouth and directory listings."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 13,
+    "imp": 15,
+    "acc": 8,
+    "ev": 14,
+    "loc": 5,
+    "total": 73,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-8800965151) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-064-1",
+      "problem": "Manual student fee installment tracking, overdue fee reminders, and batch attendance registers.",
+      "process": "Coaching ERP (Fees",
+      "evidence": "Has no standalone corporate website; the email listed on greaternoidaweb.com (greaternoidaweb@gmail.com) belongs to the directory portal rather than the academy. Relies on local word-of-mouth and directory listings.",
+      "url": "https://greaternoidaweb.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual student fee installment tracking, overdue fee reminders, and batch attendance registers.",
+      "question": "During your day-to-day operations at Solutions Academy (Beta 2), how does your team currently handle manual student fee installment tracking, overdue fee reminders, and batch attendance registers?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-064-2",
+      "problem": "Fragmented inquiry/demo-class lead tracking from phone calls and local directories.",
+      "process": "Attendance & Batches)",
+      "evidence": "Has no standalone corporate website; the email listed on greaternoidaweb.com (greaternoidaweb@gmail.com) belongs to the directory portal rather than the academy. Relies on local word-of-mouth and directory listings.",
+      "url": "https://greaternoidaweb.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented inquiry/demo-class lead tracking from phone calls and local directories.",
+      "question": "During your day-to-day operations at Solutions Academy (Beta 2), how does your team currently handle fragmented inquiry/demo-class lead tracking from phone calls and local directories?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-064-3",
+      "problem": "Lack of an integrated student portal for test scores, study material distribution, and parent progress updates.",
+      "process": "Lead/Admission CRM",
+      "evidence": "Has no standalone corporate website; the email listed on greaternoidaweb.com (greaternoidaweb@gmail.com) belongs to the directory portal rather than the academy. Relies on local word-of-mouth and directory listings.",
+      "url": "https://greaternoidaweb.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: lack of an integrated student portal for test scores, study material distribution, and parent progress updates.",
+      "question": "During your day-to-day operations at Solutions Academy (Beta 2), how does your team currently handle lack of an integrated student portal for test scores, study material distribution, and parent progress updates?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://greaternoidaweb.com",
+    "https://www.justdial.com"
+  ]
+}

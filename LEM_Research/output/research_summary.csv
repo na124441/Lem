@@ -1,0 +1,101 @@
+business_id,business_name,batch,research_status,outreach_status,opportunity_score,priority,has_verified_website,has_verified_email,has_verified_phone,decision_maker_identified,manual_intervention_flag,last_updated
+LEM-PROS-001,Ratan Medicos Pvt. Ltd.,Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,83,High priority,false,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-002,Natures Pharmacy & Clinic,Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,70,Medium priority,false,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-003,Burger Singh (Knowledge Park 2),Batch 1 (Pilot),RESEARCH_COMPLETED,CONTACT_IDENTIFIED,54,Low priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-004,Burger King (Expo Plaza),Batch 1 (Pilot),RESEARCH_COMPLETED,ON_HOLD,39,Research later,true,true,true,false,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-005,ASUS Exclusive Store - Park Network Pvt Ltd,Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-006,Propenzyme Realty Pvt Ltd,Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,75,Medium priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-007,India Expo Centre & Mart (IEML),Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,78,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-008,The Stellar Gymkhana,Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,69,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-009,ExpoInn Greater Noida,Batch 1 (Pilot),RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-010,Jubilant Generics Limited (KP2 Unit),Batch 1 (Pilot),RESEARCH_COMPLETED,CONTACT_IDENTIFIED,52,Low priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-011,NIET (Noida Institute of Engineering and Technology),Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,76,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-012,GNIOT (Greater Noida Institute of Technology),Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-013,Galgotias College of Engineering & Technology (GCET),Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,76,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-014,BIMTECH (Birla Institute of Management Technology),Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,76,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-015,IILM University (Greater Noida),Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,77,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-016,Mangalmay Institute of Management & Technology,Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-017,Mother Dairy Kiosk (Near NIET Old Campus),Batch 2,RESEARCH_COMPLETED,CONTACT_IDENTIFIED,53,Low priority,true,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-018,Kailash Hospital Greater Noida,Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,79,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-019,Cloudnine Hospital / Fertility Centre (KP1),Batch 2,RESEARCH_COMPLETED,ON_HOLD,51,Low priority,true,true,true,false,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-020,Fusion By Stellar,Batch 2,RESEARCH_COMPLETED,ON_HOLD,71,Medium priority,true,true,true,true,DUPLICATE/RELATED: Coordinate via LEM-PROS-008,2026-12-06
+LEM-PROS-021,Sharda Hospital,Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,79,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-022,Sharda Hospital's Blood Bank,Batch 2,RESEARCH_COMPLETED,ON_HOLD,54,Low priority,true,true,true,true,DUPLICATE/RELATED: Coordinate via LEM-PROS-021,2026-12-06
+LEM-PROS-023,Dr Sandeep Nagar Clinic (Rheumatology),Batch 2,RESEARCH_COMPLETED,RESEARCH_COMPLETED,55,Low priority,false,false,false,true,STALE LOCATION: Relocated to Yatharth Hospital Omega-I,2026-12-06
+LEM-PROS-024,I.T.S. Dental Hospital & Research Centre,Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,84,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-025,Surya Hospital (Vedansh Medicare),Batch 2,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-026,Clanbridge Living,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,82,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-027,SNH Residency,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,80,High priority,false,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-028,Annapurna Hostels,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,83,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-029,Saraswati Niwas Group of Hostels,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-030,Shiv Boys Hostel,Batch 3,RESEARCH_COMPLETED,RESEARCH_COMPLETED,72,Medium priority,false,false,false,false,MANUAL FIELD LOOKUP: No verified email or phone online,2026-12-06
+LEM-PROS-031,EzStays (Knowledge Park 2 & 3),Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,79,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-032,Stanza Living (Chicago / Adelaide / Paris / Athens Houses),Batch 3,RESEARCH_COMPLETED,ON_HOLD,51,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-033,Sharda University,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,77,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-034,G.L. Bajaj Institute of Technology & Management,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,75,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-035,IIMT Group of Colleges,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,80,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-036,United Institute of Management (UIM),Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,80,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-037,Dronacharya Group of Institutions,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-038,Global Music Institute,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,75,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-039,Cafe Knowledge Park,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,69,Medium priority,false,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-040,Cafe The Circle,Batch 3,RESEARCH_COMPLETED,READY_FOR_APPROVAL,69,Medium priority,false,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-041,Sovana By Trees and Treats,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,69,Medium priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-042,Saffron Restaurant (KP3),Batch 4,RESEARCH_COMPLETED,RESEARCH_COMPLETED,63,Medium priority,false,false,false,false,MANUAL FIELD LOOKUP: No verified email or phone online,2026-12-06
+LEM-PROS-043,Sagar Ratna (KP3 Campus Area),Batch 4,RESEARCH_COMPLETED,ON_HOLD,51,Low priority,true,true,true,false,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-044,Hungry Scholars,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,69,Medium priority,true,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-045,More Than Cafe (Sharda Campus),Batch 4,RESEARCH_COMPLETED,INVALID_CONTACT,25,Research later,false,false,true,false,CLOSED: Verify physical closure before removal,2026-12-06
+LEM-PROS-046,Cafe Pride,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,76,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-047,Vision Spaces Coworking,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-048,Sarojini Stationery & Snack Shop,Batch 4,RESEARCH_COMPLETED,RESEARCH_COMPLETED,50,Low priority,false,false,false,false,MANUAL FIELD LOOKUP: No verified email or phone online,2026-12-06
+LEM-PROS-049,Sangvi Palace Hotel,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,false,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-050,Ashira Inn,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,78,Medium priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-051,Holiday Inn Express Greater Noida Knowledge Park,Batch 4,RESEARCH_COMPLETED,ON_HOLD,51,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-052,Globus IT Park,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,79,Medium priority,false,true,false,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-053,Habitech Qube Crystal Mall,Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,83,High priority,false,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-054,Wipro Technologies (KP4 Campus),Batch 4,RESEARCH_COMPLETED,ON_HOLD,55,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-055,BabyBloom Hospital (KP5),Batch 4,RESEARCH_COMPLETED,READY_FOR_APPROVAL,84,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-056,Galactic City (KP5 Commercial IT Hub),Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,82,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-057,MANYACARE HealthCity,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,82,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-058,360 Diagnostic & Health Services,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,79,Medium priority,true,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-059,Dr Lal PathLabs (Omega II),Batch 5,RESEARCH_COMPLETED,ON_HOLD,51,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-060,Navin Hospital & Multispecialty Clinic,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-061,City Medical Center (Alpha 1),Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,76,Medium priority,false,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-062,Davaindia Generic Pharmacy (Beta 1),Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,73,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-063,Aashirwad Diagnostics (Jagat Farm),Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,79,Medium priority,false,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-064,Solutions Academy (Beta 2),Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,73,Medium priority,false,false,true,false,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-065,Classic Restaurant (Gamma 2),Batch 5,RESEARCH_COMPLETED,RESEARCH_COMPLETED,64,Medium priority,false,false,false,false,MANUAL FIELD LOOKUP: No verified email or phone online,2026-12-06
+LEM-PROS-066,3I Tech Engineers,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-067,Ecotech Instruments,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,false,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-068,Ecotech Industries,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,83,High priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-069,Ecotech Machineries,Batch 5,RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-070,EPACK Prefab,Batch 5,RESEARCH_COMPLETED,ON_HOLD,57,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-071,Reliable Packaging (Unit 2),Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,88,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-072,Kesho Packaging Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-073,Delhi Plastic Works,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,false,Confirm decision-maker name on outreach,2026-12-06
+LEM-PROS-074,Greno Packaging Industries,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,false,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-075,Unipack Packaging Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,false,true,false,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-076,The Packaging Solutions,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-077,Authentic Designers,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-078,Vedanshi Industries (PEB),Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,90,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-079,Adarsh Thermopack Ind. Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,88,High priority,false,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-080,Inno Color & Compounds Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-081,S.P. Wiretech India Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,90,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-082,Swap India Mobility Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,81,High priority,true,true,false,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-083,Printvell Printers Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-084,Nakoda Print & Pack,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-085,Pack Care India Pvt. Ltd.,Batch 6,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-086,US Printographics,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-087,Dhingra Graphics & Packaging Pvt. Ltd.,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-088,Candour Print Solutions,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,82,High priority,true,false,true,true,Verify official email via phone/in-person,2026-12-06
+LEM-PROS-089,Redcliffe Labs (Sector 63 Lab & HQ),Batch 7,RESEARCH_COMPLETED,ON_HOLD,56,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-090,HLL EMC-EMI Testing Lab,Batch 7,RESEARCH_COMPLETED,ON_HOLD,62,Medium priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-091,CPRI Regional Testing Laboratory,Batch 7,RESEARCH_COMPLETED,ON_HOLD,64,Medium priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-092,House of Diagnostics (HOD Sector 62),Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,77,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-093,Training Basket (Sector 62),Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,75,Medium priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-094,Technanosoft Technologies,Batch 7,RESEARCH_COMPLETED,CONTACT_IDENTIFIED,59,Low priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-095,Precision Electronics Limited (PEL),Batch 7,RESEARCH_COMPLETED,ON_HOLD,57,Low priority,true,true,true,true,ON HOLD: Corporate/Enterprise/PSU procurement barrier,2026-12-06
+LEM-PROS-096,Anand Packaging Pvt. Ltd.,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,87,High priority,false,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-097,Vaishnu Engineers Pvt Ltd,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-098,Vandana Graphics Pvt. Ltd.,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-099,Veekay Industries,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,86,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06
+LEM-PROS-100,DB Engineering Solutions LLP,Batch 7,RESEARCH_COMPLETED,READY_FOR_APPROVAL,85,High priority,true,true,true,true,Ready for human outreach approval,2026-12-06

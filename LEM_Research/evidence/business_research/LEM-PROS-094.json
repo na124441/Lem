@@ -1,0 +1,71 @@
+{
+  "business_id": "LEM-PROS-094",
+  "business_name": "Technanosoft Technologies",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "IT_AGENCY",
+    "note": "Technanosoft is a custom software & AI agency (peer/partner rather than buyer)"
+  },
+  "verified_facts": {
+    "address": "Unit 809, Tower B, The I-Thum, Sector 62, Noida, UP 201309",
+    "official_website": "https://technanosoft.com",
+    "official_email": "info@technanosoft.com",
+    "official_phone": "+91-8800719725, +1-360-605-0427",
+    "decision_maker_name": "Harsh Kumar",
+    "decision_maker_designation": "Founder, CEO & Director (Head of Technology: Krishan Kumar)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "technanosoft.com, imimg.com, techbehemoths.com",
+    "contact_verification": "Verified via official website (technanosoft.com) and published corporate profile documents"
+  },
+  "operational_profile": {
+    "description": "Software services SME headquartered at Unit 809, Tower B, The I-Thum, Sector 62, Noida with an estimated team of 10-50 employees. Builds custom web and mobile apps (Android, iOS, React Native), SaaS MVPs, AI workflow automation & AI agents, UI/UX design, cloud/DevOps, CRM integrations, and IoT solutions for startups and global SME clients.",
+    "industry": "Custom Software, Mobile App & AI Engineering Services",
+    "scale": "Small",
+    "technology_maturity": "High",
+    "notes": "Technically proficient agency already offering AI automation and custom SaaS development; unlikely to buy basic software tooling, though potential exists for specialized internal agency ops or co-delivery partnerships."
+  },
+  "scoring_100pt": {
+    "eng": 13,
+    "comp": 13,
+    "imp": 10,
+    "acc": 13,
+    "ev": 6,
+    "loc": 4,
+    "total": 59,
+    "priority": "Low priority"
+  },
+  "outreach_status": "CONTACT_IDENTIFIED",
+  "recommended_outreach_channel": "Email (info@technanosoft.com) + Phone (+91-8800719725)",
+  "hypotheses": [
+    {
+      "id": "HYP-094-1",
+      "problem": "Project margin leakage and developer utilization visibility across simultaneous fixed-bid SaaS MVP and retainer engagements",
+      "process": "Agency Resource & Margin Analytics",
+      "evidence": "Technically proficient agency already offering AI automation and custom SaaS development; unlikely to buy basic software tooling, though potential exists for specialized internal agency ops or co-delivery partnerships.",
+      "url": "https://technanosoft.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: project margin leakage and developer utilization visibility across simultaneous fixed-bid saas mvp and retainer engagements",
+      "question": "During your day-to-day operations at Technanosoft Technologies, how does your team currently handle project margin leakage and developer utilization visibility across simultaneous fixed-bid saas mvp and retainer engagements?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-094-2",
+      "problem": "Standardizing AI agent evaluation, QA regression, and client handoff documentation across distributed US/India time zones",
+      "process": "AI QA/Ops Tooling",
+      "evidence": "Technically proficient agency already offering AI automation and custom SaaS development; unlikely to buy basic software tooling, though potential exists for specialized internal agency ops or co-delivery partnerships.",
+      "url": "https://technanosoft.com",
+      "confidence": "Medium",
+      "category": "AI / Machine Learning",
+      "intervention": "Practical ai / machine learning workflow addressing: standardizing ai agent evaluation, qa regression, and client handoff documentation across distributed us/india time zones",
+      "question": "During your day-to-day operations at Technanosoft Technologies, how does your team currently handle standardizing ai agent evaluation, qa regression, and client handoff documentation across distributed us/india time zones?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://technanosoft.com",
+    "https://techbehemoths.com",
+    "https://www.goodfirms.co"
+  ]
+}

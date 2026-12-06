@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-007",
+  "business_name": "India Expo Centre & Mart (IEML)",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 23–25 & 27–29, Knowledge Park II, Greater Noida, UP 201306",
+    "official_website": "https://indiaexpomart.com",
+    "official_email": "Info@Indiaexpocentre.com; ceo@indiaexpocentre.com",
+    "official_phone": "+91-120-2328011 to 2328020",
+    "decision_maker_name": "Sudeep Sarcar (CEO); Dr. Rakesh Kumar (Chairman)",
+    "decision_maker_designation": "Chief Executive Officer (CEO)",
+    "decision_maker_email": "ceo@indiaexpocentre.com",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Website, CEO Name/Email, General Email & Landlines Verified"
+  },
+  "operational_profile": {
+    "description": "India Exposition Mart Ltd. (IEML) — flagship 58-acre integrated exhibition, convention, and permanent B2B mart venue at Plot 23–25 & 27–29, Knowledge Park II, hosting major national and international trade shows (IHGF, Bharat Tex, REI Expo) plus permanent showroom spaces.",
+    "industry": "Exhibitions, Conventions & Commercial Venue Management",
+    "scale": "Large (Flagship 58-acre institutional venue)",
+    "technology_maturity": "High (Enterprise corporate portal, venue inquiry workflows, high-density event Wi-Fi & IT desk infrastructure)",
+    "notes": "While individual trade show organizers bring their own visitor/exhibitor registration portals, IEML manages venue hall allocation, exhibitor move-in/move-out dock logistics, on-site IT/bandwidth/power utility requisitions, and permanent mart showroom tenant operations."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 19,
+    "imp": 16,
+    "acc": 9,
+    "ev": 9,
+    "loc": 5,
+    "total": 78,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (ceo@indiaexpocentre.com) + Phone (+91-120-2328011 to 2328020)",
+  "hypotheses": [
+    {
+      "id": "HYP-007-1",
+      "problem": "Fragmented exhibitor utility, bandwidth, power, and dock-slot requisitions between external event organizers and IEML operations teams",
+      "process": "Exhibitor Services & On-Site Utility Provisioning",
+      "evidence": "Organizers run separate event portals while IEML manages venue infrastructure, power stability, bandwidth lines, and dock access.",
+      "url": "https://indiaexpomart.com",
+      "confidence": "Medium",
+      "category": "Systems Integration",
+      "intervention": "Standardized digital exhibitor-service requisition & SLA ticketing portal linking organizer lists to IEML engineering/IT desks.",
+      "question": "When external trade-show organizers run their own portals, how are last-minute exhibitor requests for power, bandwidth, or dock slots coordinated with IEML’s on-site teams?",
+      "feasibility": "Medium — requires alignment with venue ops & organizer workflows"
+    },
+    {
+      "id": "HYP-007-2",
+      "problem": "Heavy-vehicle move-in/move-out congestion and gate-pass scheduling during back-to-back mega expos",
+      "process": "Venue Logistics & Dock Management",
+      "evidence": "Hosts massive B2B expos (IHGF, Bharat Tex, REI) with intense build-up and tear-down windows.",
+      "url": "https://indiaexpomart.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Time-slotted digital dock & freight check-in scheduling system with QR gate passes.",
+      "question": "Where do the biggest operational bottlenecks occur during exhibitor move-in and teardown days across multiple halls?",
+      "feasibility": "High — standalone logistics slot-booking module"
+    },
+    {
+      "id": "HYP-007-3",
+      "problem": "Zone-level HVAC, lighting & power load monitoring across intermittently occupied mega halls and permanent marts",
+      "process": "Facility Energy & Utility Operations",
+      "evidence": "58-acre complex with variable occupancy between peak expo days and non-event periods.",
+      "url": "https://indiaexpomart.com",
+      "confidence": "Low",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Sub-meter telemetry & predictive HVAC scheduling tied to hall occupancy.",
+      "question": "Do you already have automated hall-level energy and HVAC telemetry, or are utilities scheduled manually around event calendars?",
+      "feasibility": "Medium — depends on existing BMS infrastructure"
+    }
+  ],
+  "source_urls": [
+    "https://indiaexpomart.com",
+    "https://www.icpb.in"
+  ]
+}

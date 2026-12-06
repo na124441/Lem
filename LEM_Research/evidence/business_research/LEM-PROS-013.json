@@ -1,0 +1,78 @@
+{
+  "business_id": "LEM-PROS-013",
+  "business_name": "Galgotias College of Engineering & Technology (GCET)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 1, Knowledge Park II, Greater Noida, UP 201310",
+    "official_website": "https://galgotiacollege.edu",
+    "official_email": "admissions@galgotiacollege.edu; registrar@galgotiacollege.edu",
+    "official_phone": "0120-4513800; +91-7303382061; +91-7303382063",
+    "decision_maker_name": "Dr. Mohd. Asim Qadri; Suneel Galgotia; Dr. Dhruv Galgotia",
+    "decision_maker_designation": "Director - GCET (Dr. Mohd. Asim Qadri); Chairman - GEI (Suneel Galgotia); CEO - GEI (Dr. Dhruv Galgotia)",
+    "decision_maker_email": "director@galgotiacollege.edu",
+    "contact_source": "Official website (galgotiacollege.edu)",
+    "contact_verification": "Verified via official galgotiacollege.edu contact and leadership pages"
+  },
+  "operational_profile": {
+    "description": "Private engineering and management college at Plot No. 1, Knowledge Park II affiliated with AKTU (distinct legal/campus entity from Galgotias University on Yamuna Expressway, though part of Galgotias Educational Institutions). Features NBA-accredited core engineering branches and NIRF 201-300 Engineering band ranking.",
+    "industry": "Higher Education (Engineering & Technology)",
+    "scale": "Large (4,000-5,000+ engineering and PG students across large sanctioned B.Tech/MCA/MBA intakes)",
+    "technology_maturity": "High (Uses integrated campus ERP, ActiLearn Moodle LMS, and dedicated faculty coordinators for AKTU ERP & Attendance Management System)",
+    "notes": "Heavy operational focus on AKTU compliance, NBA accreditation documentation, high-volume placement drives, and shared brand/IT infrastructure with the broader Galgotias Educational Institutions group."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 14,
+    "ev": 6,
+    "loc": 5,
+    "total": 76,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (director@galgotiacollege.edu) + Phone (0120-4513800)",
+  "hypotheses": [
+    {
+      "id": "HYP-013-1",
+      "problem": "Dual reporting overhead reconciling internal campus ERP/ActiLearn LMS attendance and internal marks with AKTU's external ERP & AMS portals",
+      "process": "LMS/ERP Data Synchronization",
+      "evidence": "Heavy operational focus on AKTU compliance, NBA accreditation documentation, high-volume placement drives, and shared brand/IT infrastructure with the broader Galgotias Educational Institutions group.",
+      "url": "https://galgotiacollege.edu",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: dual reporting overhead reconciling internal campus erp/actilearn lms attendance and internal marks with aktu's external erp & ams portals",
+      "question": "During your day-to-day operations at Galgotias College of Engineering & Technology (GCET), how does your team currently handle dual reporting overhead reconciling internal campus erp/actilearn lms attendance and internal marks with aktu's external erp & ams portals?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-013-2",
+      "problem": "High-volume training & placement scheduling, mock-assessment tracking, and recruiter slot coordination across 4,000+ students",
+      "process": "Accreditation & OBE Automation",
+      "evidence": "Heavy operational focus on AKTU compliance, NBA accreditation documentation, high-volume placement drives, and shared brand/IT infrastructure with the broader Galgotias Educational Institutions group.",
+      "url": "https://galgotiacollege.edu",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: high-volume training & placement scheduling, mock-assessment tracking, and recruiter slot coordination across 4,000+ students",
+      "question": "During your day-to-day operations at Galgotias College of Engineering & Technology (GCET), how does your team currently handle high-volume training & placement scheduling, mock-assessment tracking, and recruiter slot coordination across 4,000+ students?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-013-3",
+      "problem": "NBA outcome-based education (OBE) CO-PO attainment calculation and laboratory equipment audit documentation",
+      "process": "Placement Operations",
+      "evidence": "Heavy operational focus on AKTU compliance, NBA accreditation documentation, high-volume placement drives, and shared brand/IT infrastructure with the broader Galgotias Educational Institutions group.",
+      "url": "https://galgotiacollege.edu",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: nba outcome-based education (obe) co-po attainment calculation and laboratory equipment audit documentation",
+      "question": "During your day-to-day operations at Galgotias College of Engineering & Technology (GCET), how does your team currently handle nba outcome-based education (obe) co-po attainment calculation and laboratory equipment audit documentation?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://galgotiacollege.edu"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-038",
+  "business_name": "Global Music Institute",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "7A, Knowledge Park III, Greater Noida, UP 201310",
+    "official_website": "https://globalmusicinstitute.in/",
+    "official_email": "admissions@globalmusicinstitute.in; info@globalmusicinstitute.in; hr@globalmusicinstitute.in",
+    "official_phone": "+91 8447239949; +91 9999259695",
+    "decision_maker_name": "Aditya Balani (Co-Founder & Academic Director); Tarun Balani (Co-Founder)",
+    "decision_maker_designation": "Co-Founder & Academic Director / Co-Founder",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (globalmusicinstitute.in) & Balani Group profile",
+    "contact_verification": "Verified directly on globalmusicinstitute.in"
+  },
+  "operational_profile": {
+    "description": "Specialized contemporary music school located at 7A, Sardar Fateh Singh Road, Knowledge Park III, Greater Noida, founded by Berklee College of Music alumni. Offers boutique cohort-based full-time music programs, summer camps, and 4-week online short courses (vocals, guitar, fusion composition).",
+    "industry": "Educational Institutions / Contemporary Music School",
+    "scale": "Small (Boutique cohort-based enrollment for personalized studio and ensemble instruction)",
+    "technology_maturity": "Medium (Official website, Moodle-backed Learning Management System, and online short-course delivery)",
+    "notes": "Runs both physical studio/ensemble cohorts in KP-III and 4-week remote online courses using Moodle; high operational touch around studio/instrument scheduling and ensemble bookings."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 13,
+    "imp": 15,
+    "acc": 13,
+    "ev": 11,
+    "loc": 5,
+    "total": 75,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (admissions@globalmusicinstitute.in) + Phone (+91 8447239949)",
+  "hypotheses": [
+    {
+      "id": "HYP-038-1",
+      "problem": "Scheduling shared rehearsal studios, recording rooms, and specialized musical instruments across overlapping student ensembles",
+      "process": "Studio & Practice Room Booking Engine",
+      "evidence": "Runs both physical studio/ensemble cohorts in KP-III and 4-week remote online courses using Moodle; high operational touch around studio/instrument scheduling and ensemble bookings.",
+      "url": "https://globalmusicinstitute.in/",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: scheduling shared rehearsal studios, recording rooms, and specialized musical instruments across overlapping student ensembles",
+      "question": "During your day-to-day operations at Global Music Institute, how does your team currently handle scheduling shared rehearsal studios, recording rooms, and specialized musical instruments across overlapping student ensembles?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-038-2",
+      "problem": "Tracking instrument loan/maintenance logs and studio equipment inventory",
+      "process": "Music Instrument Asset & Maintenance Tracker",
+      "evidence": "Runs both physical studio/ensemble cohorts in KP-III and 4-week remote online courses using Moodle; high operational touch around studio/instrument scheduling and ensemble bookings.",
+      "url": "https://globalmusicinstitute.in/",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: tracking instrument loan/maintenance logs and studio equipment inventory",
+      "question": "During your day-to-day operations at Global Music Institute, how does your team currently handle tracking instrument loan/maintenance logs and studio equipment inventory?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-038-3",
+      "problem": "Coordinating audition video submissions, jury evaluations, and hybrid Moodle onboarding for short-course vs. full-time students",
+      "process": "Audition & Cohort Onboarding Pipeline",
+      "evidence": "Runs both physical studio/ensemble cohorts in KP-III and 4-week remote online courses using Moodle; high operational touch around studio/instrument scheduling and ensemble bookings.",
+      "url": "https://globalmusicinstitute.in/",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: coordinating audition video submissions, jury evaluations, and hybrid moodle onboarding for short-course vs. full-time students",
+      "question": "During your day-to-day operations at Global Music Institute, how does your team currently handle coordinating audition video submissions, jury evaluations, and hybrid moodle onboarding for short-course vs. full-time students?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://globalmusicinstitute.in/",
+    "https://www.balanigroup.com"
+  ]
+}

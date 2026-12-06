@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-001",
+  "business_name": "Ratan Medicos Pvt. Ltd.",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Shop No. 11, Lagerstroemia Shopping Centre, near Kailash Hospital / Institutional Area, Knowledge Park II, Greater Noida, UP 201310",
+    "official_website": "Not Found (Active on IndiaMART, Tradeindia, Justdial, Magicpin)",
+    "official_email": "Not Found",
+    "official_phone": "+91-9891649932; +91-8047691174; +91-8800965151",
+    "decision_maker_name": "Ravinder Kumar Garg; Sanjay Kumar Garg",
+    "decision_maker_designation": "Directors (Corporate / GST Records)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Phone & Directors Verified via public directories/MCA; Email Not Found"
+  },
+  "operational_profile": {
+    "description": "Retail and wholesale pharmacy & medical equipment supplier operating multiple outlets in Greater Noida (Knowledge Park II main branch near Kailash Hospital, Omega I near Yatharth Hospital, and listings in KP I / Alpha 2), supplying prescription medicines, Ayurvedic products, surgical & ICU equipment, and home delivery.",
+    "industry": "Healthcare & Retail/Wholesale Pharmacy",
+    "scale": "Small-Medium (Multi-branch local private limited company)",
+    "technology_maturity": "Low-Medium (No standalone website; relies on B2B/local listing portals and phone/counter sales)",
+    "notes": "Operates both retail counter sales (8 AM–10 PM) and wholesale/institutional surgical & medical device supply across at least 2–4 Greater Noida touchpoints. Note: Original CSV inferred patient-queue friction, whereas actual operations center on multi-branch pharmacy/surgical inventory, expiry tracking, and wholesale/B2B order intake."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 11,
+    "ev": 11,
+    "loc": 5,
+    "total": 83,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-9891649932) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-001-1",
+      "problem": "Multi-branch SKU, batch & expiry (FEFO) inventory synchronization across KP II, Omega I, and wholesale stock",
+      "process": "Inventory & Expiry Management",
+      "evidence": "Operates multiple Greater Noida branches (KP II near Kailash Hospital, Omega I near Yatharth Hospital) handling both prescription drugs and surgical equipment without a unified web portal.",
+      "url": "https://www.justdial.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Lightweight multi-branch inventory visibility & near-expiry alert dashboard integrated with existing billing POS.",
+      "question": "How do you currently check real-time stock and near-expiry batches across your Knowledge Park II and Omega I counters before committing wholesale or home-delivery orders?",
+      "feasibility": "High — straightforward POS export / lightweight sync tool"
+    },
+    {
+      "id": "HYP-001-2",
+      "problem": "Fragmented B2B/institutional & local delivery order intake across IndiaMART, Tradeindia, phone, and WhatsApp",
+      "process": "Order Intake & Fulfillment",
+      "evidence": "Maintains active catalog listings on IndiaMART and Tradeindia alongside retail home delivery with no standalone ordering website.",
+      "url": "https://www.indiamart.com",
+      "confidence": "Medium",
+      "category": "Systems Integration",
+      "intervention": "Unified inquiry-to-quote tracker consolidating IndiaMART/WhatsApp requests with availability lookup and dispatch status.",
+      "question": "When bulk surgical or institutional inquiries arrive via IndiaMART or WhatsApp, how much manual back-and-forth is needed to confirm stock and dispatch?",
+      "feasibility": "High — low-cost workflow & WhatsApp/portal integration"
+    },
+    {
+      "id": "HYP-001-3",
+      "problem": "Supplier reorder forecasting across fast-moving retail drugs vs slower surgical/ICU capital items",
+      "process": "Procurement & Working Capital Management",
+      "evidence": "Wide catalog spanning daily OTC/Rx medicines, Ayurvedic brands, wheelchairs, and ICU equipment.",
+      "url": "https://www.indiamart.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Automated weekly reorder & dead-stock analytics built on historical sales/purchase CSV exports.",
+      "question": "How do you decide reorder quantities between high-turn medicines and higher-value surgical devices without tying up excess capital?",
+      "feasibility": "High — reporting layer over existing billing exports"
+    }
+  ],
+  "source_urls": [
+    "https://www.indiamart.com",
+    "https://www.justdial.com",
+    "https://www.piceapp.com",
+    "https://www.idbf.in",
+    "https://greaternoidaweb.com"
+  ]
+}

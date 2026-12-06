@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-061",
+  "business_name": "City Medical Center (Alpha 1)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Alpha 1 Commercial Belt, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91-8800237333",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found (Associated consulting physicians include Dr. Gunjan Kishor Sharma, Dr. Pradeep Sethi, Dr. Anjali Vaish)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "magicpin.in; practo.com; justdial.com; eka.care",
+    "contact_verification": "Partially Verified (address at Tradex Tower-I Shop 202-204 Alpha 1 and mobile number verified; no official website, email, or registered owner published)"
+  },
+  "operational_profile": {
+    "description": "Multi-specialty polyclinic (also listed as City Medical & Fertility Center) operating out of Shop No. 202-204, Tradex Tower-I, Alpha 1 Commercial Belt, Greater Noida, hosting consulting specialists across Internal Medicine/Cardiology, Dermatology, and Gynecology/Fertility.",
+    "industry": "Clinics & Healthcare Providers / Polyclinic",
+    "scale": "Small",
+    "technology_maturity": "Low-Medium",
+    "notes": "Has no standalone website or official public email; appointment discovery and booking depend on third-party aggregators (Practo, Lybrate, Eka Care, Justdial, Magicpin) under individual doctors' profiles."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 13,
+    "imp": 16,
+    "acc": 8,
+    "ev": 14,
+    "loc": 5,
+    "total": 76,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-8800237333) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-061-1",
+      "problem": "Siloed appointment calendars across multiple visiting/resident specialists booked via separate aggregators (Practo, Lybrate, phone).",
+      "process": "Unified Multi-Doctor Appointment & Queue System",
+      "evidence": "Has no standalone website or official public email; appointment discovery and booking depend on third-party aggregators (Practo, Lybrate, Eka Care, Justdial, Magicpin) under individual doctors' profiles.",
+      "url": "https://www.practo.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: siloed appointment calendars across multiple visiting/resident specialists booked via separate aggregators (practo, lybrate, phone).",
+      "question": "During your day-to-day operations at City Medical Center (Alpha 1), how does your team currently handle siloed appointment calendars across multiple visiting/resident specialists booked via separate aggregators (practo, lybrate, phone)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-061-2",
+      "problem": "No centralized electronic medical record (EMR) or automated patient follow-up system owned by the clinic.",
+      "process": "Lightweight Clinic EMR",
+      "evidence": "Has no standalone website or official public email; appointment discovery and booking depend on third-party aggregators (Practo, Lybrate, Eka Care, Justdial, Magicpin) under individual doctors' profiles.",
+      "url": "https://www.practo.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: no centralized electronic medical record (emr) or automated patient follow-up system owned by the clinic.",
+      "question": "During your day-to-day operations at City Medical Center (Alpha 1), how does your team currently handle no centralized electronic medical record (emr) or automated patient follow-up system owned by the clinic?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-061-3",
+      "problem": "Dependence on third-party platforms for patient acquisition without direct digital intake or billing visibility.",
+      "process": "Direct WhatsApp/Web Booking Portal",
+      "evidence": "Has no standalone website or official public email; appointment discovery and booking depend on third-party aggregators (Practo, Lybrate, Eka Care, Justdial, Magicpin) under individual doctors' profiles.",
+      "url": "https://www.practo.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: dependence on third-party platforms for patient acquisition without direct digital intake or billing visibility.",
+      "question": "During your day-to-day operations at City Medical Center (Alpha 1), how does your team currently handle dependence on third-party platforms for patient acquisition without direct digital intake or billing visibility?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.practo.com",
+    "https://www.eka.care",
+    "https://magicpin.in",
+    "https://www.justdial.com"
+  ]
+}

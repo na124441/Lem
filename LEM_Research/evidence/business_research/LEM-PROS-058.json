@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-058",
+  "business_name": "360 Diagnostic & Health Services",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Ground Floor, Shop No. 21, Shopping Complex, SDS NRI Residency, Omega II, Greater Noida, UP 201315",
+    "official_website": "http://www.360healthservices.com",
+    "official_email": "Not Found",
+    "official_phone": "+91-120-4224797; +91-7669300052",
+    "decision_maker_name": "Dr. Jatinder Bhatia",
+    "decision_maker_designation": "Founder Director & Chairperson (360 Diagnostic & Health Services Pvt. Ltd.)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "magicpin.in; doctorc.in; docplexus.com; caho.in",
+    "contact_verification": "Partially Verified (branch address at GF-21 SDS NRI Residency Omega II and network phones verified; branch-specific email not confirmed on official portal)"
+  },
+  "operational_profile": {
+    "description": "Diagnostic center and sample collection branch at Ground Floor, Shop No. 21, Shopping Complex, SDS NRI Residency, Omega II, Greater Noida (open 10:00 AM - 10:00 PM), linked to 360 Diagnostic & Health Services Pvt. Ltd. whose main Noida laboratory is at C-1/2, Sector 31, Noida.",
+    "industry": "Clinics & Healthcare Providers / Diagnostic Services",
+    "scale": "Small branch within a regional NCR diagnostic network",
+    "technology_maturity": "Low-Medium",
+    "notes": "Relies on directory listings (Magicpin, Justdial, DoctorC) for local discovery while routing diagnostic processing through its Sector 31 Noida hub. An unconfirmed corporate email (info@360health.com) appeared in third-party Scribd documents, so official email is marked Not Found."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 13,
+    "imp": 16,
+    "acc": 11,
+    "ev": 14,
+    "loc": 5,
+    "total": 79,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-120-4224797) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-058-1",
+      "problem": "Sample transit tracking and turnaround-time (TAT) visibility delays between the Omega II collection center and the Sector 31 Noida processing lab.",
+      "process": "Sample Logistics & Hub-Spoke LIS Sync",
+      "evidence": "Relies on directory listings (Magicpin, Justdial, DoctorC) for local discovery while routing diagnostic processing through its Sector 31 Noida hub. An unconfirmed corporate email (info@360health.com) appeared in third-party Scribd documents, so official email is marked Not Found.",
+      "url": "http://www.360healthservices.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: sample transit tracking and turnaround-time (tat) visibility delays between the omega ii collection center and the sector 31 noida processing lab.",
+      "question": "During your day-to-day operations at 360 Diagnostic & Health Services, how does your team currently handle sample transit tracking and turnaround-time (tat) visibility delays between the omega ii collection center and the sector 31 noida processing lab?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-058-2",
+      "problem": "Manual patient queue handling, report dispatch follow-ups, and inquiry routing across shared network phone lines.",
+      "process": "Automated Lab Report Delivery",
+      "evidence": "Relies on directory listings (Magicpin, Justdial, DoctorC) for local discovery while routing diagnostic processing through its Sector 31 Noida hub. An unconfirmed corporate email (info@360health.com) appeared in third-party Scribd documents, so official email is marked Not Found.",
+      "url": "http://www.360healthservices.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual patient queue handling, report dispatch follow-ups, and inquiry routing across shared network phone lines.",
+      "question": "During your day-to-day operations at 360 Diagnostic & Health Services, how does your team currently handle manual patient queue handling, report dispatch follow-ups, and inquiry routing across shared network phone lines?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-058-3",
+      "problem": "Weak direct digital booking funnel forcing reliance on third-party aggregators like Magicpin, Justdial, and DoctorC.",
+      "process": "Direct Booking Web/WhatsApp Portal",
+      "evidence": "Relies on directory listings (Magicpin, Justdial, DoctorC) for local discovery while routing diagnostic processing through its Sector 31 Noida hub. An unconfirmed corporate email (info@360health.com) appeared in third-party Scribd documents, so official email is marked Not Found.",
+      "url": "http://www.360healthservices.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: weak direct digital booking funnel forcing reliance on third-party aggregators like magicpin, justdial, and doctorc.",
+      "question": "During your day-to-day operations at 360 Diagnostic & Health Services, how does your team currently handle weak direct digital booking funnel forcing reliance on third-party aggregators like magicpin, justdial, and doctorc?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "http://www.360healthservices.com",
+    "https://magicpin.in",
+    "https://www.doctorc.in",
+    "https://docplexus.com"
+  ]
+}

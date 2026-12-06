@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-088",
+  "business_name": "Candour Print Solutions",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "G-147, Ground Floor, Sector 63, Noida, UP 201301",
+    "official_website": "https://candourprint.com",
+    "official_email": "Not Found",
+    "official_phone": "+91-8047637530, +91-8076993759",
+    "decision_maker_name": "Vinay Amrit Sharma",
+    "decision_maker_designation": "Proprietor / CEO",
+    "decision_maker_email": "Not Found",
+    "contact_source": "candourprint.com, indiamart.com, tradeindia.com",
+    "contact_verification": "Verified via official IndiaMART-backed domain (candourprint.com) and TradeIndia listing"
+  },
+  "operational_profile": {
+    "description": "Established in 2020 at G-147 Ground Floor, Sector 63, Noida, Candour Print Solutions is a B2B trader and distributor supplying offset printing and packaging raw materials and consumables—including Kinyo/Yokomushi rubber blankets, thermal CTP/UV CTCP/PS plates, Technova printing chemicals, hot-melt animal jelly glues, creasing matrices, rigid box corner tapes, stitching wire/thread, and offset press spares.",
+    "industry": "Offset Printing Consumables & Raw Material Distribution",
+    "scale": "Small",
+    "technology_maturity": "Low-Medium",
+    "notes": "Operates in a dense printing cluster (Sector 63 Noida) supplying nearby presses and converters. Digital presence consists of an IndiaMART-hosted catalog site (`candourprint.com`) with virtual/mobile numbers and no publicly listed official email address."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 14,
+    "imp": 17,
+    "acc": 11,
+    "ev": 14,
+    "loc": 4,
+    "total": 82,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-8047637530) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-088-1",
+      "problem": "Multi-SKU stock and batch/shelf-life management across adhesives, chemical washes, blankets, and plate formats",
+      "process": "B2B Distribution ERP / Inventory Sync",
+      "evidence": "Operates in a dense printing cluster (Sector 63 Noida) supplying nearby presses and converters. Digital presence consists of an IndiaMART-hosted catalog site (`candourprint.com`) with virtual/mobile numbers and no publicly listed official email address.",
+      "url": "https://candourprint.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: multi-sku stock and batch/shelf-life management across adhesives, chemical washes, blankets, and plate formats",
+      "question": "During your day-to-day operations at Candour Print Solutions, how does your team currently handle multi-sku stock and batch/shelf-life management across adhesives, chemical washes, blankets, and plate formats?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-088-2",
+      "problem": "Manual WhatsApp/phone order intake, credit-limit checks, and dispatch/POD reconciliation for local Sector 63 press deliveries",
+      "process": "POD & Dispatch Tracking",
+      "evidence": "Operates in a dense printing cluster (Sector 63 Noida) supplying nearby presses and converters. Digital presence consists of an IndiaMART-hosted catalog site (`candourprint.com`) with virtual/mobile numbers and no publicly listed official email address.",
+      "url": "https://candourprint.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual whatsapp/phone order intake, credit-limit checks, and dispatch/pod reconciliation for local sector 63 press deliveries",
+      "question": "During your day-to-day operations at Candour Print Solutions, how does your team currently handle manual whatsapp/phone order intake, credit-limit checks, and dispatch/pod reconciliation for local sector 63 press deliveries?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-088-3",
+      "problem": "Lack of self-serve B2B reorder portal and automated GST invoicing sync for repeat press consumables",
+      "process": "Automated Order Intake",
+      "evidence": "Operates in a dense printing cluster (Sector 63 Noida) supplying nearby presses and converters. Digital presence consists of an IndiaMART-hosted catalog site (`candourprint.com`) with virtual/mobile numbers and no publicly listed official email address.",
+      "url": "https://candourprint.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: lack of self-serve b2b reorder portal and automated gst invoicing sync for repeat press consumables",
+      "question": "During your day-to-day operations at Candour Print Solutions, how does your team currently handle lack of self-serve b2b reorder portal and automated gst invoicing sync for repeat press consumables?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://candourprint.com",
+    "https://www.indiamart.com",
+    "https://www.tradeindia.com"
+  ]
+}

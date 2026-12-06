@@ -1,0 +1,67 @@
+{
+  "business_id": "LEM-PROS-009",
+  "business_name": "ExpoInn Greater Noida",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park II, near India Expo Centre & Mart, Greater Noida, UP",
+    "official_website": "https://www.expoinn.com",
+    "official_email": "gm@expoinn.com; info@expoinn.com; reservations@expoinn.com",
+    "official_phone": "+91 120 6966555; +91 92896 57046; +91 99994 66996 (Banquets)",
+    "decision_maker_name": "Barun Gupta",
+    "decision_maker_designation": "General Manager",
+    "decision_maker_email": "gm@expoinn.com",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Website, GM Name/Email, General/Reservations Emails & Phones Verified"
+  },
+  "operational_profile": {
+    "description": "ExpoInn Suites & Convention — full-service convention hotel situated inside the India Exposition Mart Ltd. complex (Gate No. 11, Plot 25–29, Knowledge Park II), serving exhibition delegates, corporate travelers, and banquet/conference events.",
+    "industry": "Hospitality & Convention Hotel",
+    "scale": "Medium (Convention hotel & banquet property)",
+    "technology_maturity": "Medium-High (Official website with reservations & banquet lines; convention hotel PMS)",
+    "notes": "Exceptionally clear decision-maker accessibility (Barun Gupta, GM, gm@expoinn.com). Positioned physically at Gate 11 of IEML, making occupancy and banquet demand tightly coupled to IEML’s exhibition calendar."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 17,
+    "imp": 16,
+    "acc": 13,
+    "ev": 10,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (gm@expoinn.com) + Phone (+91 120 6966555)",
+  "hypotheses": [
+    {
+      "id": "HYP-009-1",
+      "problem": "Manual corporate/exhibitor group room-block requests, rooming-list changes, and banquet add-on coordination during mega expos",
+      "process": "Group Reservations & Delegate Onboarding",
+      "evidence": "Dedicated separate phone lines for reservations and banquets serving IEML exhibitors/delegates.",
+      "url": "https://www.expoinn.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Self-serve exhibitor group rooming-list & conference-package coordination portal integrated with hotel reservations.",
+      "question": "During major IEML trade shows, how much manual back-and-forth does your reservations desk handle for corporate group rooming lists and last-minute delegate changes?",
+      "feasibility": "High — focused group-booking workflow layer"
+    },
+    {
+      "id": "HYP-009-2",
+      "problem": "Peak-to-trough occupancy volatility between mega expo weeks and off-expo weekdays complicating staffing & F&B procurement",
+      "process": "Demand Forecasting & Resource Planning",
+      "evidence": "Convention hotel inside IEML complex experiences extreme event-driven occupancy swings.",
+      "url": "https://www.expoinn.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "IEML-calendar-aware occupancy, housekeeping, and F&B prep forecasting dashboard.",
+      "question": "How do your housekeeping, F&B, and front-office teams plan temporary staffing and procurement across sudden shifts between expo weeks and quiet periods?",
+      "feasibility": "High — forecasting over PMS + event calendar data"
+    }
+  ],
+  "source_urls": [
+    "https://www.expoinn.com",
+    "https://www.icpb.in"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "business_id": "LEM-PROS-003",
+  "business_name": "Burger Singh (Knowledge Park 2)",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "2, Gautam Buddha Expressway, Knowledge Park 2, Greater Noida, UP 201310",
+    "official_website": "https://www.burgersinghonline.com",
+    "official_email": "listen@burgersinghonline.com (Corporate)",
+    "official_phone": "087671 21212 (CSV store line); +91 9029020888 (Corporate Franchise WhatsApp)",
+    "decision_maker_name": "Unknown (Local Franchisee / Store Manager; Corporate Founders: Kabir Jeet Singh, Nitin Rana)",
+    "decision_maker_designation": "Franchise Owner / Outlet Operations Manager",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Brand Website & Corporate Email Verified; Local Franchisee Owner Unidentified"
+  },
+  "operational_profile": {
+    "description": "Quick-service burger restaurant outlet (Burger Singh, operated by parent company Tipping Mr Pink Pvt. Ltd.) serving dine-in, takeaway, and online delivery in the Knowledge Park / Greater Noida student corridor.",
+    "industry": "Food & Beverage / QSR Chain",
+    "scale": "Small (Local franchise/outlet of national QSR chain)",
+    "technology_maturity": "High (Centralized online ordering, franchise portal, aggregator integrations via parent chain)",
+    "notes": "Parent Tipping Mr Pink Pvt. Ltd. controls core POS and online ordering. Note: District.in also lists an Alpha 1 Greater Noida Burger Singh outlet alongside Knowledge Park 2 — verify whether KP2 is active/operated by the same local franchisee before outreach."
+  },
+  "scoring_100pt": {
+    "eng": 14,
+    "comp": 12,
+    "imp": 11,
+    "acc": 7,
+    "ev": 6,
+    "loc": 4,
+    "total": 54,
+    "priority": "Low priority"
+  },
+  "outreach_status": "CONTACT_IDENTIFIED",
+  "recommended_outreach_channel": "Email (listen@burgersinghonline.com (Corporate)) + Phone (087671 21212 (CSV store line))",
+  "hypotheses": [
+    {
+      "id": "HYP-003-1",
+      "problem": "Franchisee-level payout, discount & commission reconciliation across multiple delivery aggregators",
+      "process": "Financial & Order Reconciliation",
+      "evidence": "Franchised QSR operating in student belt with heavy online aggregator + direct web ordering.",
+      "url": "https://www.burgersinghonline.com",
+      "confidence": "Low",
+      "category": "Data Engineering",
+      "intervention": "Automated weekly aggregator settlement vs POS audit script if franchisee manages P&L independently.",
+      "question": "Does your franchise team track Swiggy/Zomato commissions and prep wastage centrally through corporate tools, or do you reconcile outlet margins manually?",
+      "feasibility": "Medium — depends on franchisor POS data access"
+    },
+    {
+      "id": "HYP-003-2",
+      "problem": "Campus-calendar demand volatility causing peak-hour prep bottlenecks or perishable wastage",
+      "process": "Kitchen Prep & Staffing Scheduling",
+      "evidence": "Located in Knowledge Park 2 surrounded by engineering colleges with sharp semester/event footfall swings.",
+      "url": "https://www.burgersinghonline.com",
+      "confidence": "Low",
+      "category": "AI / Machine Learning",
+      "intervention": "Simple historical day-of-week + college-calendar prep guide.",
+      "question": "How predictable are your peak rush windows around nearby college schedules and fest days?",
+      "feasibility": "Medium — constrained by corporate SOPs"
+    }
+  ],
+  "source_urls": [
+    "https://www.burgersinghonline.com",
+    "https://www.district.in"
+  ]
+}

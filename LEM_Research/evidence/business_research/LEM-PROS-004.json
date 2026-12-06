@@ -1,0 +1,58 @@
+{
+  "business_id": "LEM-PROS-004",
+  "business_name": "Burger King (Expo Plaza)",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CORPORATE_CHAIN",
+    "note": "Corporate-owned Burger King outlet (RBA Ltd.)"
+  },
+  "verified_facts": {
+    "address": "Expo Plaza, Plot No C/03/04, near India Expo Mart Circle, Block A, Knowledge Park II, Greater Noida, UP 201310",
+    "official_website": "https://stores.burgerking.in/",
+    "official_email": "customercare@burgerking.in (Corporate Support)",
+    "official_phone": "+91 8657994233 (Store); 09717049095 (CSV); +91 22-71933099 (Corporate HQ)",
+    "decision_maker_name": "Not Identified (Corporate-owned; RBA HQ in Mumbai)",
+    "decision_maker_designation": "Regional Operations Manager (Corporate HQ)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Store Phone & Corporate HQ Verified; No Local Tech Decision-Maker"
+  },
+  "operational_profile": {
+    "description": "Corporate-owned national QSR restaurant outlet of Burger King India (operated by Restaurant Brands Asia Limited) located at Plot C/03/04, Expo Plaza, Block A, Knowledge Park II.",
+    "industry": "Food & Beverage / Corporate QSR Chain",
+    "scale": "Medium (Corporate-owned outlet of large listed enterprise)",
+    "technology_maturity": "High (Enterprise QSR POS, kitchen display, app & aggregator stack)",
+    "notes": "Burger King outlets in India are corporate-owned and operated by Restaurant Brands Asia Limited (master franchisee), not independent local franchisees. Extremely low likelihood of local store-level engineering engagement."
+  },
+  "scoring_100pt": {
+    "eng": 10,
+    "comp": 13,
+    "imp": 7,
+    "acc": 4,
+    "ev": 3,
+    "loc": 2,
+    "total": 39,
+    "priority": "Research later"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-004-1",
+      "problem": "Temporary expo-crowd queue & surge demand spikes during major IEML exhibitions",
+      "process": "Peak Footfall & Staffing Planning",
+      "evidence": "Located directly at Expo Plaza near India Expo Mart Circle, subject to multi-day trade fair surges.",
+      "url": "https://stores.burgerking.in/",
+      "confidence": "Low",
+      "category": "Other Engineering",
+      "intervention": "Event-calendar staffing alert (likely handled internally by RBA regional team).",
+      "question": "Does corporate planning already account for India Expo Mart event surges, or does the local store manage temporary staffing independently?",
+      "feasibility": "Low — corporate-owned IT/operations lock-in"
+    }
+  ],
+  "source_urls": [
+    "https://stores.burgerking.in/",
+    "https://www.indiacustomercare.com"
+  ]
+}

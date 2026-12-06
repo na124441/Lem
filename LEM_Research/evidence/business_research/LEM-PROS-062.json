@@ -1,0 +1,83 @@
+{
+  "business_id": "LEM-PROS-062",
+  "business_name": "Davaindia Generic Pharmacy (Beta 1)",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "FRANCHISE_CHAIN",
+    "note": "Davaindia franchise pharmacy under Zota Healthcare Ltd."
+  },
+  "verified_facts": {
+    "address": "Shop No. G-56, Plot No. LS-01, Ground Floor, Beta Plaza, Sector Beta 1, Greater Noida, UP",
+    "official_website": "https://www.davaindia.com",
+    "official_email": "care@davaindia.com; info@davaindia.com",
+    "official_phone": "+91-6352339928; 8471-009-009",
+    "decision_maker_name": "Dr. Sujit Paul; Moxesh Ketanbhai Zota; Ketankumar Chandulal Zota",
+    "decision_maker_designation": "Group CEO; Managing Director; Non-Executive Chairman (Zota Healthcare Ltd.); Local Franchise Owner: Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "davaindia.com; indiacustomercare.com; indiatimes.com; zotahealthcare.com",
+    "contact_verification": "Verified (Beta Plaza store address, timings, local phone/WhatsApp +91-6352339928, and Zota Healthcare leadership verified; local franchisee identity not publicly disclosed)"
+  },
+  "operational_profile": {
+    "description": "Franchised retail generic pharmacy store under Zota Healthcare Ltd.'s Davaindia brand, located at Shop No. G-37 to 40 & 56, Ground Floor, Plot No. LS-01, Beta Plaza, Sector Beta 1, Greater Noida (open 9:00 AM - 10:00 PM all days).",
+    "industry": "Clinics & Healthcare Providers / Retail Generic Pharmacy",
+    "scale": "Small local franchise outlet within a national retail chain",
+    "technology_maturity": "Medium",
+    "notes": "Uses corporate store locator and WhatsApp/phone (+91-6352339928) for local customer inquiries and prescription refills. Generic substitution requires matching branded prescriptions to generic molecule equivalents and managing fast-moving/expiry-sensitive SKU stock."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 13,
+    "imp": 16,
+    "acc": 8,
+    "ev": 11,
+    "loc": 5,
+    "total": 73,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (care@davaindia.com) + Phone (+91-6352339928)",
+  "hypotheses": [
+    {
+      "id": "HYP-062-1",
+      "problem": "Manual prescription-to-generic molecule lookup and WhatsApp order intake without automated inventory reservation.",
+      "process": "Pharmacy POS & Expiry/Inventory Alerts",
+      "evidence": "Uses corporate store locator and WhatsApp/phone (+91-6352339928) for local customer inquiries and prescription refills. Generic substitution requires matching branded prescriptions to generic molecule equivalents and managing fast-moving/expiry-sensitive SKU stock.",
+      "url": "https://www.davaindia.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual prescription-to-generic molecule lookup and whatsapp order intake without automated inventory reservation.",
+      "question": "During your day-to-day operations at Davaindia Generic Pharmacy (Beta 1), how does your team currently handle manual prescription-to-generic molecule lookup and whatsapp order intake without automated inventory reservation?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-062-2",
+      "problem": "Batch/expiry tracking, stockout alerts, and replenishment reconciliation with Zota Healthcare's distribution supply chain.",
+      "process": "Prescription-to-Generic Mapping Tool",
+      "evidence": "Uses corporate store locator and WhatsApp/phone (+91-6352339928) for local customer inquiries and prescription refills. Generic substitution requires matching branded prescriptions to generic molecule equivalents and managing fast-moving/expiry-sensitive SKU stock.",
+      "url": "https://www.davaindia.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: batch/expiry tracking, stockout alerts, and replenishment reconciliation with zota healthcare's distribution supply chain.",
+      "question": "During your day-to-day operations at Davaindia Generic Pharmacy (Beta 1), how does your team currently handle batch/expiry tracking, stockout alerts, and replenishment reconciliation with zota healthcare's distribution supply chain?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-062-3",
+      "problem": "Lack of automated chronic-medication refill reminders for repeat Beta 1 neighborhood patients.",
+      "process": "Automated Chronic Refill CRM",
+      "evidence": "Uses corporate store locator and WhatsApp/phone (+91-6352339928) for local customer inquiries and prescription refills. Generic substitution requires matching branded prescriptions to generic molecule equivalents and managing fast-moving/expiry-sensitive SKU stock.",
+      "url": "https://www.davaindia.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: lack of automated chronic-medication refill reminders for repeat beta 1 neighborhood patients.",
+      "question": "During your day-to-day operations at Davaindia Generic Pharmacy (Beta 1), how does your team currently handle lack of automated chronic-medication refill reminders for repeat beta 1 neighborhood patients?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://www.davaindia.com",
+    "https://www.zotahealthcare.com",
+    "https://www.justdial.com"
+  ]
+}

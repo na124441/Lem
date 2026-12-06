@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-035",
+  "business_name": "IIMT Group of Colleges",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://www.iimtindia.net",
+    "official_email": "contact_gn@iimtindia.net",
+    "official_phone": "+91 120 2322655; +91 120 2475000; +91 9911009144; +91 9717015300",
+    "decision_maker_name": "Dr. Mayank Agarwal (Managing Director); Prof. (Dr.) K. K. Paliwal (Group Director, Greater Noida); Prof. (Dr.) S. S. Tyagi (Director, Engineering); Shri Yogesh Mohanji Gupta (Chairman)",
+    "decision_maker_designation": "Managing Director / Group Director / Chairman",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (iimtindia.net) & Greater Noida campus contact records",
+    "contact_verification": "Verified on official IIMT website and institutional directory records"
+  },
+  "operational_profile": {
+    "description": "Multi-college educational campus at Plot No. 19 & 20, Knowledge Park III, Greater Noida (encompassing Engineering, Management, Law, Pharmacy, and Science & Technology colleges) serving over 8,000 students with hundreds of faculty members.",
+    "industry": "Educational Institutions / Multi-Disciplinary College Group",
+    "scale": "Large (8,000+ students across multiple constituent colleges in KP-III)",
+    "technology_maturity": "Medium-High (Dedicated ERP portals for attendance/fees/exam OSM and cloud-based LMS for lecture notes and assignments)",
+    "notes": "Operates multiple constituent colleges under one campus umbrella alongside sister university systems (IIMT Meerut), leading to multiple portal subdomains."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 13,
+    "ev": 11,
+    "loc": 5,
+    "total": 80,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (contact_gn@iimtindia.net) + Phone (+91 120 2322655)",
+  "hypotheses": [
+    {
+      "id": "HYP-035-1",
+      "problem": "Unifying student academic, exam, and placement records across distinct constituent colleges (Engineering, Law, Pharmacy, Management)",
+      "process": "Multi-College ERP Consolidation",
+      "evidence": "Operates multiple constituent colleges under one campus umbrella alongside sister university systems (IIMT Meerut), leading to multiple portal subdomains.",
+      "url": "https://www.iimtindia.net",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: unifying student academic, exam, and placement records across distinct constituent colleges (engineering, law, pharmacy, management)",
+      "question": "During your day-to-day operations at IIMT Group of Colleges, how does your team currently handle unifying student academic, exam, and placement records across distinct constituent colleges (engineering, law, pharmacy, management)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-035-2",
+      "problem": "Tracking practical lab equipment, pharmacy/engineering consumables, and project evaluations across 8,000+ students",
+      "process": "Lab & Workshop Inventory Tracking",
+      "evidence": "Operates multiple constituent colleges under one campus umbrella alongside sister university systems (IIMT Meerut), leading to multiple portal subdomains.",
+      "url": "https://www.iimtindia.net",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: tracking practical lab equipment, pharmacy/engineering consumables, and project evaluations across 8,000+ students",
+      "question": "During your day-to-day operations at IIMT Group of Colleges, how does your team currently handle tracking practical lab equipment, pharmacy/engineering consumables, and project evaluations across 8,000+ students?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-035-3",
+      "problem": "Streamlining inter-departmental value-added workshop attendance and certification tracking",
+      "process": "Placement & Certification Workflow",
+      "evidence": "Operates multiple constituent colleges under one campus umbrella alongside sister university systems (IIMT Meerut), leading to multiple portal subdomains.",
+      "url": "https://www.iimtindia.net",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: streamlining inter-departmental value-added workshop attendance and certification tracking",
+      "question": "During your day-to-day operations at IIMT Group of Colleges, how does your team currently handle streamlining inter-departmental value-added workshop attendance and certification tracking?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.iimtindia.net",
+    "https://collegedunia.com"
+  ]
+}

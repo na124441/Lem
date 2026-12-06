@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-019",
+  "business_name": "Cloudnine Hospital / Fertility Centre (KP1)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CORPORATE_CHAIN",
+    "note": "Cloudnine national hospital chain; centralized IT"
+  },
+  "verified_facts": {
+    "address": "Plot No. 5, Surajpur-Kasna Road, Knowledge Park I, Greater Noida, UP 201308",
+    "official_website": "https://www.cloudninecare.com",
+    "official_email": "info@cloudninecare.com",
+    "official_phone": "+91-9972899728; +91-9972499724",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Branch Center Head / Medical Director (not publicly listed)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (cloudninecare.com)",
+    "contact_verification": "Verified Greater Noida Plot No. 5 Surajpur-Kasna Road branch via cloudninecare.com; local Center Head not publicly indexed"
+  },
+  "operational_profile": {
+    "description": "National specialty maternity, gynecology, fertility, and pediatric hospital chain branch at Plot No. 5, Surajpur-Kasna Road, Knowledge Park I (Pari Chowk), Greater Noida, featuring LDR suites, OTs, PICU, and Level 2 NICU.",
+    "industry": "Healthcare (Maternity, Fertility & Pediatric Specialty Hospital)",
+    "scale": "Medium-Large (Specialty branch of pan-India Cloudnine hospital network with LDR suites, PICU, and Level 2 NICU)",
+    "technology_maturity": "High (Centralized 'It's Our Baby' mobile app for teleconsults, digital medical records/lab reports, package bookings, WhatsApp support channel +91-7619197295, and Cloudnine Mamas community groups)",
+    "notes": "IT, mobile apps, and CRM are centrally governed by Cloudnine corporate headquarters, limiting local branch-level software buying authority."
+  },
+  "scoring_100pt": {
+    "eng": 12,
+    "comp": 19,
+    "imp": 8,
+    "acc": 6,
+    "ev": 4,
+    "loc": 2,
+    "total": 51,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-019-1",
+      "problem": "Centralized call-center/app booking handoffs causing local branch OPD slot synchronization or wait-time mismatches",
+      "process": "Care-Pathway Automation",
+      "evidence": "IT, mobile apps, and CRM are centrally governed by Cloudnine corporate headquarters, limiting local branch-level software buying authority.",
+      "url": "https://www.cloudninecare.com",
+      "confidence": "Low",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: centralized call-center/app booking handoffs causing local branch opd slot synchronization or wait-time mismatches",
+      "question": "During your day-to-day operations at Cloudnine Hospital / Fertility Centre (KP1), how does your team currently handle centralized call-center/app booking handoffs causing local branch opd slot synchronization or wait-time mismatches?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-019-2",
+      "problem": "Personalized prenatal package milestone tracking (nutrition, Lamaze, scans, vaccination reminders) across multi-trimester cohorts",
+      "process": "Branch Slot & Capacity Sync",
+      "evidence": "IT, mobile apps, and CRM are centrally governed by Cloudnine corporate headquarters, limiting local branch-level software buying authority.",
+      "url": "https://www.cloudninecare.com",
+      "confidence": "Low",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: personalized prenatal package milestone tracking (nutrition, lamaze, scans, vaccination reminders) across multi-trimester cohorts",
+      "question": "During your day-to-day operations at Cloudnine Hospital / Fertility Centre (KP1), how does your team currently handle personalized prenatal package milestone tracking (nutrition, lamaze, scans, vaccination reminders) across multi-trimester cohorts?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-019-3",
+      "problem": "Insurance/corporate maternity package pre-approval and itemized discharge billing transparency",
+      "process": "Billing Transparency",
+      "evidence": "IT, mobile apps, and CRM are centrally governed by Cloudnine corporate headquarters, limiting local branch-level software buying authority.",
+      "url": "https://www.cloudninecare.com",
+      "confidence": "Low",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: insurance/corporate maternity package pre-approval and itemized discharge billing transparency",
+      "question": "During your day-to-day operations at Cloudnine Hospital / Fertility Centre (KP1), how does your team currently handle insurance/corporate maternity package pre-approval and itemized discharge billing transparency?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.cloudninecare.com"
+  ]
+}

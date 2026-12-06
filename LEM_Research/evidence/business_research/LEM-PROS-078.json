@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-078",
+  "business_name": "Vedanshi Industries (PEB)",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "H-25, Site-C, UPSIDC Surajpur Industrial Area, Greater Noida, UP 201306",
+    "official_website": "https://www.vedanshipeb.com",
+    "official_email": "VedanshiIndu@gmail.com, Vikassharma.1618@gmail.com, pebmanufactures05@gmail.com",
+    "official_phone": "+91 9870340080, +91 8384802066",
+    "decision_maker_name": "Vikas Sharma",
+    "decision_maker_designation": "Director / Key Management",
+    "decision_maker_email": "Vikassharma.1618@gmail.com",
+    "contact_source": "Official website (vedanshipeb.com), IndiaMART, PEBManufacturers",
+    "contact_verification": "Verified via official website vedanshipeb.com (full name: Vedanshi Industries India Private Limited; co-listed management contact: Prashant Sharma)"
+  },
+  "operational_profile": {
+    "description": "Pre-Engineered Steel Building (PEB) and heavy structural steel fabricator (established ~2020) at H-25, Site-C, UPSIDC Surajpur Industrial Area, Greater Noida. Manufactures and erects PEB sheds, Z & C purlins, metal decking sheets, crimp curve sheets, and mezzanine floors with ~30 employees and 150–800 tons/month capacity.",
+    "industry": "Manufacturing & Industrial Suppliers (PEB & Structural Steel Fabrication)",
+    "scale": "Medium",
+    "technology_maturity": "Low-Medium",
+    "notes": "Project-driven fabrication and site-erection business using personal/Gmail addresses for corporate inquiries. High raw-steel price volatility and project-milestone billing complexity."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 15,
+    "loc": 5,
+    "total": 90,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (Vikassharma.1618@gmail.com) + Phone (+91 9870340080, +91 8384802066)",
+  "hypotheses": [
+    {
+      "id": "HYP-078-1",
+      "problem": "Steel tonnage estimation, scrap/offcut tracking, and project-wise BOM costing amid fluctuating HR/CR coil prices",
+      "process": "Project BOM & Steel Tonnage Costing",
+      "evidence": "Project-driven fabrication and site-erection business using personal/Gmail addresses for corporate inquiries. High raw-steel price volatility and project-milestone billing complexity.",
+      "url": "https://www.vedanshipeb.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: steel tonnage estimation, scrap/offcut tracking, and project-wise bom costing amid fluctuating hr/cr coil prices",
+      "question": "During your day-to-day operations at Vedanshi Industries (PEB), how does your team currently handle steel tonnage estimation, scrap/offcut tracking, and project-wise bom costing amid fluctuating hr/cr coil prices?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-078-2",
+      "problem": "Synchronizing shop-floor cutting/welding fabrication lots with site erection readiness and multi-site crane/crew scheduling",
+      "process": "Fabrication-to-Site Dispatch Sync",
+      "evidence": "Project-driven fabrication and site-erection business using personal/Gmail addresses for corporate inquiries. High raw-steel price volatility and project-milestone billing complexity.",
+      "url": "https://www.vedanshipeb.com",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: synchronizing shop-floor cutting/welding fabrication lots with site erection readiness and multi-site crane/crew scheduling",
+      "question": "During your day-to-day operations at Vedanshi Industries (PEB), how does your team currently handle synchronizing shop-floor cutting/welding fabrication lots with site erection readiness and multi-site crane/crew scheduling?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-078-3",
+      "problem": "Drawing approval tracking and milestone invoicing/retention reconciliation with industrial construction contractors",
+      "process": "Project Milestone & Billing Workflow",
+      "evidence": "Project-driven fabrication and site-erection business using personal/Gmail addresses for corporate inquiries. High raw-steel price volatility and project-milestone billing complexity.",
+      "url": "https://www.vedanshipeb.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: drawing approval tracking and milestone invoicing/retention reconciliation with industrial construction contractors",
+      "question": "During your day-to-day operations at Vedanshi Industries (PEB), how does your team currently handle drawing approval tracking and milestone invoicing/retention reconciliation with industrial construction contractors?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.vedanshipeb.com",
+    "https://www.indiamart.com",
+    "https://pebmanufacturers.in"
+  ]
+}

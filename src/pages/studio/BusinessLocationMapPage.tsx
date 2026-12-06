@@ -19,7 +19,6 @@ import {
 } from 'lucide-react';
 import { getSupabaseClient } from '@/db/supabaseClient';
 import { useAuth } from '@/context/AuthContext';
-import businessesJson from '../../../research/businesses.json';
 
 interface MapBusiness {
   business_id: string;
@@ -90,11 +89,12 @@ function distanceKmBetween(
 
 export function BusinessLocationMapPage() {
   const navigate = useNavigate();
-  const { authUser, profile } = useAuth();
+  const { authLoading, authUser, profile } = useAuth();
   const isAdmin = Boolean(authUser && profile?.role === 'survey_admin');
 
   const [businesses, setBusinesses] = useState<MapBusiness[]>([]);
   const [loading, setLoading] = useState(true);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [suitabilityFilter, setSuitabilityFilter] = useState('');
   const [tierFilter, setTierFilter] = useState('');
@@ -119,40 +119,50 @@ export function BusinessLocationMapPage() {
   const itemRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   useEffect(() => {
-    const fallbackRows = (businessesJson as unknown as MapBusiness[]).filter(
-      (b) => b.latitude !== null && b.longitude !== null
-    );
+    let active = true;
+    async function load() {
+      if (authLoading) return;
+      if (!isAdmin) {
+        if (active) {
+          setBusinesses([]);
+          setSelected(null);
+          setLoading(false);
+        }
+        return;
+      }
 
-    if (!isAdmin) {
-      setBusinesses(fallbackRows);
-      if (fallbackRows.length > 0) setSelected(fallbackRows[0]);
-      setLoading(false);
-      return;
-    }
+      const supabase = getSupabaseClient();
+      if (!supabase) {
+        if (active) {
+          setErrorMsg('Supabase is not configured. Private prospect map requires admin authentication.');
+          setLoading(false);
+        }
+        return;
+      }
 
-    const supabase = getSupabaseClient();
-    if (!supabase) {
-      setBusinesses(fallbackRows);
-      if (fallbackRows.length > 0) setSelected(fallbackRows[0]);
-      setLoading(false);
-      return;
-    }
-
-    supabase
-      .from('prospect_businesses')
-      .select(
-        'business_id,business_name,category,subcategory,tier,locality,address,latitude,longitude,website,public_business_contact,operational_profile,lem_suitability,prospect_priority_score,founder_field_score,paid_project_probability,evidence_quality'
-      )
-      .then(({ data }) => {
-        const rows = ((data as MapBusiness[]) ?? []).filter(
-          (b) => b.latitude !== null && b.longitude !== null
+      const { data, error } = await supabase
+        .from('prospect_businesses')
+        .select(
+          'business_id,business_name,category,subcategory,tier,locality,address,latitude,longitude,website,public_business_contact,operational_profile,lem_suitability,prospect_priority_score,founder_field_score,paid_project_probability,evidence_quality'
         );
-        const finalRows = rows.length > 0 ? rows : fallbackRows;
-        setBusinesses(finalRows);
-        if (finalRows.length > 0) setSelected(finalRows[0]);
+      if (!active) return;
+      if (error) {
+        setErrorMsg(error.message);
         setLoading(false);
-      });
-  }, [isAdmin]);
+        return;
+      }
+      const rows = ((data as MapBusiness[]) ?? []).filter(
+        (b) => b.latitude !== null && b.longitude !== null
+      );
+      setBusinesses(rows);
+      if (rows.length > 0) setSelected(rows[0]);
+      setLoading(false);
+    }
+    void load();
+    return () => {
+      active = false;
+    };
+  }, [authLoading, isAdmin]);
 
   const categories = useMemo(() => {
     return Array.from(new Set(businesses.map((b) => b.category))).sort();
@@ -390,6 +400,38 @@ export function BusinessLocationMapPage() {
       { enableHighAccuracy: true, timeout: 8000 }
     );
   };
+
+  if (authLoading) {
+    return (
+      <div className="flex h-screen items-center justify-center bg-[#09090B] text-xs text-zinc-400">
+        Verifying administrative session...
+      </div>
+    );
+  }
+
+  if (!isAdmin) {
+    return (
+      <div className="flex h-screen items-center justify-center bg-[#09090B] p-6 text-zinc-100">
+        <div className="max-w-md space-y-3 rounded-[22px] border border-white/10 bg-[#151713] p-6 text-center">
+          <ShieldCheck className="mx-auto h-8 w-8 text-[#FACC15]" />
+          <h1 className="text-lg font-bold">Private Prospect Map — Admin Only</h1>
+          <p className="text-xs text-zinc-400">
+            Field prospect coordinates and BTNA intelligence are restricted to authorized LEM administrators.
+          </p>
+          {errorMsg && <p className="text-xs text-rose-400">{errorMsg}</p>}
+          <div className="pt-2">
+            <button
+              type="button"
+              onClick={() => navigate('/gigs')}
+              className="rounded-full bg-[#CCF033] px-4 py-2 text-xs font-bold text-[#111310]"
+            >
+              Go to Public Marketplace
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="h-[100dvh] w-full bg-[#09090B] text-zinc-100 md:h-screen md:p-3">

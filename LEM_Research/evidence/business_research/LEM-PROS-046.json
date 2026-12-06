@@ -1,0 +1,82 @@
+{
+  "business_id": "LEM-PROS-046",
+  "business_name": "Cafe Pride",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "https://www.pridehotel.com",
+    "official_email": "reservations.greaternoida@pridepremier.com; gm@pridegreaternoida.com",
+    "official_phone": "+91 92170 03991; +91 92173 35072",
+    "decision_maker_name": "Lovely Rajvansh (Operations Manager); R.K. Tandon (Owner, Shivay LLP); Atul Upadhyay (Executive Director, Pride Hotels Group)",
+    "decision_maker_designation": "Operations Manager (On-site) / Property Owner / Executive Director",
+    "decision_maker_email": "gm@pridegreaternoida.com (GM desk email; personal email of named managers Not Found)",
+    "contact_source": "Pride Hotels official site (pridehotel.com), SubahTimes, HotelierIndia, CinUniverse, IndiaCustomerCare",
+    "contact_verification": "Property phone numbers, reservation email, and GM desk email verified across Pride Hotel site and hospitality directories; on-site Operations Manager Lovely Rajvansh and property owner R.K. Tandon (Shivay LLP) verified via trade press."
+  },
+  "operational_profile": {
+    "description": "All-day multi-cuisine restaurant and coffee shop inside Pride Premier Greater Noida, a 76-room modern upscale hotel at Plot No. 02D, Knowledge Park III (near Gate No. 3 of IIMT College of Management, 201306). Serves continental dishes, coffee, burgers, desserts, and Chinese cuisine to corporate travelers, hotel guests, and students/locals; also listed on Swiggy and EazyDiner.",
+    "industry": "Restaurants & Food Services / Hotel F&B",
+    "scale": "Medium (Part of a 76-room branded hotel property under Pride Hotels Group)",
+    "technology_maturity": "Medium-High (Branded hotel web presence, PMS/POS infrastructure, Swiggy/EazyDiner/District listings)",
+    "notes": "Because Cafe Pride is the F&B outlet of Pride Premier Greater Noida, sales/engineering outreach should target the hotel's operations leadership (gm@pridegreaternoida.com) rather than treating it as an independent micro cafe."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 17,
+    "imp": 13,
+    "acc": 14,
+    "ev": 11,
+    "loc": 5,
+    "total": 76,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (gm@pridegreaternoida.com (GM desk email; personal email of named managers Not Found)) + Phone (+91 92170 03991)",
+  "hypotheses": [
+    {
+      "id": "HYP-046-1",
+      "problem": "Reconciling hotel guest room-charge F&B bills, walk-in EazyDiner discounts, and Swiggy delivery orders across PMS and restaurant POS.",
+      "process": "PMS-POS & Multi-Channel F&B Reconciliation",
+      "evidence": "Because Cafe Pride is the F&B outlet of Pride Premier Greater Noida, sales/engineering outreach should target the hotel's operations leadership (gm@pridegreaternoida.com) rather than treating it as an independent micro cafe.",
+      "url": "https://www.pridehotel.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: reconciling hotel guest room-charge f&b bills, walk-in eazydiner discounts, and swiggy delivery orders across pms and restaurant pos.",
+      "question": "During your day-to-day operations at Cafe Pride, how does your team currently handle reconciling hotel guest room-charge f&b bills, walk-in eazydiner discounts, and swiggy delivery orders across pms and restaurant pos?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-046-2",
+      "problem": "Managing corporate event/banquet catering schedules alongside a-la-carte coffee shop service during Knowledge Park conferences and Expo dates.",
+      "process": "Banquet & Corporate Catering Operations",
+      "evidence": "Because Cafe Pride is the F&B outlet of Pride Premier Greater Noida, sales/engineering outreach should target the hotel's operations leadership (gm@pridegreaternoida.com) rather than treating it as an independent micro cafe.",
+      "url": "https://www.pridehotel.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: managing corporate event/banquet catering schedules alongside a-la-carte coffee shop service during knowledge park conferences and expo dates.",
+      "question": "During your day-to-day operations at Cafe Pride, how does your team currently handle managing corporate event/banquet catering schedules alongside a-la-carte coffee shop service during knowledge park conferences and expo dates?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-046-3",
+      "problem": "Non-hotel local customer retention and direct table booking conversion without paying third-party dining platform fees.",
+      "process": "Direct Table Booking & Loyalty CRM",
+      "evidence": "Because Cafe Pride is the F&B outlet of Pride Premier Greater Noida, sales/engineering outreach should target the hotel's operations leadership (gm@pridegreaternoida.com) rather than treating it as an independent micro cafe.",
+      "url": "https://www.pridehotel.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: non-hotel local customer retention and direct table booking conversion without paying third-party dining platform fees.",
+      "question": "During your day-to-day operations at Cafe Pride, how does your team currently handle non-hotel local customer retention and direct table booking conversion without paying third-party dining platform fees?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.pridehotel.com",
+    "https://www.eazydiner.com",
+    "https://www.swiggy.com",
+    "https://www.hotelierindia.com",
+    "https://www.subahtimes.com"
+  ]
+}

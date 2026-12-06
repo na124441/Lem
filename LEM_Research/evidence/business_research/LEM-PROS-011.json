@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-011",
+  "business_name": "NIET (Noida Institute of Engineering and Technology)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "19, Institutional Area, Knowledge Park II, Greater Noida, UP 201306",
+    "official_website": "https://www.niet.co.in",
+    "official_email": "admission@niet.co.in; enquiry@niet.co.in",
+    "official_phone": "+91-8010500700; +91-8448384604; +91-8448384611; +91-120-2328062",
+    "decision_maker_name": "Dr. Vinod M. Kapse; Raman Batra; Arvind Kumar Sharma",
+    "decision_maker_designation": "Director (Dr. Vinod M. Kapse); Managing Director (Raman Batra); Director - Training & Placement (Arvind Kumar Sharma)",
+    "decision_maker_email": "director@niet.co.in; arvind.sharma@niet.co.in",
+    "contact_source": "Official website (niet.co.in)",
+    "contact_verification": "Verified via official website niet.co.in contact, leadership, and T&P pages"
+  },
+  "operational_profile": {
+    "description": "UGC-Autonomous private engineering, management, and pharmacy institute affiliated with AKTU, holding NAAC Grade 'A' (3.23 CGPA) and NBA accreditations across core B.Tech, MBA, MCA, and Pharmacy programs. Ranked in NIRF 101-150 Engineering band and #40 Pharmacy.",
+    "industry": "Higher Education (Engineering, Management & Pharmacy)",
+    "scale": "Large (6,500+ students across UG/PG programs; ~₹35-38 Cr+ annual faculty/staff salary base)",
+    "technology_maturity": "High (Uses NIET Cloud ERP powered by Sonet Microsystems, instituteoncloud admissions portal, and digital LMS/student portals for attendance, fees, and internal tracking)",
+    "notes": "Autonomous status grants curriculum flexibility beyond standard AKTU colleges. Has a dedicated Training & Placement leadership structure and Student Grievance Redressal Cell (sgrc@niet.co.in)."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 14,
+    "ev": 6,
+    "loc": 5,
+    "total": 76,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (director@niet.co.in; arvind.sharma@niet.co.in) + Phone (+91-8010500700)",
+  "hypotheses": [
+    {
+      "id": "HYP-011-1",
+      "problem": "Fragmentation between NIET Cloud ERP (Sonet Microsystems), instituteoncloud admissions CRM, and department-level lab/capstone project tracking for 6,500+ students",
+      "process": "Academic Workflow Automation",
+      "evidence": "Autonomous status grants curriculum flexibility beyond standard AKTU colleges. Has a dedicated Training & Placement leadership structure and Student Grievance Redressal Cell (sgrc@niet.co.in).",
+      "url": "https://www.niet.co.in",
+      "confidence": "Medium",
+      "category": "Cloud Infrastructure",
+      "intervention": "Practical cloud infrastructure workflow addressing: fragmentation between niet cloud erp (sonet microsystems), instituteoncloud admissions crm, and department-level lab/capstone project tracking for 6,500+ students",
+      "question": "During your day-to-day operations at NIET (Noida Institute of Engineering and Technology), how does your team currently handle fragmentation between niet cloud erp (sonet microsystems), instituteoncloud admissions crm, and department-level lab/capstone project tracking for 6,500+ students?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-011-2",
+      "problem": "Manual coordination across internship cell, T&P outreach, and industry skill certifications for autonomous curriculum cohorts",
+      "process": "Lab Asset & Inventory Systems",
+      "evidence": "Autonomous status grants curriculum flexibility beyond standard AKTU colleges. Has a dedicated Training & Placement leadership structure and Student Grievance Redressal Cell (sgrc@niet.co.in).",
+      "url": "https://www.niet.co.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual coordination across internship cell, t&p outreach, and industry skill certifications for autonomous curriculum cohorts",
+      "question": "During your day-to-day operations at NIET (Noida Institute of Engineering and Technology), how does your team currently handle manual coordination across internship cell, t&p outreach, and industry skill certifications for autonomous curriculum cohorts?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-011-3",
+      "problem": "Lab equipment utilization, maintenance scheduling, and consumables inventory tracking across Engineering and Pharmacy laboratories",
+      "process": "Placement & Internship Tracking",
+      "evidence": "Autonomous status grants curriculum flexibility beyond standard AKTU colleges. Has a dedicated Training & Placement leadership structure and Student Grievance Redressal Cell (sgrc@niet.co.in).",
+      "url": "https://www.niet.co.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: lab equipment utilization, maintenance scheduling, and consumables inventory tracking across engineering and pharmacy laboratories",
+      "question": "During your day-to-day operations at NIET (Noida Institute of Engineering and Technology), how does your team currently handle lab equipment utilization, maintenance scheduling, and consumables inventory tracking across engineering and pharmacy laboratories?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.niet.co.in",
+    "https://nietenquiry.instituteoncloud.com"
+  ]
+}

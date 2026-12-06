@@ -1,0 +1,96 @@
+{
+  "status": "ALL_BATCHES_COMPLETED",
+  "completed_at": "2026-12-06",
+  "total_records": 100,
+  "batches_completed": [
+    "Batch 1 (Pilot: 001-010)",
+    "Batch 2 (011-025)",
+    "Batch 3 (026-040)",
+    "Batch 4 (041-055)",
+    "Batch 5 (056-070)",
+    "Batch 6 (071-085)",
+    "Batch 7 (086-100)"
+  ],
+  "stats": {
+    "total": 100,
+    "researched": 100,
+    "websites": 78,
+    "emails": 79,
+    "phones": 92,
+    "dms": 76,
+    "priorityCounts": {
+      "High priority": 48,
+      "Medium priority": 34,
+      "Low priority": 16,
+      "Research later": 2
+    },
+    "statusCounts": {
+      "READY_FOR_APPROVAL": 76,
+      "CONTACT_IDENTIFIED": 4,
+      "ON_HOLD": 14,
+      "RESEARCH_COMPLETED": 5,
+      "INVALID_CONTACT": 1
+    },
+    "engCatCounts": {
+      "Software Engineering": 113,
+      "Systems Integration": 21,
+      "Data Engineering": 75,
+      "Web and Mobile Applications": 44,
+      "AI / Machine Learning": 5,
+      "Other Engineering": 1,
+      "IoT / Embedded Systems": 17,
+      "Cloud Infrastructure": 3,
+      "Automation and Robotics": 6
+    },
+    "matCounts": {
+      "Low-Medium": 23,
+      "Low": 10,
+      "High": 23,
+      "Medium": 33,
+      "Medium-High": 11
+    },
+    "indCounts": {
+      "Clinics & Healthcare Providers": 19,
+      "Restaurants & Food Services": 13,
+      "Retail & Local Marketplaces": 2,
+      "IT, Professional & Commercial Venues": 14,
+      "Manufacturing & Industrial Suppliers": 16,
+      "Educational Institutions": 14,
+      "Hostels & PG Operators": 7,
+      "Printing, Packaging & Stationery": 14,
+      "Logistics, Warehousing & Distributors": 1
+    }
+  },
+  "top_30_ids": [
+    "LEM-PROS-078",
+    "LEM-PROS-081",
+    "LEM-PROS-071",
+    "LEM-PROS-079",
+    "LEM-PROS-066",
+    "LEM-PROS-072",
+    "LEM-PROS-076",
+    "LEM-PROS-080",
+    "LEM-PROS-086",
+    "LEM-PROS-087",
+    "LEM-PROS-096",
+    "LEM-PROS-025",
+    "LEM-PROS-060",
+    "LEM-PROS-067",
+    "LEM-PROS-073",
+    "LEM-PROS-074",
+    "LEM-PROS-077",
+    "LEM-PROS-083",
+    "LEM-PROS-085",
+    "LEM-PROS-099",
+    "LEM-PROS-005",
+    "LEM-PROS-069",
+    "LEM-PROS-075",
+    "LEM-PROS-084",
+    "LEM-PROS-097",
+    "LEM-PROS-098",
+    "LEM-PROS-100",
+    "LEM-PROS-024",
+    "LEM-PROS-055",
+    "LEM-PROS-001"
+  ]
+}

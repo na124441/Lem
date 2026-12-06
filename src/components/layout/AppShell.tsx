@@ -24,7 +24,8 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Primitives';
 
 const NAV_ITEMS = [
-  { to: '/studio', label: 'Studio Overview', icon: LayoutDashboard },
+  { to: '/admin', label: 'LEM Admin Center', icon: LayoutDashboard },
+  { to: '/studio', label: 'BTNA Studio', icon: LayoutDashboard },
   { to: '/studio/businesses', label: 'Businesses', icon: Building2 },
   { to: '/studio/survey/new', label: 'New Survey', icon: ClipboardPlus },
   { to: '/studio/problems', label: 'Problems', icon: AlertCircle },

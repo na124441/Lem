@@ -1,0 +1,68 @@
+{
+  "business_id": "LEM-PROS-092",
+  "business_name": "House of Diagnostics (HOD Sector 62)",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Sector 62, Noida, UP",
+    "official_website": "https://www.hod.care",
+    "official_email": "info@hod.care, info@hod.team",
+    "official_phone": "+91-9089089089, +91-7550444888, 1800-5-715-715",
+    "decision_maker_name": "Dr. Shubham Sogani",
+    "decision_maker_designation": "Founder & CEO (Board also includes Labham Sogani, Shanti Kumar Sogani)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "hod.care, tracxn.com, indiacustomercare.com",
+    "contact_verification": "Verified via official website (hod.care) and corporate filings"
+  },
+  "operational_profile": {
+    "description": "House of Diagnostics (HOD) is a prominent Delhi-NCR diagnostic healthcare chain founded by Dr. Shubham Sogani. Its Sector 62, Noida center (B-9/2, B-Block Market, Sector 62) operates primarily as a pathology lab and sample collection/health checkup center, routing advanced radiology/imaging referrals (3T MRI, PET-CT, CT) to HOD's larger regional hubs such as Sector 19 and Spectrum Mall Noida.",
+    "industry": "Diagnostic Pathology & Healthcare Chain",
+    "scale": "Medium-Large",
+    "technology_maturity": "High",
+    "notes": "Centralized website, helpline, WhatsApp booking, and unified digital reporting infrastructure across Delhi-NCR hubs."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 18,
+    "imp": 16,
+    "acc": 13,
+    "ev": 6,
+    "loc": 4,
+    "total": 77,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@hod.care) + Phone (+91-9089089089)",
+  "hypotheses": [
+    {
+      "id": "HYP-092-1",
+      "problem": "Cross-branch patient referral coordination and slot handoffs between Sector 62 collection center and Sector 19/Spectrum Mall imaging hubs",
+      "process": "Multi-Branch Referral & Slot Routing",
+      "evidence": "Centralized website, helpline, WhatsApp booking, and unified digital reporting infrastructure across Delhi-NCR hubs.",
+      "url": "https://www.hod.care",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: cross-branch patient referral coordination and slot handoffs between sector 62 collection center and sector 19/spectrum mall imaging hubs",
+      "question": "During your day-to-day operations at House of Diagnostics (HOD Sector 62), how does your team currently handle cross-branch patient referral coordination and slot handoffs between sector 62 collection center and sector 19/spectrum mall imaging hubs?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-092-2",
+      "problem": "Home-collection phlebotomist routing and walk-in queue/report-ready status synchronization during peak morning hours",
+      "process": "Patient Queue & Notification Automation",
+      "evidence": "Centralized website, helpline, WhatsApp booking, and unified digital reporting infrastructure across Delhi-NCR hubs.",
+      "url": "https://www.hod.care",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: home-collection phlebotomist routing and walk-in queue/report-ready status synchronization during peak morning hours",
+      "question": "During your day-to-day operations at House of Diagnostics (HOD Sector 62), how does your team currently handle home-collection phlebotomist routing and walk-in queue/report-ready status synchronization during peak morning hours?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.hod.care",
+    "https://tracxn.com",
+    "https://www.indiacustomercare.com"
+  ]
+}

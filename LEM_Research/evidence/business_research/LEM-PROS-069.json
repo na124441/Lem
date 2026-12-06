@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-069",
+  "business_name": "Ecotech Machineries",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Greater Noida, UP",
+    "official_website": "http://www.ecotechmachineries.com",
+    "official_email": "sales@ecotechmachineries.com",
+    "official_phone": "+91-9911617384; +91-9911617385; +91-7942870801",
+    "decision_maker_name": "Prabhat Kumar",
+    "decision_maker_designation": "Owner / Corporate Manager",
+    "decision_maker_email": "Not Found",
+    "contact_source": "ecotechmachineries.com; indiamart.com; tradeindia.com; justdial.com",
+    "contact_verification": "Verified"
+  },
+  "operational_profile": {
+    "description": "Micro/small proprietorship trader, retailer, and supplier of automotive workshop and garage machinery (high-pressure car washers, automatic car wash machines, wheel balancers/aligners, tire changers, nitrogen inflators, hydraulic scissor lifts, air compressors, industrial vacuums) located at Shed No. 5, Sector-1, Behind Stellar Jeevan, Bisrakh, Greater Noida.",
+    "industry": "Manufacturing & Industrial Suppliers / Automotive Garage Equipment",
+    "scale": "Micro-Small (up to ~10 employees; proprietorship)",
+    "technology_maturity": "Low-Medium",
+    "notes": "Maintains a basic product website (ecotechmachineries.com) alongside IndiaMART, TradeIndia, and Justdial listings. High-SKU equipment trading and workshop installation require spare-part tracking and warranty/service follow-up."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 14,
+    "imp": 17,
+    "acc": 13,
+    "ev": 14,
+    "loc": 5,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (sales@ecotechmachineries.com) + Phone (+91-9911617384)",
+  "hypotheses": [
+    {
+      "id": "HYP-069-1",
+      "problem": "Manual stock, serial-number, and vendor purchase reconciliation across imported/sourced garage equipment and spare parts.",
+      "process": "Inventory & Serial-Number Billing System",
+      "evidence": "Maintains a basic product website (ecotechmachineries.com) alongside IndiaMART, TradeIndia, and Justdial listings. High-SKU equipment trading and workshop installation require spare-part tracking and warranty/service follow-up.",
+      "url": "http://www.ecotechmachineries.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual stock, serial-number, and vendor purchase reconciliation across imported/sourced garage equipment and spare parts.",
+      "question": "During your day-to-day operations at Ecotech Machineries, how does your team currently handle manual stock, serial-number, and vendor purchase reconciliation across imported/sourced garage equipment and spare parts?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-069-2",
+      "problem": "Spreadsheet/WhatsApp-based quotation generation, GST invoicing, and pending dealer payment follow-ups.",
+      "process": "Automated Quote & Dealer Follow-up CRM",
+      "evidence": "Maintains a basic product website (ecotechmachineries.com) alongside IndiaMART, TradeIndia, and Justdial listings. High-SKU equipment trading and workshop installation require spare-part tracking and warranty/service follow-up.",
+      "url": "http://www.ecotechmachineries.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: spreadsheet/whatsapp-based quotation generation, gst invoicing, and pending dealer payment follow-ups.",
+      "question": "During your day-to-day operations at Ecotech Machineries, how does your team currently handle spreadsheet/whatsapp-based quotation generation, gst invoicing, and pending dealer payment follow-ups?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-069-3",
+      "problem": "Unstructured tracking of post-sale equipment installations and periodic servicing requests for automotive workshops.",
+      "process": "Service/Installation Ticket Tracker",
+      "evidence": "Maintains a basic product website (ecotechmachineries.com) alongside IndiaMART, TradeIndia, and Justdial listings. High-SKU equipment trading and workshop installation require spare-part tracking and warranty/service follow-up.",
+      "url": "http://www.ecotechmachineries.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: unstructured tracking of post-sale equipment installations and periodic servicing requests for automotive workshops.",
+      "question": "During your day-to-day operations at Ecotech Machineries, how does your team currently handle unstructured tracking of post-sale equipment installations and periodic servicing requests for automotive workshops?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "http://www.ecotechmachineries.com",
+    "https://www.indiamart.com",
+    "https://www.tradeindia.com",
+    "https://www.justdial.com"
+  ]
+}

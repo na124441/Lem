@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-053",
+  "business_name": "Habitech Qube Crystal Mall",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "sales@habitechinfrastructure.co.in; info@habitechinfrastructure.co.in",
+    "official_phone": "+91 99717 36600; +91 85271 16666",
+    "decision_maker_name": "Shishupal Singh Rawat; Vijay Kumar; Sanjay Kumar Mishra",
+    "decision_maker_designation": "Directors (Habitech Infrastructure Limited)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "UP-RERA filings, ZaubaCorp (MCA filings), Justdial, MallGuide",
+    "contact_verification": "Address (Plot No. 9, Knowledge Park III, 201306/201310), promoter emails (sales@habitechinfrastructure.co.in, info@habitechinfrastructure.co.in), phone numbers (+91 9971736600, +91 8527116666), and directors verified via UP-RERA and MCA/ZaubaCorp records. No active corporate website found."
+  },
+  "operational_profile": {
+    "description": "Commercial mall and office complex (also known as Habitech Crystal Mall / Crystal 36) at Plot No. 9, Knowledge Park III, Greater Noida, developed by Habitech Infrastructure Limited (registered office in Mayur Vihar Phase-II, New Delhi). Houses independent retail shops, kiosks, and registered corporate/startup offices on upper floors.",
+    "industry": "Retail & Local Marketplaces / Commercial Mall Complex",
+    "scale": "Medium (Multi-floor commercial retail & office complex)",
+    "technology_maturity": "Low-Medium (No active flagship mall website; relies on UP-RERA records, Justdial, and local property brokers)",
+    "notes": "Operates similarly to a strata-titled commercial mall where individual retail shops and office suites run independently while Habitech Infrastructure/facility teams manage estate/leasing oversight."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 16,
+    "imp": 16,
+    "acc": 13,
+    "ev": 13,
+    "loc": 5,
+    "total": 83,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (sales@habitechinfrastructure.co.in) + Phone (+91 99717 36600)",
+  "hypotheses": [
+    {
+      "id": "HYP-053-1",
+      "problem": "Disconnected maintenance, HVAC/DG power-backup billing, and lease administration across retail shops and 3rd/4th-floor corporate suites.",
+      "process": "Mall Facility & Utility Sub-Meter Billing",
+      "evidence": "Operates similarly to a strata-titled commercial mall where individual retail shops and office suites run independently while Habitech Infrastructure/facility teams manage estate/leasing oversight.",
+      "url": "https://up-rera.in",
+      "confidence": "Medium",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: disconnected maintenance, hvac/dg power-backup billing, and lease administration across retail shops and 3rd/4th-floor corporate suites.",
+      "question": "During your day-to-day operations at Habitech Qube Crystal Mall, how does your team currently handle disconnected maintenance, hvac/dg power-backup billing, and lease administration across retail shops and 3rd/4th-floor corporate suites?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-053-2",
+      "problem": "Zero unified digital mall directory or hyperlocal promotions portal to drive KP3 student footfall to ground-floor retail tenants.",
+      "process": "Hyperlocal Tenant Directory & Footfall Engagement",
+      "evidence": "Operates similarly to a strata-titled commercial mall where individual retail shops and office suites run independently while Habitech Infrastructure/facility teams manage estate/leasing oversight.",
+      "url": "https://up-rera.in",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: zero unified digital mall directory or hyperlocal promotions portal to drive kp3 student footfall to ground-floor retail tenants.",
+      "question": "During your day-to-day operations at Habitech Qube Crystal Mall, how does your team currently handle zero unified digital mall directory or hyperlocal promotions portal to drive kp3 student footfall to ground-floor retail tenants?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-053-3",
+      "problem": "Manual parking, security incident logging, and commercial unit handover/NOC documentation.",
+      "process": "Estate Lease & NOC Workflow Automation",
+      "evidence": "Operates similarly to a strata-titled commercial mall where individual retail shops and office suites run independently while Habitech Infrastructure/facility teams manage estate/leasing oversight.",
+      "url": "https://up-rera.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual parking, security incident logging, and commercial unit handover/noc documentation.",
+      "question": "During your day-to-day operations at Habitech Qube Crystal Mall, how does your team currently handle manual parking, security incident logging, and commercial unit handover/noc documentation?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://up-rera.in",
+    "https://www.zaubacorp.com",
+    "https://www.justdial.com",
+    "https://mallguide.in"
+  ]
+}

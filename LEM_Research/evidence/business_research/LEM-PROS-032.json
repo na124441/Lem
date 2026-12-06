@@ -1,0 +1,83 @@
+{
+  "business_id": "LEM-PROS-032",
+  "business_name": "Stanza Living (Chicago / Adelaide / Paris / Athens Houses)",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CORPORATE_CHAIN",
+    "note": "Stanza Living national VC-backed chain; centralized app/IT"
+  },
+  "verified_facts": {
+    "address": "A3 / 28-1A, Knowledge Park III, Greater Noida, UP 201310",
+    "official_website": "https://www.stanzaliving.com",
+    "official_email": "digital@stanzaliving.com; operations@stanzaliving.com",
+    "official_phone": "+91 88603 33555; +91 80460 07672 (WhatsApp); 8046007399",
+    "decision_maker_name": "Anindya Dutta & Sandeep Dalmia (Co-Founders & Managing Directors)",
+    "decision_maker_designation": "Co-Founders & Managing Directors",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (stanzaliving.com), Fortune India, OneDios support directory",
+    "contact_verification": "Verified corporate leadership and central support channels; property-level direct phone/email are centrally routed"
+  },
+  "operational_profile": {
+    "description": "National venture-backed managed student accommodation and co-living chain operating multiple residences in Knowledge Park III, Greater Noida—including Chicago House (Girls) and Adelaide, Paris, and Athens Houses (Boys). Provides furnished multi-sharing rooms, standardized mess dining, housekeeping, laundry, biometric access, and community spaces.",
+    "industry": "Hostels & PG Operators / National Co-Living Chain",
+    "scale": "Large (National chain with multiple branded residences in KP-III)",
+    "technology_maturity": "High (Proprietary Stanza Living Resident App for rent payments, maintenance tickets, meal selection, biometric security, and centralized operations backend)",
+    "notes": "Enterprise centralized stack with in-house engineering teams; individual KP-III residences do not expose separate local contact desks or procurement autonomy."
+  },
+  "scoring_100pt": {
+    "eng": 12,
+    "comp": 18,
+    "imp": 8,
+    "acc": 6,
+    "ev": 5,
+    "loc": 2,
+    "total": 51,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-032-1",
+      "problem": "Local last-mile maintenance ticket turnaround and vendor escalation lag when routed through centralized national support desks",
+      "process": "Enterprise Facility Maintenance Routing",
+      "evidence": "Enterprise centralized stack with in-house engineering teams; individual KP-III residences do not expose separate local contact desks or procurement autonomy.",
+      "url": "https://www.stanzaliving.com",
+      "confidence": "Low-Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: local last-mile maintenance ticket turnaround and vendor escalation lag when routed through centralized national support desks",
+      "question": "During your day-to-day operations at Stanza Living (Chicago / Adelaide / Paris / Athens Houses), how does your team currently handle local last-mile maintenance ticket turnaround and vendor escalation lag when routed through centralized national support desks?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-032-2",
+      "problem": "Standardizing mess meal preferences and reducing food waste across four distinct KP-III houses",
+      "process": "Centralized Kitchen Demand Analytics",
+      "evidence": "Enterprise centralized stack with in-house engineering teams; individual KP-III residences do not expose separate local contact desks or procurement autonomy.",
+      "url": "https://www.stanzaliving.com",
+      "confidence": "Low-Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: standardizing mess meal preferences and reducing food waste across four distinct kp-iii houses",
+      "question": "During your day-to-day operations at Stanza Living (Chicago / Adelaide / Paris / Athens Houses), how does your team currently handle standardizing mess meal preferences and reducing food waste across four distinct kp-iii houses?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-032-3",
+      "problem": "Managing security deposit refund disputes and move-out clearance workflows at scale",
+      "process": "Automated Exit & Refund Workflows",
+      "evidence": "Enterprise centralized stack with in-house engineering teams; individual KP-III residences do not expose separate local contact desks or procurement autonomy.",
+      "url": "https://www.stanzaliving.com",
+      "confidence": "Low-Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: managing security deposit refund disputes and move-out clearance workflows at scale",
+      "question": "During your day-to-day operations at Stanza Living (Chicago / Adelaide / Paris / Athens Houses), how does your team currently handle managing security deposit refund disputes and move-out clearance workflows at scale?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.stanzaliving.com",
+    "https://www.fortuneindia.com",
+    "https://www.onedios.com"
+  ]
+}

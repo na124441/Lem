@@ -1,4 +1,5 @@
 import { getSupabaseClient } from '@/db/supabaseClient';
+import { isMissingMigrationError } from '@/lib/supabaseErrors';
 import type {
   ApplicationStatus,
   BusinessMembership,
@@ -14,6 +15,8 @@ import type {
   Project,
   ProjectMilestone,
   ProjectStatus,
+  SolverCertification,
+  SolverPortfolioProject,
   UserProfile,
 } from '@/types/marketplace';
 
@@ -161,10 +164,23 @@ export async function fetchEngineeringTalent(
   if (!profiles || profiles.length === 0) return [];
 
   const ids = profiles.map((p) => p.id);
-  const [{ data: engs }, { data: skills }] = await Promise.all([
+  const [{ data: engs }, { data: skills }, certsRes, portRes] = await Promise.all([
     supabase.from('engineer_profiles').select('*').in('user_id', ids),
     supabase.from('engineer_skills').select('*').in('engineer_id', ids),
+    supabase
+      .from('solver_certifications')
+      .select('*')
+      .in('solver_id', ids)
+      .eq('status', 'Active'),
+    supabase.from('solver_portfolios').select('*').in('solver_id', ids),
   ]);
+
+  const certs = isMissingMigrationError(certsRes.error)
+    ? []
+    : ((certsRes.data as SolverCertification[]) ?? []);
+  const portfolios = isMissingMigrationError(portRes.error)
+    ? []
+    : ((portRes.data as SolverPortfolioProject[]) ?? []);
 
   const entries: EngineerDirectoryEntry[] = profiles.map((p) => ({
     profile: p as UserProfile,
@@ -186,6 +202,8 @@ export async function fetchEngineeringTalent(
         updated_at: p.updated_at,
       },
     skills: ((skills ?? []).filter((s) => s.engineer_id === p.id) as EngineerSkill[]) ?? [],
+    certifications: certs.filter((c) => c.solver_id === p.id),
+    portfolios: portfolios.filter((pt) => pt.solver_id === p.id),
   }));
 
   const q = search.trim().toLowerCase();
@@ -400,6 +418,9 @@ export async function submitGigApplication(input: {
   problem_understanding?: string;
   proposed_solution: string;
   technical_approach: string;
+  technology_stack?: string[];
+  implementation_plan?: string;
+  risks_dependencies?: string;
   relevant_experience?: string;
   portfolio_references?: string;
   clarifications_needed?: string;
@@ -408,25 +429,45 @@ export async function submitGigApplication(input: {
   availability: string;
 }) {
   const supabase = requireSupabase();
-  const { data: app, error } = await supabase
+  const payload: Record<string, unknown> = {
+    gig_id: input.gig_id,
+    engineer_id: input.engineer_id,
+    cover_message: input.cover_message,
+    problem_understanding: input.problem_understanding || null,
+    proposed_solution: input.proposed_solution,
+    technical_approach: input.technical_approach,
+    relevant_experience: input.relevant_experience || null,
+    portfolio_references: input.portfolio_references || null,
+    clarifications_needed: input.clarifications_needed || null,
+    proposed_budget: input.proposed_budget,
+    proposed_duration: input.proposed_duration,
+    availability: input.availability,
+    status: 'Submitted',
+  };
+  if (input.technology_stack) payload.technology_stack = input.technology_stack;
+  if (input.implementation_plan) payload.implementation_plan = input.implementation_plan;
+  if (input.risks_dependencies) payload.risks_dependencies = input.risks_dependencies;
+
+  let { data: app, error } = await supabase
     .from('gig_applications')
-    .insert({
-      gig_id: input.gig_id,
-      engineer_id: input.engineer_id,
-      cover_message: input.cover_message,
-      problem_understanding: input.problem_understanding || null,
-      proposed_solution: input.proposed_solution,
-      technical_approach: input.technical_approach,
-      relevant_experience: input.relevant_experience || null,
-      portfolio_references: input.portfolio_references || null,
-      clarifications_needed: input.clarifications_needed || null,
-      proposed_budget: input.proposed_budget,
-      proposed_duration: input.proposed_duration,
-      availability: input.availability,
-      status: 'Submitted',
-    })
+    .insert(payload)
     .select()
     .single();
+
+  // Fallback cleanly if migration 005 columns aren't applied yet
+  if (error && isMissingMigrationError(error)) {
+    delete payload.technology_stack;
+    delete payload.implementation_plan;
+    delete payload.risks_dependencies;
+    const retry = await supabase
+      .from('gig_applications')
+      .insert(payload)
+      .select()
+      .single();
+    app = retry.data;
+    error = retry.error;
+  }
+
   if (error) throw error;
 
   // Create application-linked conversation
@@ -437,14 +478,33 @@ export async function submitGigApplication(input: {
     engineer_id: input.engineer_id,
   });
 
-  // Move gig from Published -> Application Received
-  await supabase
-    .from('marketplace_gigs')
-    .update({ publication_status: 'Application Received' })
-    .eq('id', input.gig_id)
-    .eq('publication_status', 'Published');
-
   return app as GigApplication;
+}
+
+export async function updateGigApplication(
+  applicationId: string,
+  patch: Partial<
+    Pick<
+      GigApplication,
+      | 'cover_message'
+      | 'problem_understanding'
+      | 'proposed_solution'
+      | 'technical_approach'
+      | 'technology_stack'
+      | 'implementation_plan'
+      | 'risks_dependencies'
+      | 'proposed_budget'
+      | 'proposed_duration'
+      | 'clarifications_needed'
+    >
+  >
+) {
+  const supabase = requireSupabase();
+  const { error } = await supabase
+    .from('gig_applications')
+    .update(patch)
+    .eq('id', applicationId);
+  if (error) throw error;
 }
 
 export async function fetchEngineerApplications(
@@ -480,21 +540,30 @@ export async function fetchBusinessApplications(
   if (!apps || apps.length === 0) return [];
 
   const engIds = [...new Set(apps.map((a) => a.engineer_id))];
-  const [{ data: profiles }, { data: engs }, { data: skills }] = await Promise.all([
+  const [{ data: profiles }, { data: engs }, { data: skills }, certsRes] = await Promise.all([
     supabase.from('user_profiles').select('*').in('id', engIds),
     supabase.from('engineer_profiles').select('*').in('user_id', engIds),
     supabase.from('engineer_skills').select('*').in('engineer_id', engIds),
+    supabase
+      .from('solver_certifications')
+      .select('*')
+      .in('solver_id', engIds)
+      .eq('status', 'Active'),
   ]);
+  const certs = isMissingMigrationError(certsRes.error)
+    ? []
+    : ((certsRes.data as SolverCertification[]) ?? []);
 
   return apps.map((a) => {
     const p = (profiles ?? []).find((x) => x.id === a.engineer_id) as UserProfile;
     const e = (engs ?? []).find((x) => x.user_id === a.engineer_id) as EngineerProfile;
     const s = (skills ?? []).filter((x) => x.engineer_id === a.engineer_id) as EngineerSkill[];
+    const c = certs.filter((x) => x.solver_id === a.engineer_id);
     const gig = gigs.find((g) => g.id === a.gig_id) as MarketplaceGig;
     return {
       ...(a as GigApplication),
       gig,
-      engineer_profile: p ? { ...p, engineer: e, skills: s } : undefined,
+      engineer_profile: p ? { ...p, engineer: e, skills: s, certifications: c } : undefined,
     };
   });
 }

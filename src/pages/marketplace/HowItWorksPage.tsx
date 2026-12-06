@@ -6,7 +6,7 @@ export function HowItWorksPage({ mode = 'how' }: { mode?: 'how' | 'about' }) {
   const navigate = useNavigate();
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
+    <div className="mx-auto max-w-4xl space-y-6 pb-10">
       <Card tone="white" className="space-y-3">
         <div className="inline-flex items-center gap-1.5 rounded-full bg-[#CBE6D4] px-3 py-1 text-xs font-bold text-[#111310]">
           <Sparkles className="h-3.5 w-3.5" />
@@ -14,39 +14,41 @@ export function HowItWorksPage({ mode = 'how' }: { mode?: 'how' | 'about' }) {
         </div>
         <h1 className="text-2xl font-bold text-[#111310]">
           {mode === 'about'
-            ? 'Local Engineering Marketplace (LEM)'
-            : 'From Real Field Discovery to Working Engineering Solutions'}
+            ? 'Local Engineering Marketplace (LEM) — Managed Problem-Solving Ecosystem'
+            : 'From Plain-Language Problem to Verified Engineering Delivery'}
         </h1>
         <p className="text-sm leading-relaxed text-zinc-600">
-          LEM connects real operational bottlenecks discovered through Business Technical Needs
-          Assessments (BTNA) across Greater Noida and Noida with local engineers who build
-          practical software, AI/ML, automation, and web solutions.
+          LEM is not an open unmoderated bidding board. It acts as the technical intermediary
+          between <strong>Problem Pitchers</strong> (businesses, organizations, and individuals)
+          and <strong>Solvers</strong> (SkillGate-qualified engineers).
         </p>
       </Card>
 
       <div className="grid gap-4 md:grid-cols-3">
         <Card className="space-y-2">
-          <div className="text-xs font-bold text-[#CCF033]">Layer 1</div>
-          <h2 className="text-base font-bold">BTNA Field Discovery</h2>
+          <div className="text-xs font-bold text-[#CCF033]">1 · Problem Pitchers &amp; BTNA</div>
+          <h2 className="text-base font-bold">Plain-Language Intake</h2>
           <p className="text-xs leading-relaxed text-zinc-500 dark:text-[#9ca396]">
-            Businesses are interviewed on-site to document manual bottlenecks, error rates,
-            current tools, and technical feasibility.
+            Businesses describe operational difficulties directly—or LEM field surveyors capture
+            them in the private BTNA Studio. Raw research data stays strictly confidential.
           </p>
         </Card>
         <Card className="space-y-2">
-          <div className="text-xs font-bold text-[#CBE6D4]">Layer 2</div>
-          <h2 className="text-base font-bold">Sanitized Validation</h2>
+          <div className="text-xs font-bold text-[#CBE6D4]">2 · LEM Intelligence &amp; SkillGate</div>
+          <h2 className="text-base font-bold">PIE + Qualification Gate</h2>
           <p className="text-xs leading-relaxed text-zinc-500 dark:text-[#9ca396]">
-            Surveyed problems remain private until reviewed, sanitized of personal contacts
-            and internal notes, and explicitly approved for publication.
+            The Problem Intelligence Engine (PIE) builds a structured spec separating confirmed
+            vs. inferred requirements and clarification questions. Solvers qualify category-by-category
+            through SkillGate.
           </p>
         </Card>
         <Card className="space-y-2">
-          <div className="text-xs font-bold text-[#FACC15]">Layer 3</div>
-          <h2 className="text-base font-bold">Marketplace Execution</h2>
+          <div className="text-xs font-bold text-[#FACC15]">3 · ContractFlow &amp; QA</div>
+          <h2 className="text-base font-bold">Milestone Execution &amp; Reputation</h2>
           <p className="text-xs leading-relaxed text-zinc-500 dark:text-[#9ca396]">
-            Engineers submit structured proposals. Businesses shortlist, accept, collaborate
-            via project milestones, and review delivered solutions.
+            Joint selection creates a milestone-based contract and dedicated Project Workspace.
+            Deliverables undergo Pitcher + LEM quality verification before acceptance and
+            two-sided reputation scoring.
           </p>
         </Card>
       </div>
@@ -55,18 +57,21 @@ export function HowItWorksPage({ mode = 'how' }: { mode?: 'how' | 'about' }) {
         <div className="flex items-start gap-2.5 text-xs">
           <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#CCF033]" />
           <div>
-            <div className="font-bold text-sm">Ready to participate?</div>
+            <div className="font-bold text-sm">Ready to start?</div>
             <div className="text-zinc-500 dark:text-[#9ca396]">
-              Explore live published gigs or join as an engineer or local business.
+              Submit an operational problem, qualify via SkillGate, or explore open gigs.
             </div>
           </div>
         </div>
-        <div className="flex gap-2">
-          <Button size="sm" variant="accent" onClick={() => navigate('/gigs')}>
-            Explore Gigs
+        <div className="flex flex-wrap gap-2">
+          <Button size="sm" variant="accent" onClick={() => navigate('/submit-problem')}>
+            Submit a Problem
           </Button>
-          <Button size="sm" variant="secondary" onClick={() => navigate('/join')}>
-            Join LEM
+          <Button size="sm" variant="mint" onClick={() => navigate('/become-solver')}>
+            Become a Solver
+          </Button>
+          <Button size="sm" variant="secondary" onClick={() => navigate('/gigs')}>
+            Explore Gigs
           </Button>
         </div>
       </Card>

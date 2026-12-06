@@ -20,7 +20,7 @@ import {
   toggleGigBookmark,
 } from '@/services/marketplaceService';
 import {
-  MARKETPLACE_CATEGORIES,
+  ENGINEERING_DISCIPLINES,
   type MarketplaceGig,
 } from '@/types/marketplace';
 import { Badge, Button, Card, inputBaseClass } from '@/components/ui/Primitives';
@@ -138,29 +138,30 @@ export function HomePage() {
         <div className="space-y-5 lg:col-span-6">
           <div className="inline-flex items-center gap-2 rounded-full bg-[#CBE6D4] px-3.5 py-1 text-xs font-bold text-[#111310] shadow-xs">
             <MapPin className="h-3.5 w-3.5" />
-            Greater Noida &amp; Noida · BTNA-Verified
+            Managed Engineering Ecosystem · PIE + SkillGate + ContractFlow
           </div>
 
           <h1 className="text-3xl font-bold tracking-tight sm:text-5xl sm:leading-[1.1]">
-            Real Business Problems. Solved by Local Engineers.
+            Bring Your Real-World Problem. LEM Turns It Into a Delivered Engineering Solution.
           </h1>
 
           <p className="max-w-xl text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-[#9ca396]">
-            Discover genuine technical challenges from local businesses. Build practical
-            solutions, gain experience, and earn through engineering work.
+            Say “I have an engineering problem, but I don&apos;t know how to solve it.” LEM
+            validates your challenge, converts it into a structured engineering specification,
+            qualifies solvers through SkillGate, and oversees ContractFlow &amp; quality
+            assurance.
           </p>
 
           <div className="flex flex-wrap gap-3">
-            <Button size="lg" variant="accent" onClick={() => navigate('/gigs')}>
-              Explore Engineering Gigs
+            <Button size="lg" variant="accent" onClick={() => navigate('/submit-problem')}>
+              Submit a Problem
               <ArrowRight className="h-4 w-4" />
             </Button>
-            <Button
-              size="lg"
-              variant="secondary"
-              onClick={() => navigate('/join?role=business')}
-            >
-              Post a Business Problem
+            <Button size="lg" variant="mint" onClick={() => navigate('/become-solver')}>
+              Become a Solver
+            </Button>
+            <Button size="lg" variant="secondary" onClick={() => navigate('/gigs')}>
+              Explore Gigs
             </Button>
           </div>
 
@@ -310,16 +311,16 @@ export function HomePage() {
                 <Button
                   size="sm"
                   variant="accent"
-                  onClick={() => navigate('/studio/publish')}
+                  onClick={() => navigate('/submit-problem')}
                 >
-                  Open Publish Queue
+                  Submit a Business Problem
                 </Button>
                 <Button
                   size="sm"
                   variant="secondary"
-                  onClick={() => navigate('/join?role=engineer')}
+                  onClick={() => navigate('/become-solver')}
                 >
-                  Create Engineer Profile
+                  Qualify via SkillGate
                 </Button>
               </div>
             </Card>
@@ -344,7 +345,7 @@ export function HomePage() {
       <section className="grid items-center gap-8 lg:grid-cols-12">
         <div className="order-2 lg:order-1 lg:col-span-7">
           <Card className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
-            {MARKETPLACE_CATEGORIES.map((cat, idx) => (
+            {ENGINEERING_DISCIPLINES.map((cat, idx) => (
               <button
                 key={cat}
                 type="button"
@@ -366,13 +367,21 @@ export function HomePage() {
 
         <div className="order-1 space-y-3 lg:order-2 lg:col-span-5">
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
-            When problems surface, the right skills match.
+            10 Engineering Disciplines. Category-Specific SkillGate Verification.
           </h2>
           <p className="text-sm leading-relaxed text-zinc-600 dark:text-[#9ca396]">
-            Browse opportunities across Web Development, AI / ML, Business Automation,
-            Cloud / DevOps, Hardware / IoT, and Cybersecurity—filtered by complexity,
-            budget, and local Greater Noida or remote availability.
+            From Software Engineering, AI/ML, and Data Engineering to Embedded Systems,
+            Electronics, Mechanical Engineering, Robotics, DevOps, Cybersecurity, and UI/UX—a
+            qualification in Python never automatically certifies hardware or embedded work.
           </p>
+          <div className="flex flex-wrap gap-2">
+            <Button size="sm" variant="mint" onClick={() => navigate('/categories')}>
+              Explore Categories
+            </Button>
+            <Button size="sm" variant="secondary" onClick={() => navigate('/skillgate')}>
+              How SkillGate Works
+            </Button>
+          </div>
         </div>
       </section>
 

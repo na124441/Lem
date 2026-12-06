@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-081",
+  "business_name": "S.P. Wiretech India Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "G-82, Site-B, Surajpur Industrial Area, Greater Noida, UP 201310",
+    "official_website": "https://www.spwiretech.in",
+    "official_email": "vipul_garg@hotmail.com",
+    "official_phone": "+91-9818331896",
+    "decision_maker_name": "Vipul Garg",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "vipul_garg@hotmail.com",
+    "contact_source": "ZaubaCorp (MCA records), Magicpin, Justdial, IndiaMART",
+    "contact_verification": "Verified via MCA/ZaubaCorp (CIN U28999UP2021PTC151303; Directors: Vipul Garg, Shruti Garg) and Magicpin/B2B listings (co-located at G-81/G-82 Site-B with sister/group entity S.P. Metaltech India Pvt. Ltd., Director: Pawan Garg)"
+  },
+  "operational_profile": {
+    "description": "Steel wire and fabricated metal component manufacturer (incorporated 2021) at Plot G-81 & G-82, Site-B, Surajpur Industrial Area, Greater Noida. Manufactures condenser wire mesh grilles, PVC-coated freezer/refrigerator wire baskets, stainless steel wire shelves, MS/HB/HHB/galvanized wires, and provides wire drawing, straightening, cutting, and annealing services.",
+    "industry": "Manufacturing & Industrial Suppliers (Steel Wire & Metal Component Fabrication)",
+    "scale": "Small-Medium",
+    "technology_maturity": "Low-Medium",
+    "notes": "Co-located at G-81/G-82 with S.P. Metaltech India Pvt. Ltd., serving white-goods/refrigeration OEMs (condenser grilles, freezer baskets) and industrial wire buyers. Uses Hotmail in MCA filings despite spwiretech.in domain reference."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 15,
+    "loc": 5,
+    "total": 90,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (vipul_garg@hotmail.com) + Phone (+91-9818331896)",
+  "hypotheses": [
+    {
+      "id": "HYP-081-1",
+      "problem": "Multi-stage WIP visibility across wire drawing, annealing, spot-welding, and PVC-coating operations for OEM appliance schedules",
+      "process": "Multi-Stage Shop-Floor WIP Tracking",
+      "evidence": "Co-located at G-81/G-82 with S.P. Metaltech India Pvt. Ltd., serving white-goods/refrigeration OEMs (condenser grilles, freezer baskets) and industrial wire buyers. Uses Hotmail in MCA filings despite spwiretech.in domain reference.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: multi-stage wip visibility across wire drawing, annealing, spot-welding, and pvc-coating operations for oem appliance schedules",
+      "question": "During your day-to-day operations at S.P. Wiretech India Pvt. Ltd., how does your team currently handle multi-stage wip visibility across wire drawing, annealing, spot-welding, and pvc-coating operations for oem appliance schedules?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-081-2",
+      "problem": "Inter-company inventory and job-work reconciliation between co-located entities (S.P. Wiretech and S.P. Metaltech)",
+      "process": "Inter-Entity Job-Work & Inventory Sync",
+      "evidence": "Co-located at G-81/G-82 with S.P. Metaltech India Pvt. Ltd., serving white-goods/refrigeration OEMs (condenser grilles, freezer baskets) and industrial wire buyers. Uses Hotmail in MCA filings despite spwiretech.in domain reference.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: inter-company inventory and job-work reconciliation between co-located entities (s.p. wiretech and s.p. metaltech)",
+      "question": "During your day-to-day operations at S.P. Wiretech India Pvt. Ltd., how does your team currently handle inter-company inventory and job-work reconciliation between co-located entities (s.p. wiretech and s.p. metaltech)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-081-3",
+      "problem": "Weight-to-piece conversion tracking, wire scrap/trim accounting, and OEM JIT delivery schedule adherence",
+      "process": "OEM Delivery Schedule & Scrap Analytics",
+      "evidence": "Co-located at G-81/G-82 with S.P. Metaltech India Pvt. Ltd., serving white-goods/refrigeration OEMs (condenser grilles, freezer baskets) and industrial wire buyers. Uses Hotmail in MCA filings despite spwiretech.in domain reference.",
+      "url": "https://www.zaubacorp.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: weight-to-piece conversion tracking, wire scrap/trim accounting, and oem jit delivery schedule adherence",
+      "question": "During your day-to-day operations at S.P. Wiretech India Pvt. Ltd., how does your team currently handle weight-to-piece conversion tracking, wire scrap/trim accounting, and oem jit delivery schedule adherence?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.zaubacorp.com",
+    "https://magicpin.in",
+    "https://www.indiamart.com",
+    "https://www.justdial.com"
+  ]
+}

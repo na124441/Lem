@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-016",
+  "business_name": "Mangalmay Institute of Management & Technology",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park II, Institutional Area, Greater Noida, UP",
+    "official_website": "https://www.mangalmay.org",
+    "official_email": "info@mangalmay.org",
+    "official_phone": "0120-2328400; 0120-2328401; 1800-103-3797; +91-9910255400; +91-9871211300",
+    "decision_maker_name": "Dr. Pramod Madeshia; Dr. Atul Mangal",
+    "decision_maker_designation": "Principal / Director (Dr. Pramod Madeshia); Chairman (Dr. Atul Mangal)",
+    "decision_maker_email": "principal@mangalmay.org",
+    "contact_source": "Official websites (mangalmay.org, mangalmay.net.in)",
+    "contact_verification": "Verified via official Mangalmay Group domains mangalmay.org and mangalmay.net.in"
+  },
+  "operational_profile": {
+    "description": "NAAC Grade 'A' accredited higher education group at Plot No. 8 & 9, Knowledge Park II offering AICTE-approved, AKTU/CCSU-affiliated programs in Management (MBA, BBA), Engineering (B.Tech CSE/AI/DS), Computer Applications (BCA), Commerce (B.Com), Education (B.Ed), and Pharmacy.",
+    "industry": "Higher Education (Management, Engineering & Allied Colleges)",
+    "scale": "Medium-Large (5,000+ active students across multi-program Knowledge Park II campus; 20+ PhD faculty)",
+    "technology_maturity": "Medium (Runs online admissions forms on mangalmay.org, an ERP-apps student/faculty portal, and EduGrievance module, with dual websites mangalmay.org and mangalmay.net.in)",
+    "notes": "Affiliated simultaneously with multiple regulators/universities (AKTU for B.Tech/MBA, CCSU for BBA/BCA/B.Com/B.Ed, PCI for D.Pharm), creating fragmented exam, syllabus, and compliance workflows compared to autonomous universities."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 14,
+    "ev": 11,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (principal@mangalmay.org) + Phone (0120-2328400)",
+  "hypotheses": [
+    {
+      "id": "HYP-016-1",
+      "problem": "Multi-university compliance overhead (AKTU vs CCSU exam schedules, internal mark formats, and attendance rules) inside a single campus ERP",
+      "process": "Academic Compliance Automation",
+      "evidence": "Affiliated simultaneously with multiple regulators/universities (AKTU for B.Tech/MBA, CCSU for BBA/BCA/B.Com/B.Ed, PCI for D.Pharm), creating fragmented exam, syllabus, and compliance workflows compared to autonomous universities.",
+      "url": "https://www.mangalmay.org",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: multi-university compliance overhead (aktu vs ccsu exam schedules, internal mark formats, and attendance rules) inside a single campus erp",
+      "question": "During your day-to-day operations at Mangalmay Institute of Management & Technology, how does your team currently handle multi-university compliance overhead (aktu vs ccsu exam schedules, internal mark formats, and attendance rules) inside a single campus erp?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-016-2",
+      "problem": "High-volume admission lead management and counselor follow-up across diverse UG/PG/diploma verticals",
+      "process": "Admissions CRM Workflow",
+      "evidence": "Affiliated simultaneously with multiple regulators/universities (AKTU for B.Tech/MBA, CCSU for BBA/BCA/B.Com/B.Ed, PCI for D.Pharm), creating fragmented exam, syllabus, and compliance workflows compared to autonomous universities.",
+      "url": "https://www.mangalmay.org",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: high-volume admission lead management and counselor follow-up across diverse ug/pg/diploma verticals",
+      "question": "During your day-to-day operations at Mangalmay Institute of Management & Technology, how does your team currently handle high-volume admission lead management and counselor follow-up across diverse ug/pg/diploma verticals?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-016-3",
+      "problem": "Manual tracking of student industry certifications, internships, and placement drives across 5,000+ students",
+      "process": "Placement & Certification Tracking",
+      "evidence": "Affiliated simultaneously with multiple regulators/universities (AKTU for B.Tech/MBA, CCSU for BBA/BCA/B.Com/B.Ed, PCI for D.Pharm), creating fragmented exam, syllabus, and compliance workflows compared to autonomous universities.",
+      "url": "https://www.mangalmay.org",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual tracking of student industry certifications, internships, and placement drives across 5,000+ students",
+      "question": "During your day-to-day operations at Mangalmay Institute of Management & Technology, how does your team currently handle manual tracking of student industry certifications, internships, and placement drives across 5,000+ students?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.mangalmay.org",
+    "https://www.mangalmay.net.in"
+  ]
+}

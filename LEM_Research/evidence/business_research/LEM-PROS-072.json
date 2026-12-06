@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-072",
+  "business_name": "Kesho Packaging Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No-38, Udyog Vihar, Ecotech-2, Greater Noida, UP 201306",
+    "official_website": "https://www.keshopackaging.com",
+    "official_email": "vp@keshopackaging.com, keshopackaging@gmail.com",
+    "official_phone": "+91-8586926709, 0120-4152701, 0120-4152702",
+    "decision_maker_name": "Vikas Goyal",
+    "decision_maker_designation": "Managing Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (keshopackaging.com), ZaubaCorp, IndiaMART",
+    "contact_verification": "Verified via official website keshopackaging.com and MCA corporate records (co-director: Preeti Goyal; CRISIL/Indopolygraph profiles also reference group entity Keshoram Manufacturing)"
+  },
+  "operational_profile": {
+    "description": "Automated corrugated and duplex carton packaging manufacturer at Plot No. 38, Udyog Vihar, Ecotech-2, Greater Noida (started as a manual plant in 2000). Operates a 10,000 sq m facility (6,000 sq m covered) featuring a 5-ply BHS automatic corrugated board plant, high-speed flexo printing/slotting and online stitching lines, captive power generators (320 KVA & 125 KVA), and an in-house fleet with capacity up to 4,500 MT/month for electronics, FMCG, beverage, and e-commerce clients.",
+    "industry": "Printing, Packaging & Stationery (Corrugated & Duplex Carton Manufacturing)",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Heavy-duty 5-ply BHS automated board line operator up to 4,500 MT/month. Still relies partly on Gmail alongside corporate domain email; high-speed flexo and converting lines create complex changeover and costing workflows."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 13,
+    "loc": 5,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (vp@keshopackaging.com) + Phone (+91-8586926709)",
+  "hypotheses": [
+    {
+      "id": "HYP-072-1",
+      "problem": "Job-order BOM costing and kraft-paper gsm/flute rate variance tracking across domestic and export heavy-duty box orders",
+      "process": "BOM Costing & Margin Analytics",
+      "evidence": "Heavy-duty 5-ply BHS automated board line operator up to 4,500 MT/month. Still relies partly on Gmail alongside corporate domain email; high-speed flexo and converting lines create complex changeover and costing workflows.",
+      "url": "https://www.keshopackaging.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: job-order bom costing and kraft-paper gsm/flute rate variance tracking across domestic and export heavy-duty box orders",
+      "question": "During your day-to-day operations at Kesho Packaging Pvt. Ltd., how does your team currently handle job-order bom costing and kraft-paper gsm/flute rate variance tracking across domestic and export heavy-duty box orders?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-072-2",
+      "problem": "High-speed 5-ply BHS line and flexo/stitching changeover scheduling to reduce machine downtime and work-in-process bottlenecks",
+      "process": "Shop-Floor Scheduling & OEE Tracking",
+      "evidence": "Heavy-duty 5-ply BHS automated board line operator up to 4,500 MT/month. Still relies partly on Gmail alongside corporate domain email; high-speed flexo and converting lines create complex changeover and costing workflows.",
+      "url": "https://www.keshopackaging.com",
+      "confidence": "High",
+      "category": "Automation and Robotics",
+      "intervention": "Practical automation and robotics workflow addressing: high-speed 5-ply bhs line and flexo/stitching changeover scheduling to reduce machine downtime and work-in-process bottlenecks",
+      "question": "During your day-to-day operations at Kesho Packaging Pvt. Ltd., how does your team currently handle high-speed 5-ply bhs line and flexo/stitching changeover scheduling to reduce machine downtime and work-in-process bottlenecks?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-072-3",
+      "problem": "In-house transport fleet dispatch planning and proof-of-delivery (POD) reconciliation for bulk FMCG and e-commerce buyers",
+      "process": "Dispatch & POD Reconciliation",
+      "evidence": "Heavy-duty 5-ply BHS automated board line operator up to 4,500 MT/month. Still relies partly on Gmail alongside corporate domain email; high-speed flexo and converting lines create complex changeover and costing workflows.",
+      "url": "https://www.keshopackaging.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: in-house transport fleet dispatch planning and proof-of-delivery (pod) reconciliation for bulk fmcg and e-commerce buyers",
+      "question": "During your day-to-day operations at Kesho Packaging Pvt. Ltd., how does your team currently handle in-house transport fleet dispatch planning and proof-of-delivery (pod) reconciliation for bulk fmcg and e-commerce buyers?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.keshopackaging.com",
+    "https://www.zaubacorp.com",
+    "https://www.indiamart.com",
+    "https://www.crisil.com"
+  ]
+}

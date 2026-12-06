@@ -1,0 +1,68 @@
+{
+  "business_id": "LEM-PROS-002",
+  "business_name": "Natures Pharmacy & Clinic",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Gautam Buddha Expressway, Sadar, Knowledge Park II, Greater Noida, UP",
+    "official_website": "Not Found (Listed on Noida24, Magicpin, Justdial)",
+    "official_email": "Not Found",
+    "official_phone": "+91 78369 72477",
+    "decision_maker_name": "Unknown (Owner / Lead Physician — verify via phone or storefront)",
+    "decision_maker_designation": "Owner / Clinic Administrator",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Phone Verified (+91 78369 72477); Address Verified; Owner Name & Email Not Found"
+  },
+  "operational_profile": {
+    "description": "Combined retail chemist/pharmacy and outpatient clinic located at D-103 & 104, First Floor, India Expo Plaza, Knowledge Park II, open 9:00 AM–11:00 PM, offering prescription medicines, OTC supplements, surgical items, baby care, and clinical consultations.",
+    "industry": "Healthcare & Retail Pharmacy / Clinic",
+    "scale": "Micro (Single storefront clinic + pharmacy)",
+    "technology_maturity": "Low (Directory listings only; no standalone website or online booking portal)",
+    "notes": "Verified exact suite address D-103 & 104, First Floor, India Expo Plaza, KP II (near KP2 Metro / Tugalpur). Long operating hours (9 AM–11 PM) serving nearby student/residential population with dual clinic + pharmacy counter."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 12,
+    "imp": 15,
+    "acc": 9,
+    "ev": 11,
+    "loc": 5,
+    "total": 70,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91 78369 72477) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-002-1",
+      "problem": "Manual handoff between clinical consultations and pharmacy dispensing plus lack of automated repeat-refill reminders",
+      "process": "Clinic-to-Pharmacy Prescription & Follow-up Workflow",
+      "evidence": "Operates dual pharmacy and clinic storefront with no web portal or digital patient intake system.",
+      "url": "https://www.noida24.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Simple digital prescription & WhatsApp refill/follow-up reminder workflow tailored to small clinics.",
+      "question": "When a patient finishes a consultation at the clinic, how is the prescription handed off to the pharmacy counter and tracked for follow-ups?",
+      "feasibility": "High — lightweight clinic-pharmacy queue & follow-up app"
+    },
+    {
+      "id": "HYP-002-2",
+      "problem": "Unstructured walk-in doctor slot visibility and extended-hours (9 AM–11 PM) inventory/shift handover",
+      "process": "Appointment Scheduling & Shift Handover",
+      "evidence": "Listed with 9 AM–11 PM timings in a student-heavy metro-adjacent plaza with no online slot booking.",
+      "url": "https://www.magicpin.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "QR-code / WhatsApp clinic token & doctor-availability status plus daily shift-closing stock alert.",
+      "question": "Do students or nearby residents call frequently to check whether the doctor is available or if a specific medicine is in stock?",
+      "feasibility": "High — simple QR/WhatsApp status & stock lookup"
+    }
+  ],
+  "source_urls": [
+    "https://www.noida24.com",
+    "https://www.magicpin.in",
+    "https://www.justdial.com"
+  ]
+}

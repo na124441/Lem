@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-087",
+  "business_name": "Dhingra Graphics & Packaging Pvt. Ltd.",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "B-5, Sector 63, Noida, UP 201307",
+    "official_website": "https://www.dgpl.in",
+    "official_email": "info@dgpl.in",
+    "official_phone": "+91-9560464777, +91-9810923333, 0120-2403001/02/03/04",
+    "decision_maker_name": "Sanjiv Dhingra",
+    "decision_maker_designation": "Director (Board also includes Raj Dhingra Rani, Monika Dhingra)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "dgpl.in, zaubacorp.com, tofler.in",
+    "contact_verification": "Verified via official website (dgpl.in) and MCA/ZaubaCorp corporate filings"
+  },
+  "operational_profile": {
+    "description": "Incorporated private limited packaging converter and exporter at B-5, Sector 63, Noida, operating a ~35,000 sq ft facility converting ~800 MT of paper/month. Manufactures multi-color printed corrugated boxes, export-grade heavy-duty cartons, mono cartons, PDQ/CDU retail display units, POP hanger boxes, edge protectors, slip sheets, paper pallets, and Gaylord boxes using KBA large-format offset, automatic sheet laminators, 2-color flexo board printers, and an in-house structural design & QC lab.",
+    "industry": "Corrugated & Offset Packaging Manufacturing",
+    "scale": "Medium",
+    "technology_maturity": "Low-Medium",
+    "notes": "High capital investment in shop-floor converting machinery (KBA offset, 1450mm laminator, 60x115 flexo, 60x100 die-cutters) with estimated ₹25-50 Cr revenue bracket. Note: ZaubaCorp lists `rupesh@dgpl.in` as a corporate filing contact, which is not verified as Sanjiv Dhingra's direct email."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 14,
+    "loc": 4,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@dgpl.in) + Phone (+91-9560464777)",
+  "hypotheses": [
+    {
+      "id": "HYP-087-1",
+      "problem": "Multi-stage job-order WIP and machine-line scheduling bottlenecks across corrugation, offset printing, lamination, and die-cutting",
+      "process": "MES / Shop-Floor WIP Tracking",
+      "evidence": "High capital investment in shop-floor converting machinery (KBA offset, 1450mm laminator, 60x115 flexo, 60x100 die-cutters) with estimated ₹25-50 Cr revenue bracket. Note: ZaubaCorp lists `rupesh@dgpl.in` as a corporate filing contact, which is not verified as Sanjiv Dhingra's direct email.",
+      "url": "https://www.dgpl.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: multi-stage job-order wip and machine-line scheduling bottlenecks across corrugation, offset printing, lamination, and die-cutting",
+      "question": "During your day-to-day operations at Dhingra Graphics & Packaging Pvt. Ltd., how does your team currently handle multi-stage job-order wip and machine-line scheduling bottlenecks across corrugation, offset printing, lamination, and die-cutting?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-087-2",
+      "problem": "Complex BOM and board-grade costing / quote turnaround for custom structural PDQ displays and export corrugated cartons",
+      "process": "Automated BOM & Quote Estimation",
+      "evidence": "High capital investment in shop-floor converting machinery (KBA offset, 1450mm laminator, 60x115 flexo, 60x100 die-cutters) with estimated ₹25-50 Cr revenue bracket. Note: ZaubaCorp lists `rupesh@dgpl.in` as a corporate filing contact, which is not verified as Sanjiv Dhingra's direct email.",
+      "url": "https://www.dgpl.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: complex bom and board-grade costing / quote turnaround for custom structural pdq displays and export corrugated cartons",
+      "question": "During your day-to-day operations at Dhingra Graphics & Packaging Pvt. Ltd., how does your team currently handle complex bom and board-grade costing / quote turnaround for custom structural pdq displays and export corrugated cartons?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-087-3",
+      "problem": "Paper reel inventory reconciliation and trim-waste tracking against 800 MT/month conversion throughput",
+      "process": "Inventory & Waste Analytics",
+      "evidence": "High capital investment in shop-floor converting machinery (KBA offset, 1450mm laminator, 60x115 flexo, 60x100 die-cutters) with estimated ₹25-50 Cr revenue bracket. Note: ZaubaCorp lists `rupesh@dgpl.in` as a corporate filing contact, which is not verified as Sanjiv Dhingra's direct email.",
+      "url": "https://www.dgpl.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: paper reel inventory reconciliation and trim-waste tracking against 800 mt/month conversion throughput",
+      "question": "During your day-to-day operations at Dhingra Graphics & Packaging Pvt. Ltd., how does your team currently handle paper reel inventory reconciliation and trim-waste tracking against 800 mt/month conversion throughput?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.dgpl.in",
+    "https://www.zaubacorp.com",
+    "https://www.tofler.in",
+    "https://www.kompass.com"
+  ]
+}

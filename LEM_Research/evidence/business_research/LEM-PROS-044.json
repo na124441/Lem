@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-044",
+  "business_name": "Hungry Scholars",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP",
+    "official_website": "https://hungryscholars.in",
+    "official_email": "Not Found",
+    "official_phone": "+91 98105 91623",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (hungryscholars.in / hungryscholars.com referenced) and Magicpin outlet listing",
+    "contact_verification": "Website confirmed with web contact form only (no plain-text public email); phone (+91 98105 91623) retrieved from Magicpin KP3 listing (near Namoli/Plot No. 1, KP3). Owner name not publicly disclosed."
+  },
+  "operational_profile": {
+    "description": "Budget-friendly student eatery and fast-food joint in Knowledge Park III (near Namoli / Dronacharya College / Kasna corridor), Greater Noida (201310). Offers North Indian quick bites, pizzas, pastas, rolls, and affordable everyday meals (<INR 500) for college students and hostel residents via dine-in, takeaway, Swiggy, and Zomato.",
+    "industry": "Restaurants & Food Services (Fast Food / Student Cafe)",
+    "scale": "Micro-Small (Single-outlet student-focused eatery)",
+    "technology_maturity": "Low-Medium (Basic website with contact form, active on Swiggy/Zomato/District/Magicpin/Justdial)",
+    "notes": "Targets high-volume, low-margin student orders around KP3 colleges and hostels. Heavy reliance on food aggregators for delivery discovery."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 13,
+    "imp": 13,
+    "acc": 8,
+    "ev": 14,
+    "loc": 5,
+    "total": 69,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91 98105 91623) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-044-1",
+      "problem": "High Swiggy/Zomato commissions (20-30%) severely compress margins on low-ticket student meal orders (<INR 250).",
+      "process": "Direct Hostel Ordering & Subscription Engine",
+      "evidence": "Targets high-volume, low-margin student orders around KP3 colleges and hostels. Heavy reliance on food aggregators for delivery discovery.",
+      "url": "https://hungryscholars.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: high swiggy/zomato commissions (20-30%) severely compress margins on low-ticket student meal orders (<inr 250).",
+      "question": "During your day-to-day operations at Hungry Scholars, how does your team currently handle high swiggy/zomato commissions (20-30%) severely compress margins on low-ticket student meal orders (<inr 250)?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-044-2",
+      "problem": "Manual hostel delivery coordination and late-night/exam-week rush order tracking via phone calls and WhatsApp.",
+      "process": "Aggregator Commission & Payout Reconciliation",
+      "evidence": "Targets high-volume, low-margin student orders around KP3 colleges and hostels. Heavy reliance on food aggregators for delivery discovery.",
+      "url": "https://hungryscholars.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual hostel delivery coordination and late-night/exam-week rush order tracking via phone calls and whatsapp.",
+      "question": "During your day-to-day operations at Hungry Scholars, how does your team currently handle manual hostel delivery coordination and late-night/exam-week rush order tracking via phone calls and whatsapp?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-044-3",
+      "problem": "Lack of repeat customer loyalty or direct hostel tiffin/combo subscription billing outside aggregator apps.",
+      "process": "Lightweight Kitchen Display & Dispatch Tracking",
+      "evidence": "Targets high-volume, low-margin student orders around KP3 colleges and hostels. Heavy reliance on food aggregators for delivery discovery.",
+      "url": "https://hungryscholars.in",
+      "confidence": "High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: lack of repeat customer loyalty or direct hostel tiffin/combo subscription billing outside aggregator apps.",
+      "question": "During your day-to-day operations at Hungry Scholars, how does your team currently handle lack of repeat customer loyalty or direct hostel tiffin/combo subscription billing outside aggregator apps?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://hungryscholars.in",
+    "https://www.magicpin.in",
+    "https://www.swiggy.com",
+    "https://www.justdial.com"
+  ]
+}

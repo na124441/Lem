@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-098",
+  "business_name": "Vandana Graphics Pvt. Ltd.",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "C-53, Sector-6, Noida, UP 201301",
+    "official_website": "https://vandanagraphics.com",
+    "official_email": "info@vandanagraphics.com, sales@vandanagraphics.com",
+    "official_phone": "+91-7838084935, +91-9810039973, +91-9810109783",
+    "decision_maker_name": "Ankit Seth",
+    "decision_maker_designation": "CEO (Registered Directors: Rajesh Seth, Shakun Seth)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "vandanagraphics.in, vandanagraphics.com, zaubacorp.com, indiamart.com",
+    "contact_verification": "Verified via official website, MCA/ZaubaCorp filings, and IndiaMART profile"
+  },
+  "operational_profile": {
+    "description": "Operating since 1993 at C-53, Sector 6, Noida, Vandana Graphics Pvt. Ltd. is an ISO 9001:2015, CE, and WHO-GMP certified manufacturer and exporter of medical-grade thermal chart papers and diagnostic consumables—including 1/3/6/12-channel ECG rolls/Z-fold/sheets (compatible with BPL, GE, Schiller, Mortara), CTG fetal monitor charts, TMT/EEG/ultrasound thermal papers, ECG/ultrasound gels, disposable electrodes, and POS rolls—supplying corporate hospitals, diagnostics, GeM portal buyers, and export markets.",
+    "industry": "Specialty Medical Chart Paper & Diagnostic Consumables Manufacturing",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "High SKU fragmentation across OEM medical device chart compatibility (roll widths, core diameters, grid colors, Z-fold specs) and multi-channel distribution (GeM government tenders, hospital direct, Amazon/Flipkart, exports)."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 12,
+    "loc": 4,
+    "total": 85,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@vandanagraphics.com) + Phone (+91-7838084935)",
+  "hypotheses": [
+    {
+      "id": "HYP-098-1",
+      "problem": "Managing hundreds of device-specific SKU specifications (grid templates, roll dimensions, thermal coating grades) during slitting/printing job setup",
+      "process": "Multi-Channel Order & SKU Reconciliation",
+      "evidence": "High SKU fragmentation across OEM medical device chart compatibility (roll widths, core diameters, grid colors, Z-fold specs) and multi-channel distribution (GeM government tenders, hospital direct, Amazon/Flipkart, exports).",
+      "url": "https://vandanagraphics.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: managing hundreds of device-specific sku specifications (grid templates, roll dimensions, thermal coating grades) during slitting/printing job setup",
+      "question": "During your day-to-day operations at Vandana Graphics Pvt. Ltd., how does your team currently handle managing hundreds of device-specific sku specifications (grid templates, roll dimensions, thermal coating grades) during slitting/printing job setup?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-098-2",
+      "problem": "Multi-channel order & inventory reconciliation across GeM tenders, hospital contracts, e-commerce marketplaces, and export shipments",
+      "process": "Spec-to-Print Job Routing",
+      "evidence": "High SKU fragmentation across OEM medical device chart compatibility (roll widths, core diameters, grid colors, Z-fold specs) and multi-channel distribution (GeM government tenders, hospital direct, Amazon/Flipkart, exports).",
+      "url": "https://vandanagraphics.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: multi-channel order & inventory reconciliation across gem tenders, hospital contracts, e-commerce marketplaces, and export shipments",
+      "question": "During your day-to-day operations at Vandana Graphics Pvt. Ltd., how does your team currently handle multi-channel order & inventory reconciliation across gem tenders, hospital contracts, e-commerce marketplaces, and export shipments?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-098-3",
+      "problem": "WHO-GMP / ISO 9001 batch quality documentation and thermal-sensitivity shelf-life tracking",
+      "process": "Compliance Batch Traceability",
+      "evidence": "High SKU fragmentation across OEM medical device chart compatibility (roll widths, core diameters, grid colors, Z-fold specs) and multi-channel distribution (GeM government tenders, hospital direct, Amazon/Flipkart, exports).",
+      "url": "https://vandanagraphics.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: who-gmp / iso 9001 batch quality documentation and thermal-sensitivity shelf-life tracking",
+      "question": "During your day-to-day operations at Vandana Graphics Pvt. Ltd., how does your team currently handle who-gmp / iso 9001 batch quality documentation and thermal-sensitivity shelf-life tracking?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://vandanagraphics.com",
+    "https://vandanagraphics.in",
+    "https://www.zaubacorp.com",
+    "https://www.indiamart.com"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "business_id": "LEM-PROS-022",
+  "business_name": "Sharda Hospital's Blood Bank",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "DUPLICATE_SUBUNIT",
+    "parent": "LEM-PROS-021",
+    "note": "Internal F-Block Blood Bank of Sharda Hospital (LEM-PROS-021)"
+  },
+  "verified_facts": {
+    "address": "Plot No. 32–34, Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://www.shardahospital.org",
+    "official_email": "info@shardahospital.org; mahesh.ranakoti@sharda.ac.in",
+    "official_phone": "+91-9897902674; +91-8447333999; 0120-2333999",
+    "decision_maker_name": "Dr. Suparna Dubey; Dr. Anshu Gupta Devra; Mahesh Chandra Ranakoti",
+    "decision_maker_designation": "In-charge, Blood Centre (Dr. Suparna Dubey); HOD Pathology (Dr. Anshu Gupta Devra); Technical Officer (Mahesh Chandra Ranakoti)",
+    "decision_maker_email": "mahesh.ranakoti@sharda.ac.in",
+    "contact_source": "Official Sharda Hospital & Sharda University event/faculty disclosures (shardahospital.org, shardaevents.com)",
+    "contact_verification": "Verified via official Sharda Hospital and Sharda University publications"
+  },
+  "operational_profile": {
+    "description": "Institutional Blood Centre / Blood Bank located on the Ground Floor of F Block inside Sharda Hospital (Plot No. 32-34, Knowledge Park III), supporting inpatient surgeries, trauma, oncology, and component separation under Sharda Hospital's NABH/NABL-accredited medical infrastructure.",
+    "industry": "Healthcare (Hospital Blood Centre / Pathology Sub-Unit)",
+    "scale": "Medium (Departmental unit serving a 900-1,200+ bed tertiary teaching hospital)",
+    "technology_maturity": "Medium (Operates within Sharda Hospital's HMS/NABL laboratory workflow and e-RaktKosh regulatory reporting; no independent external portal)",
+    "notes": "DUPLICATE / SUB-UNIT FLAG: Not an independent standalone business — it is an internal clinical department (F Block, Ground Floor) of LEM-PROS-021 (Sharda Hospital). Outreach should be routed through Sharda Hospital / Pathology leadership rather than treated as a separate commercial prospect."
+  },
+  "scoring_100pt": {
+    "eng": 14,
+    "comp": 13,
+    "imp": 11,
+    "acc": 6,
+    "ev": 7,
+    "loc": 3,
+    "total": 54,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Route via Parent Entity (LEM-PROS-021)",
+  "hypotheses": [
+    {
+      "id": "HYP-022-1",
+      "problem": "Real-time blood-component stock visibility and cross-match request turnaround between OT/ICU/ER and F Block Blood Centre",
+      "process": "Blood Bank Inventory & Cold-Chain Tracking",
+      "evidence": "DUPLICATE / SUB-UNIT FLAG: Not an independent standalone business — it is an internal clinical department (F Block, Ground Floor) of LEM-PROS-021 (Sharda Hospital). Outreach should be routed through Sharda Hospital / Pathology leadership rather than treated as a separate commercial prospect.",
+      "url": "https://www.shardahospital.org",
+      "confidence": "Medium",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: real-time blood-component stock visibility and cross-match request turnaround between ot/icu/er and f block blood centre",
+      "question": "During your day-to-day operations at Sharda Hospital's Blood Bank, how does your team currently handle real-time blood-component stock visibility and cross-match request turnaround between ot/icu/er and f block blood centre?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-022-2",
+      "problem": "Voluntary donor camp scheduling, donor recall registries for rare blood groups, and expiry/wastage minimization",
+      "process": "Donor CRM & Camp Scheduling",
+      "evidence": "DUPLICATE / SUB-UNIT FLAG: Not an independent standalone business — it is an internal clinical department (F Block, Ground Floor) of LEM-PROS-021 (Sharda Hospital). Outreach should be routed through Sharda Hospital / Pathology leadership rather than treated as a separate commercial prospect.",
+      "url": "https://www.shardahospital.org",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: voluntary donor camp scheduling, donor recall registries for rare blood groups, and expiry/wastage minimization",
+      "question": "During your day-to-day operations at Sharda Hospital's Blood Bank, how does your team currently handle voluntary donor camp scheduling, donor recall registries for rare blood groups, and expiry/wastage minimization?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-022-3",
+      "problem": "Dual regulatory logging between internal hospital HMS, NABL quality records, and national e-RaktKosh reporting",
+      "process": "LIMS/HMS Integration",
+      "evidence": "DUPLICATE / SUB-UNIT FLAG: Not an independent standalone business — it is an internal clinical department (F Block, Ground Floor) of LEM-PROS-021 (Sharda Hospital). Outreach should be routed through Sharda Hospital / Pathology leadership rather than treated as a separate commercial prospect.",
+      "url": "https://www.shardahospital.org",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: dual regulatory logging between internal hospital hms, nabl quality records, and national e-raktkosh reporting",
+      "question": "During your day-to-day operations at Sharda Hospital's Blood Bank, how does your team currently handle dual regulatory logging between internal hospital hms, nabl quality records, and national e-raktkosh reporting?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.shardahospital.org",
+    "https://shardaevents.com"
+  ]
+}

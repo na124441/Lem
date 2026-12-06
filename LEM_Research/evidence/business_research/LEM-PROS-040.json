@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-040",
+  "business_name": "Cafe The Circle",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Vibha Farm, Near RCI Vidhya Vihar, Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91 85279 00987; +91 96540 79408",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "So.city, Justdial, Magicpin, WhatsHot listings",
+    "contact_verification": "Phone numbers listed on So.city/local directories; cafethecircle.com referenced in third-party directory text does not resolve to an active website for this business"
+  },
+  "operational_profile": {
+    "description": "Open-air farmhouse-style cafe and intimate outdoor event/party lawn located at Vibha Farm, near RCI Vidya Vihar, Knowledge Park III, Greater Noida. Known for rustic hut seating, board games, dine-in hangout, and private group/farm events rather than consistent food delivery.",
+    "industry": "Restaurants & Food Services / Farmhouse Cafe & Event Space",
+    "scale": "Small (Single farmhouse property combining casual cafe and outdoor event lawn)",
+    "technology_maturity": "Low (No active standalone website or public email; relies on phone/social channels and directory listings on Justdial, Magicpin, LBB, and wedding/event platforms)",
+    "notes": "Dual business model: daily student/group dine-in cafe plus private farmhouse event bookings, which also disrupts delivery availability on Zomato/Swiggy."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 13,
+    "imp": 13,
+    "acc": 8,
+    "ev": 14,
+    "loc": 5,
+    "total": 69,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91 85279 00987) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-040-1",
+      "problem": "Managing private farmhouse event/lawn bookings, deposits, and hut reservations manually over phone/WhatsApp",
+      "process": "Event & Hut Reservation Booking System",
+      "evidence": "Dual business model: daily student/group dine-in cafe plus private farmhouse event bookings, which also disrupts delivery availability on Zomato/Swiggy.",
+      "url": "https://so.city",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: managing private farmhouse event/lawn bookings, deposits, and hut reservations manually over phone/whatsapp",
+      "question": "During your day-to-day operations at Cafe The Circle, how does your team currently handle managing private farmhouse event/lawn bookings, deposits, and hut reservations manually over phone/whatsapp?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-040-2",
+      "problem": "Inventory & kitchen prep mismatch between unpredictable weekend event crowds and regular cafe footfall",
+      "process": "Cafe + Event Kitchen Inventory Planner",
+      "evidence": "Dual business model: daily student/group dine-in cafe plus private farmhouse event bookings, which also disrupts delivery availability on Zomato/Swiggy.",
+      "url": "https://so.city",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: inventory & kitchen prep mismatch between unpredictable weekend event crowds and regular cafe footfall",
+      "question": "During your day-to-day operations at Cafe The Circle, how does your team currently handle inventory & kitchen prep mismatch between unpredictable weekend event crowds and regular cafe footfall?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-040-3",
+      "problem": "Lack of an active web booking/menu portal causing missed inquiries from corporate/college group parties",
+      "process": "Digital Menu & Direct Inquiry Portal",
+      "evidence": "Dual business model: daily student/group dine-in cafe plus private farmhouse event bookings, which also disrupts delivery availability on Zomato/Swiggy.",
+      "url": "https://so.city",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: lack of an active web booking/menu portal causing missed inquiries from corporate/college group parties",
+      "question": "During your day-to-day operations at Cafe The Circle, how does your team currently handle lack of an active web booking/menu portal causing missed inquiries from corporate/college group parties?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://so.city",
+    "https://www.justdial.com",
+    "https://www.whatshot.in",
+    "https://www.magicpin.in"
+  ]
+}

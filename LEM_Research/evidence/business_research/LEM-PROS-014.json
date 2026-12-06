@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-014",
+  "business_name": "BIMTECH (Birla Institute of Management Technology)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 5, Knowledge Park II, Greater Noida, UP 201306",
+    "official_website": "https://www.bimtech.ac.in",
+    "official_email": "admission@bimtech.ac.in",
+    "official_phone": "+91-120-6843000; +91-9718444466; 1800-5723-999",
+    "decision_maker_name": "Dr. Prabina Rajib",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "director@bimtech.ac.in",
+    "contact_source": "Official website (bimtech.ac.in)",
+    "contact_verification": "Verified via official bimtech.ac.in website"
+  },
+  "operational_profile": {
+    "description": "Premier residential private business school established in 1988 under the Birla Group at Plot No. 5, Knowledge Park II. Offers AICTE-approved, NBA-accredited, and globally AACSB-accredited PGDM programs (Core, International Business, Insurance Business Management, Retail Management) and Fellowship programs; ranked #61 in NIRF Management.",
+    "industry": "Higher Education (Management Institute / Business School)",
+    "scale": "Large (~1,100-1,200+ residential PGDM/fellowship students and substantial full-time/visiting faculty)",
+    "technology_maturity": "High (Centralized portal ecosystem linking MasterSoft ERP, MIS Portal, HRMS Portal, Fee Portal, Exam Services, and Moodle LMS at lms.bimtech.ac.in)",
+    "notes": "AACSB accreditation imposes strict continuous improvement (AoL - Assurance of Learning) and research output tracking. Residential campus requires integrated hostel, dining, executive education, and alumni workflows."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 14,
+    "ev": 6,
+    "loc": 5,
+    "total": 76,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (director@bimtech.ac.in) + Phone (+91-120-6843000)",
+  "hypotheses": [
+    {
+      "id": "HYP-014-1",
+      "problem": "Cross-system integration gaps across multiple specialized portals (MasterSoft ERP, MIS, HRMS, Moodle LMS, and Exam Services)",
+      "process": "Enterprise Systems Integration",
+      "evidence": "AACSB accreditation imposes strict continuous improvement (AoL - Assurance of Learning) and research output tracking. Residential campus requires integrated hostel, dining, executive education, and alumni workflows.",
+      "url": "https://www.bimtech.ac.in",
+      "confidence": "Low-Medium",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: cross-system integration gaps across multiple specialized portals (mastersoft erp, mis, hrms, moodle lms, and exam services)",
+      "question": "During your day-to-day operations at BIMTECH (Birla Institute of Management Technology), how does your team currently handle cross-system integration gaps across multiple specialized portals (mastersoft erp, mis, hrms, moodle lms, and exam services)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-014-2",
+      "problem": "AACSB Assurance of Learning (AoL) rubric collection, faculty intellectual contribution tracking, and accreditation audit reporting",
+      "process": "Accreditation Analytics",
+      "evidence": "AACSB accreditation imposes strict continuous improvement (AoL - Assurance of Learning) and research output tracking. Residential campus requires integrated hostel, dining, executive education, and alumni workflows.",
+      "url": "https://www.bimtech.ac.in",
+      "confidence": "Low-Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: aacsb assurance of learning (aol) rubric collection, faculty intellectual contribution tracking, and accreditation audit reporting",
+      "question": "During your day-to-day operations at BIMTECH (Birla Institute of Management Technology), how does your team currently handle aacsb assurance of learning (aol) rubric collection, faculty intellectual contribution tracking, and accreditation audit reporting?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-014-3",
+      "problem": "Corporate placement, summer internship, and alumni mentorship matching workflow friction",
+      "process": "Career Services Automation",
+      "evidence": "AACSB accreditation imposes strict continuous improvement (AoL - Assurance of Learning) and research output tracking. Residential campus requires integrated hostel, dining, executive education, and alumni workflows.",
+      "url": "https://www.bimtech.ac.in",
+      "confidence": "Low-Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: corporate placement, summer internship, and alumni mentorship matching workflow friction",
+      "question": "During your day-to-day operations at BIMTECH (Birla Institute of Management Technology), how does your team currently handle corporate placement, summer internship, and alumni mentorship matching workflow friction?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.bimtech.ac.in",
+    "https://www.aacsb.edu"
+  ]
+}

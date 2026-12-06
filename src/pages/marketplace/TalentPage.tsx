@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ExternalLink, MapPin, Search, User } from 'lucide-react';
+import { Award, ExternalLink, MapPin, Search, User } from 'lucide-react';
 import { fetchEngineeringTalent } from '@/services/marketplaceService';
 import type { EngineerDirectoryEntry } from '@/types/marketplace';
 import { Badge, Card, inputBaseClass } from '@/components/ui/Primitives';
@@ -54,7 +54,7 @@ export function TalentPage() {
         </Card>
       ) : (
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {talent.map(({ profile, engineer, skills }) => (
+          {talent.map(({ profile, engineer, skills, certifications }) => (
             <Card key={profile.id} className="flex flex-col justify-between gap-3">
               <div className="space-y-2.5">
                 <div className="flex items-start gap-3">
@@ -64,10 +64,21 @@ export function TalentPage() {
                   <div className="min-w-0">
                     <div className="truncate text-sm font-bold">{profile.display_name}</div>
                     <div className="truncate text-xs text-zinc-500 dark:text-[#9ca396]">
-                      {engineer.headline || engineer.discipline || 'Software Engineer'}
+                      {engineer.headline || engineer.discipline || 'Engineering Solver'}
                     </div>
                   </div>
                 </div>
+
+                {certifications && certifications.length > 0 && (
+                  <div className="flex flex-wrap gap-1">
+                    {certifications.map((cert) => (
+                      <Badge key={cert.id} variant="lime">
+                        <Award className="h-3 w-3" />
+                        {cert.category_name} · {cert.level}
+                      </Badge>
+                    ))}
+                  </div>
+                )}
 
                 {profile.location && (
                   <div className="flex items-center gap-1 text-xs text-zinc-500 dark:text-[#9ca396]">

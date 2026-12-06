@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-093",
+  "business_name": "Training Basket (Sector 62)",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. A-40, Unit No. 207, The I-Thum, Tower A, 2nd Floor, Sector 62, Noida, UP 201309",
+    "official_website": "https://www.trainingbasket.in",
+    "official_email": "enquiry@trainingbasket.in, support@trainingbasket.in",
+    "official_phone": "+91-9015887887, +91-9899080006",
+    "decision_maker_name": "Nayan Verma",
+    "decision_maker_designation": "Founder & CEO (Co-founder: Rishabh Raj)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "trainingbasket.in, collegedunia.com",
+    "contact_verification": "Verified via official website (trainingbasket.in) and education directories"
+  },
+  "operational_profile": {
+    "description": "Located at Unit 207, Tower A, The I-Thum, Plot A-40, Sector 62, Noida, Training Basket is an IT certification and corporate training institute offering classroom, online, and B2B upskilling cohorts in DevOps (Docker, Kubernetes, Terraform, Jenkins), AWS/Azure/GCP cloud architecture, Linux, Python, Full Stack Development, and Data Analytics, backed by placement support and capstone projects.",
+    "industry": "IT Training & Corporate EdTech Institute",
+    "scale": "Small",
+    "technology_maturity": "Medium",
+    "notes": "Operates small-to-mid classroom batches and custom corporate agile upskilling pods; uses standard web lead forms, WhatsApp, and Zoho Recruit for hiring/placement workflows."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 13,
+    "imp": 15,
+    "acc": 13,
+    "ev": 12,
+    "loc": 4,
+    "total": 75,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (enquiry@trainingbasket.in) + Phone (+91-9015887887)",
+  "hypotheses": [
+    {
+      "id": "HYP-093-1",
+      "problem": "Fragmented student lifecycle tracking across lead inquiry, batch attendance, cloud lab sandbox provisioning, capstone assessment, and placement drives",
+      "process": "EdTech Student & Placement CRM",
+      "evidence": "Operates small-to-mid classroom batches and custom corporate agile upskilling pods; uses standard web lead forms, WhatsApp, and Zoho Recruit for hiring/placement workflows.",
+      "url": "https://www.trainingbasket.in",
+      "confidence": "High",
+      "category": "Cloud Infrastructure",
+      "intervention": "Practical cloud infrastructure workflow addressing: fragmented student lifecycle tracking across lead inquiry, batch attendance, cloud lab sandbox provisioning, capstone assessment, and placement drives",
+      "question": "During your day-to-day operations at Training Basket (Sector 62), how does your team currently handle fragmented student lifecycle tracking across lead inquiry, batch attendance, cloud lab sandbox provisioning, capstone assessment, and placement drives?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-093-2",
+      "problem": "Manual cloud lab cost control (AWS/Azure/GCP student accounts) and automated idle-resource teardown",
+      "process": "Cloud Lab Cost/Provisioning Automation",
+      "evidence": "Operates small-to-mid classroom batches and custom corporate agile upskilling pods; uses standard web lead forms, WhatsApp, and Zoho Recruit for hiring/placement workflows.",
+      "url": "https://www.trainingbasket.in",
+      "confidence": "High",
+      "category": "Cloud Infrastructure",
+      "intervention": "Practical cloud infrastructure workflow addressing: manual cloud lab cost control (aws/azure/gcp student accounts) and automated idle-resource teardown",
+      "question": "During your day-to-day operations at Training Basket (Sector 62), how does your team currently handle manual cloud lab cost control (aws/azure/gcp student accounts) and automated idle-resource teardown?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-093-3",
+      "problem": "Corporate training proposal generation, trainer scheduling, and client feedback reporting",
+      "process": "Cohort Operations Portal",
+      "evidence": "Operates small-to-mid classroom batches and custom corporate agile upskilling pods; uses standard web lead forms, WhatsApp, and Zoho Recruit for hiring/placement workflows.",
+      "url": "https://www.trainingbasket.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: corporate training proposal generation, trainer scheduling, and client feedback reporting",
+      "question": "During your day-to-day operations at Training Basket (Sector 62), how does your team currently handle corporate training proposal generation, trainer scheduling, and client feedback reporting?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.trainingbasket.in",
+    "https://collegedunia.com",
+    "https://builtin.com"
+  ]
+}

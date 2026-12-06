@@ -1,0 +1,58 @@
+{
+  "business_id": "LEM-PROS-010",
+  "business_name": "Jubilant Generics Limited (KP2 Unit)",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "ENTERPRISE_LOW_FIT",
+    "note": "Jubilant Pharmova R&D/corporate site; high procurement barrier"
+  },
+  "verified_facts": {
+    "address": "Plot No. 15, Knowledge Park II, Greater Noida, UP 201306",
+    "official_website": "https://www.jubilantgenerics.com/contact-us",
+    "official_email": "support@jubl.com; investors@jubl.com",
+    "official_phone": "+91-0120-7186000 (KP2 Unit); +91-120-4361000 (Noida Corporate)",
+    "decision_maker_name": "Not Identified (Site/Facility Head private under corporate policy)",
+    "decision_maker_designation": "Site Head / Facility Operations & IT Manager",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Website, Facility Phone & Corporate Support Email Verified; Site Leadership Private"
+  },
+  "operational_profile": {
+    "description": "Jubilant Generics Limited (Plot No. 15, Knowledge Park II) — Greater Noida corporate/R&D touchpoint (Chemistry Innovation Research Center / formulation support) of Jubilant Pharmova Limited, while commercial API and solid-dosage manufacturing plants operate in Nanjangud and Roorkee.",
+    "industry": "Pharmaceuticals & Life Sciences R&D / Corporate",
+    "scale": "Large (Subsidiary of listed enterprise Jubilant Pharmova)",
+    "technology_maturity": "High (Enterprise pharma ERP/LIMS/QMS & strict cybersecurity/compliance controls)",
+    "notes": "Important correction to original CSV: CSV labeled Plot 15 KP2 with \"Job-Order Tracking, BOM Costing & Shop-Floor WIP Visibility\" as if it were a standalone SME factory. In reality, commercial manufacturing is in Nanjangud & Roorkee, while KP2 functions as a corporate/R&D center within an enterprise group with high vendor-onboarding barriers."
+  },
+  "scoring_100pt": {
+    "eng": 14,
+    "comp": 16,
+    "imp": 10,
+    "acc": 5,
+    "ev": 4,
+    "loc": 3,
+    "total": 52,
+    "priority": "Low priority"
+  },
+  "outreach_status": "CONTACT_IDENTIFIED",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-010-1",
+      "problem": "Non-core local facility, lab-consumable, or EHS/vendor-gatepass tracking outside central pharma ERP",
+      "process": "Facility & Lab Support Administration",
+      "evidence": "Plot 15 KP2 operates as an R&D/corporate site rather than a commercial manufacturing plant.",
+      "url": "https://www.jubilantgenerics.com/contact-us",
+      "confidence": "Low",
+      "category": "Software Engineering",
+      "intervention": "Only pursue if an internal site admin confirms a standalone non-GxP facility workflow gap.",
+      "question": "At the Knowledge Park II site specifically, are facility maintenance, lab-consumable requests, or visitor/contractor logs handled inside central group systems or manually?",
+      "feasibility": "Low — high enterprise vendor-compliance barrier"
+    }
+  ],
+  "source_urls": [
+    "https://www.jubilantgenerics.com/contact-us",
+    "https://www.jubilantpharmova.com"
+  ]
+}

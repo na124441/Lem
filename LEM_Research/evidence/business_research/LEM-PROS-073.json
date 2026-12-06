@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-073",
+  "business_name": "Delhi Plastic Works",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 163, Udyog Vihar, Ecotech-2, Greater Noida, UP 201306",
+    "official_website": "https://delhiplasticworks.com",
+    "official_email": "connect.kavyanjali@gmail.com",
+    "official_phone": "+91-8042756830",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official Boost 360 site (delhiplasticworks.com), IndiaMART",
+    "contact_verification": "Verified via delhiplasticworks.com; operates in conjunction with affiliate/parent Kavyanjali Engineering Works (IndiaMART lists A. Singh for Kavyanjali Engineering Works, while Delhi Plastic Works listings do not name an individual director/proprietor)"
+  },
+  "operational_profile": {
+    "description": "Custom plastic injection moulding, die/mould development, CNC machining, and 3D-printed sample prototyping manufacturer at Plot No. 163, Udyog Vihar, Ecotech-2, Greater Noida (with roots/operations in Okhla, New Delhi and Ecotech-2/3). Manufactures polycarbonate electrical enclosures, industrial storage bins, crates, plastic pallets, medical plastic parts, and household containers.",
+    "industry": "Manufacturing & Industrial Suppliers (Plastic Injection Moulding & Tooling)",
+    "scale": "Medium",
+    "technology_maturity": "Low-Medium",
+    "notes": "Uses a Boost 360 hosted site and a shared Gmail address (connect.kavyanjali@gmail.com). Runs custom tooling/CNC jobs alongside high-mix injection moulding SKUs across Delhi NCR units."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 10,
+    "ev": 15,
+    "loc": 5,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (connect.kavyanjali@gmail.com) + Phone (+91-8042756830)",
+  "hypotheses": [
+    {
+      "id": "HYP-073-1",
+      "problem": "Mould/die maintenance logs, cavity utilization, and toolroom job-order tracking across CNC and injection moulding machines",
+      "process": "Custom RFQ & Job-Order Workflow",
+      "evidence": "Uses a Boost 360 hosted site and a shared Gmail address (connect.kavyanjali@gmail.com). Runs custom tooling/CNC jobs alongside high-mix injection moulding SKUs across Delhi NCR units.",
+      "url": "https://delhiplasticworks.com",
+      "confidence": "High",
+      "category": "Automation and Robotics",
+      "intervention": "Practical automation and robotics workflow addressing: mould/die maintenance logs, cavity utilization, and toolroom job-order tracking across cnc and injection moulding machines",
+      "question": "During your day-to-day operations at Delhi Plastic Works, how does your team currently handle mould/die maintenance logs, cavity utilization, and toolroom job-order tracking across cnc and injection moulding machines?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-073-2",
+      "problem": "Custom RFQ spec intake (CAD/3D prototype revisions, polymer grade, cycle time) and quote turnaround delays",
+      "process": "Toolroom & Asset Maintenance Tracking",
+      "evidence": "Uses a Boost 360 hosted site and a shared Gmail address (connect.kavyanjali@gmail.com). Runs custom tooling/CNC jobs alongside high-mix injection moulding SKUs across Delhi NCR units.",
+      "url": "https://delhiplasticworks.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: custom rfq spec intake (cad/3d prototype revisions, polymer grade, cycle time) and quote turnaround delays",
+      "question": "During your day-to-day operations at Delhi Plastic Works, how does your team currently handle custom rfq spec intake (cad/3d prototype revisions, polymer grade, cycle time) and quote turnaround delays?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-073-3",
+      "problem": "Raw resin batch consumption, regrind ratio tracking, and multi-unit inventory visibility between Okhla and Greater Noida",
+      "process": "Inventory & Material Traceability",
+      "evidence": "Uses a Boost 360 hosted site and a shared Gmail address (connect.kavyanjali@gmail.com). Runs custom tooling/CNC jobs alongside high-mix injection moulding SKUs across Delhi NCR units.",
+      "url": "https://delhiplasticworks.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: raw resin batch consumption, regrind ratio tracking, and multi-unit inventory visibility between okhla and greater noida",
+      "question": "During your day-to-day operations at Delhi Plastic Works, how does your team currently handle raw resin batch consumption, regrind ratio tracking, and multi-unit inventory visibility between okhla and greater noida?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://delhiplasticworks.com",
+    "https://www.indiamart.com"
+  ]
+}

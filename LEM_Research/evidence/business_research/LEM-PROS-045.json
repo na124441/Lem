@@ -1,0 +1,83 @@
+{
+  "business_id": "LEM-PROS-045",
+  "business_name": "More Than Cafe (Sharda Campus)",
+  "batch": "Batch 4",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "CLOSED_OUTLET",
+    "note": "Justdial marks Sharda Hospital 6th floor More Than Cafe as closed down"
+  },
+  "verified_facts": {
+    "address": "F Block, 6th Floor, Sharda Hospital, Knowledge Park III, Greater Noida, UP",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91 98112 01124",
+    "decision_maker_name": "Not Found",
+    "decision_maker_designation": "Not Found",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Magicpin and Justdial local listings",
+    "contact_verification": "Phone (+91 98112 01124) sourced from Magicpin; Justdial flags this specific outlet (F Block, 6th Floor, Sharda Hospital, KP3) as closed down. No official website or owner email found."
+  },
+  "operational_profile": {
+    "description": "Previously operated casual campus bakery and cafe on the 6th Floor, F Block of Sharda Hospital / Sharda University Campus, Knowledge Park III. Offered fast food, bakery items, continental snacks, beverages, shawarmas, and gym-friendly meal options for students and hospital staff/visitors.",
+    "industry": "Restaurants & Food Services (Campus Bakery & Cafe)",
+    "scale": "Micro (Single campus kiosk/cafe)",
+    "technology_maturity": "Low-Medium (Aggregator-only footprint on Magicpin/Justdial; no standalone website)",
+    "notes": "CRITICAL STATUS FLAG: Justdial indicates the Sharda Hospital 6th-floor outlet has closed down. Should be marked low priority / verified physically before outreach or removed from active KP3 restaurant pipeline."
+  },
+  "scoring_100pt": {
+    "eng": 5,
+    "comp": 6,
+    "imp": 5,
+    "acc": 2,
+    "ev": 4,
+    "loc": 3,
+    "total": 25,
+    "priority": "Research later"
+  },
+  "outreach_status": "INVALID_CONTACT",
+  "recommended_outreach_channel": "Do Not Contact — Verify Physical Closure First",
+  "hypotheses": [
+    {
+      "id": "HYP-045-1",
+      "problem": "Captive campus/hospital footfall dependency and high institutional lease/vendor compliance friction contributing to unit economics vulnerability.",
+      "process": "Campus Pre-Order & Break-Time Queue Management",
+      "evidence": "CRITICAL STATUS FLAG: Justdial indicates the Sharda Hospital 6th-floor outlet has closed down. Should be marked low priority / verified physically before outreach or removed from active KP3 restaurant pipeline.",
+      "url": "https://www.magicpin.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: captive campus/hospital footfall dependency and high institutional lease/vendor compliance friction contributing to unit economics vulnerability.",
+      "question": "During your day-to-day operations at More Than Cafe (Sharda Campus), how does your team currently handle captive campus/hospital footfall dependency and high institutional lease/vendor compliance friction contributing to unit economics vulnerability?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-045-2",
+      "problem": "Manual order queuing during brief university lecture breaks and hospital shift changes leading to walk-aways.",
+      "process": "Perishable Inventory & Waste Tracking",
+      "evidence": "CRITICAL STATUS FLAG: Justdial indicates the Sharda Hospital 6th-floor outlet has closed down. Should be marked low priority / verified physically before outreach or removed from active KP3 restaurant pipeline.",
+      "url": "https://www.magicpin.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual order queuing during brief university lecture breaks and hospital shift changes leading to walk-aways.",
+      "question": "During your day-to-day operations at More Than Cafe (Sharda Campus), how does your team currently handle manual order queuing during brief university lecture breaks and hospital shift changes leading to walk-aways?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-045-3",
+      "problem": "Perishable bakery and health-meal waste without demand forecasting tied to academic calendar and OPD schedules.",
+      "process": "Vendor Billing & Settlement Automation",
+      "evidence": "CRITICAL STATUS FLAG: Justdial indicates the Sharda Hospital 6th-floor outlet has closed down. Should be marked low priority / verified physically before outreach or removed from active KP3 restaurant pipeline.",
+      "url": "https://www.magicpin.in",
+      "confidence": "Medium",
+      "category": "AI / Machine Learning",
+      "intervention": "Practical ai / machine learning workflow addressing: perishable bakery and health-meal waste without demand forecasting tied to academic calendar and opd schedules.",
+      "question": "During your day-to-day operations at More Than Cafe (Sharda Campus), how does your team currently handle perishable bakery and health-meal waste without demand forecasting tied to academic calendar and opd schedules?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.magicpin.in",
+    "https://www.justdial.com",
+    "https://shardahospital.org"
+  ]
+}

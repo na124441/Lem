@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-083",
+  "business_name": "Printvell Printers Pvt. Ltd.",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "C-197, Sector 63, Noida, Gautam Budh Nagar, UP 201307",
+    "official_website": "https://www.printvell.com",
+    "official_email": "sales@printvell.com, anirudh@printvell.com, alpana@printvell.com, printvellprinters@gmail.com",
+    "official_phone": "+91-9811225700, +91-9990077642, +91-9711860321, +91-9811229119",
+    "decision_maker_name": "Arvind Kumar Singh",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (printvell.com), ZaubaCorp, IndiaMART, ExportersIndia",
+    "contact_verification": "Verified via official website printvell.com and MCA/ZaubaCorp (co-director: Radha Singh; named staff emails anirudh@printvell.com and alpana@printvell.com also on site)"
+  },
+  "operational_profile": {
+    "description": "FSC Mix-certified offset printing and packaging manufacturer-exporter (operations since 1990, incorporated July 2001) at C-197, Sector 63, Noida. Runs an integrated prepress, multi-color offset printing, and post-press converting unit producing shoe/gift/pizza/mono cartons, sustainable paper bags, corrugated boxes, blister/skin cards, barcode tags, price tickets, and designer labels for retail, apparel, and footwear export houses.",
+    "industry": "Printing, Packaging & Stationery (Commercial Offset Printing & Export Packaging)",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Established export-oriented converter with FSC Mix certification and high SKU/variable-data complexity (barcode tags, price tickets, apparel export packaging)."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 13,
+    "loc": 4,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (sales@printvell.com) + Phone (+91-9811225700)",
+  "hypotheses": [
+    {
+      "id": "HYP-083-1",
+      "problem": "High-frequency artwork intake, preflight checking, and variable-data proofing (barcodes, size/price tickets) for apparel/footwear buying houses",
+      "process": "Prepress Artwork & Variable-Data Workflow",
+      "evidence": "Established export-oriented converter with FSC Mix certification and high SKU/variable-data complexity (barcode tags, price tickets, apparel export packaging).",
+      "url": "https://www.printvell.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: high-frequency artwork intake, preflight checking, and variable-data proofing (barcodes, size/price tickets) for apparel/footwear buying houses",
+      "question": "During your day-to-day operations at Printvell Printers Pvt. Ltd., how does your team currently handle high-frequency artwork intake, preflight checking, and variable-data proofing (barcodes, size/price tickets) for apparel/footwear buying houses?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-083-2",
+      "problem": "FSC Mix paper chain-of-custody lot tracking from imported paper/board inventory through printed finished goods",
+      "process": "FSC Chain-of-Custody & Inventory Traceability",
+      "evidence": "Established export-oriented converter with FSC Mix certification and high SKU/variable-data complexity (barcode tags, price tickets, apparel export packaging).",
+      "url": "https://www.printvell.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: fsc mix paper chain-of-custody lot tracking from imported paper/board inventory through printed finished goods",
+      "question": "During your day-to-day operations at Printvell Printers Pvt. Ltd., how does your team currently handle fsc mix paper chain-of-custody lot tracking from imported paper/board inventory through printed finished goods?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-083-3",
+      "problem": "Offset press plate-making, gang-run imposition optimization, and post-press finishing queue visibility across rush export deadlines",
+      "process": "Print Production & Imposition Scheduling",
+      "evidence": "Established export-oriented converter with FSC Mix certification and high SKU/variable-data complexity (barcode tags, price tickets, apparel export packaging).",
+      "url": "https://www.printvell.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: offset press plate-making, gang-run imposition optimization, and post-press finishing queue visibility across rush export deadlines",
+      "question": "During your day-to-day operations at Printvell Printers Pvt. Ltd., how does your team currently handle offset press plate-making, gang-run imposition optimization, and post-press finishing queue visibility across rush export deadlines?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.printvell.com",
+    "https://www.zaubacorp.com",
+    "https://www.indiamart.com",
+    "https://www.exportersindia.com"
+  ]
+}

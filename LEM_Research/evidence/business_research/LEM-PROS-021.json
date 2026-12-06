@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-021",
+  "business_name": "Sharda Hospital",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 32–34, Sharda University Campus, Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://www.shardahospital.org",
+    "official_email": "info@shardahospital.org; info@shardacare.com",
+    "official_phone": "+91-8447333999; 0120-2333999; +91-7300040000",
+    "decision_maker_name": "Dr. Ram Murti Sharma; Prashant Gupta",
+    "decision_maker_designation": "Medical Superintendent (Dr. Ram Murti Sharma); CEO - Sharda Group (Prashant Gupta)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official websites (shardahospital.org, shardacare.com, sharda.ac.in)",
+    "contact_verification": "Verified via official Sharda Hospital, ShardaCare Healthcity, and Sharda University websites"
+  },
+  "operational_profile": {
+    "description": "900 to 1,200+ bed NABH-accredited multi-specialty and super-specialty teaching hospital on a 9-acre campus at Plot No. 32-34, Knowledge Park III (associated with Sharda University School of Medical Sciences & Research and ShardaCare Healthcity), with NABL-certified central labs and specialized ICUs.",
+    "industry": "Healthcare (Multi-Specialty Teaching Hospital)",
+    "scale": "Large (900-1,200+ beds; flagship teaching & super-specialty hospital of Sharda Group)",
+    "technology_maturity": "High (Enterprise HMS/ERP for EMR, admissions, and billing; online Patient Portal and appointment.shardacare.com booking portal)",
+    "notes": "SHARED-ENTITY FLAG: Parent institution for LEM-PROS-022 (Sharda Hospital's Blood Bank in F Block) and historically linked to LEM-PROS-023 (Dr. Sandeep Nagar). Co-located with LEM-PROS-033 (Sharda University) at Plot 32-34, KP III."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 19,
+    "imp": 16,
+    "acc": 13,
+    "ev": 6,
+    "loc": 5,
+    "total": 79,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@shardahospital.org) + Phone (+91-8447333999)",
+  "hypotheses": [
+    {
+      "id": "HYP-021-1",
+      "problem": "High-volume teaching-hospital OPD queue management, triaging, and cross-departmental referrals across general wards and ShardaCare super-specialty wing",
+      "process": "Hospital Capacity & Bed-Flow Systems",
+      "evidence": "SHARED-ENTITY FLAG: Parent institution for LEM-PROS-022 (Sharda Hospital's Blood Bank in F Block) and historically linked to LEM-PROS-023 (Dr. Sandeep Nagar). Co-located with LEM-PROS-033 (Sharda University) at Plot 32-34, KP III.",
+      "url": "https://www.shardahospital.org",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: high-volume teaching-hospital opd queue management, triaging, and cross-departmental referrals across general wards and shardacare super-specialty wing",
+      "question": "During your day-to-day operations at Sharda Hospital, how does your team currently handle high-volume teaching-hospital opd queue management, triaging, and cross-departmental referrals across general wards and shardacare super-specialty wing?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-021-2",
+      "problem": "Bed turnaround, ICU capacity visibility, and discharge summary / insurance TPA clearance delays across 1,000+ beds",
+      "process": "OPD Queue & Referral Automation",
+      "evidence": "SHARED-ENTITY FLAG: Parent institution for LEM-PROS-022 (Sharda Hospital's Blood Bank in F Block) and historically linked to LEM-PROS-023 (Dr. Sandeep Nagar). Co-located with LEM-PROS-033 (Sharda University) at Plot 32-34, KP III.",
+      "url": "https://www.shardahospital.org",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: bed turnaround, icu capacity visibility, and discharge summary / insurance tpa clearance delays across 1,000+ beds",
+      "question": "During your day-to-day operations at Sharda Hospital, how does your team currently handle bed turnaround, icu capacity visibility, and discharge summary / insurance tpa clearance delays across 1,000+ beds?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-021-3",
+      "problem": "Clinical training log and resident duty roster coordination between SMS&R medical students and hospital departments",
+      "process": "TPA Discharge Workflow",
+      "evidence": "SHARED-ENTITY FLAG: Parent institution for LEM-PROS-022 (Sharda Hospital's Blood Bank in F Block) and historically linked to LEM-PROS-023 (Dr. Sandeep Nagar). Co-located with LEM-PROS-033 (Sharda University) at Plot 32-34, KP III.",
+      "url": "https://www.shardahospital.org",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: clinical training log and resident duty roster coordination between sms&r medical students and hospital departments",
+      "question": "During your day-to-day operations at Sharda Hospital, how does your team currently handle clinical training log and resident duty roster coordination between sms&r medical students and hospital departments?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.shardahospital.org",
+    "https://www.shardacare.com",
+    "https://www.sharda.ac.in"
+  ]
+}

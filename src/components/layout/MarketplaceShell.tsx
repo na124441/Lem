@@ -27,41 +27,38 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
   const navLinks = !authUser
     ? [
         { to: '/gigs', label: 'Explore Gigs' },
-        { to: '/studio/map', label: 'Live Map' },
-        { to: '/talent', label: 'Engineering Talent' },
+        { to: '/submit-problem', label: 'Submit a Problem' },
+        { to: '/become-solver', label: 'Become a Solver' },
+        { to: '/categories', label: 'Categories' },
+        { to: '/skillgate', label: 'SkillGate' },
         { to: '/how-it-works', label: 'How It Works' },
-        { to: '/about', label: 'About LEM' },
       ]
     : role === 'engineer'
       ? [
           { to: '/gigs', label: 'Discover' },
-          { to: '/studio/map', label: 'Live Map' },
           { to: '/engineer/dashboard', label: 'Dashboard' },
-          { to: '/engineer/saved', label: 'Saved Gigs' },
-          { to: '/engineer/applications', label: 'My Applications' },
-          { to: '/projects', label: 'My Projects' },
-          { to: '/messages', label: 'Messages' },
+          { to: '/engineer/skillgate', label: 'SkillGate' },
+          { to: '/engineer/applications', label: 'Applications' },
+          { to: '/projects', label: 'Projects' },
+          { to: '/engineer/earnings', label: 'Earnings' },
           { to: '/engineer/profile', label: 'Profile' },
         ]
       : role === 'business'
         ? [
             { to: '/business/dashboard', label: 'Dashboard' },
-            { to: '/studio/map', label: 'Live Map' },
-            { to: '/business/gigs', label: 'My Gigs & Apps' },
-            { to: '/projects', label: 'Projects' },
-            { to: '/talent', label: 'Find Engineers' },
-            { to: '/messages', label: 'Messages' },
-            { to: '/business/profile', label: 'Business Profile' },
+            { to: '/business/submit-problem', label: 'Submit Problem' },
+            { to: '/business/problems', label: 'My Problems' },
+            { to: '/business/gigs', label: 'Proposals' },
+            { to: '/projects', label: 'Contracts & Projects' },
+            { to: '/talent', label: 'Solvers' },
           ]
         : [
-            { to: '/gigs', label: 'Marketplace' },
-            { to: '/talent', label: 'Talent' },
-            { to: '/engineer/dashboard', label: 'Engineer View' },
-            { to: '/business/dashboard', label: 'Business View' },
+            { to: '/admin', label: 'Admin Control' },
             { to: '/studio', label: 'BTNA Studio' },
-            { to: '/studio/intelligence', label: 'Intel' },
-            { to: '/studio/map', label: 'Live Map' },
+            { to: '/gigs', label: 'Marketplace' },
+            { to: '/talent', label: 'Solvers' },
             { to: '/projects', label: 'Projects' },
+            { to: '/messages', label: 'Messages' },
           ];
 
   return (
@@ -130,15 +127,25 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
                 </button>
 
                 {role === 'survey_admin' && (
-                  <Button
-                    size="sm"
-                    variant="mint"
-                    onClick={() => navigate('/studio')}
-                    className="hidden sm:inline-flex"
-                  >
-                    <ShieldCheck className="h-3.5 w-3.5" />
-                    BTNA Studio
-                  </Button>
+                  <>
+                    <Button
+                      size="sm"
+                      variant="accent"
+                      onClick={() => navigate('/admin')}
+                      className="hidden sm:inline-flex"
+                    >
+                      <ShieldCheck className="h-3.5 w-3.5" />
+                      Admin Center
+                    </Button>
+                    <Button
+                      size="sm"
+                      variant="mint"
+                      onClick={() => navigate('/studio')}
+                      className="hidden sm:inline-flex"
+                    >
+                      BTNA Studio
+                    </Button>
+                  </>
                 )}
 
                 <Button
@@ -251,16 +258,30 @@ export function MarketplaceShell({ children }: { children: React.ReactNode }) {
             <Link to="/gigs" className="hover:underline">
               Explore Gigs
             </Link>
+            <Link to="/categories" className="hover:underline">
+              Categories
+            </Link>
+            <Link to="/skillgate" className="hover:underline">
+              SkillGate
+            </Link>
             <Link to="/talent" className="hover:underline">
-              Engineering Talent
+              Solvers
             </Link>
             <Link to="/how-it-works" className="hover:underline">
               How It Works
             </Link>
-            <Link to="/studio" className="inline-flex items-center gap-1 hover:underline">
-              <Briefcase className="h-3.5 w-3.5" />
-              BTNA Studio
+            <Link to="/about" className="hover:underline">
+              About LEM
             </Link>
+            <Link to="/contact" className="hover:underline">
+              Contact
+            </Link>
+            {role === 'survey_admin' && (
+              <Link to="/studio" className="inline-flex items-center gap-1 hover:underline">
+                <Briefcase className="h-3.5 w-3.5" />
+                BTNA Studio
+              </Link>
+            )}
             <Link to="/messages" className="inline-flex items-center gap-1 hover:underline">
               <MessageSquare className="h-3.5 w-3.5" />
               Messages

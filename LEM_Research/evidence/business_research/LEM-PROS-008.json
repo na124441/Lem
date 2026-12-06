@@ -1,0 +1,67 @@
+{
+  "business_id": "LEM-PROS-008",
+  "business_name": "The Stellar Gymkhana",
+  "batch": "Batch 1 (Pilot)",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "R-1, Knowledge Park II, Greater Noida, UP 201310",
+    "official_website": "https://stellargym.co.in",
+    "official_email": "stellargym@infostellar.com; stellarfnb@infostellar.com",
+    "official_phone": "+91-120-4647500; +91-7042396100; +91-9599816861 (Banquets)",
+    "decision_maker_name": "Akshay Sethi (Managing Director, Stellar Group); Atul Sethi (Director, Memberships)",
+    "decision_maker_designation": "Director / Club General Manager (Route via Club Desk or Stellar Group)",
+    "decision_maker_email": "stellargym@infostellar.com",
+    "contact_source": "Verified web research (Pilot Batch 1, 2026-12-06)",
+    "contact_verification": "Website, Official Emails, Phone Lines & Group Directors Verified; Unit GM Name Not Listed"
+  },
+  "operational_profile": {
+    "description": "Invitation-only 12-acre luxury members’ club and hospitality property (promoted by Stellar Parks Pvt. Ltd. / Stellar Group) at R-1, Knowledge Park II, featuring luxury rooms/suites, sports complex (gym, pool, squash, badminton, tennis), fine dining, and corporate/wedding banquet lawns.",
+    "industry": "Hospitality, Members Club & Banquets",
+    "scale": "Medium (12-acre club + rooms + banquets; part of Stellar Group)",
+    "technology_maturity": "Medium-High (Member Login portal + mobile app via Clubman Hospitality Solutions)",
+    "notes": "Already uses Clubman Hospitality Solutions for member login/app/billing — do not pitch basic membership software. Real gaps sit in banquet/event inquiry-to-execution coordination, preventive maintenance across 12-acre sports/pool/rooms, and cross-outlet F&B/room reporting."
+  },
+  "scoring_100pt": {
+    "eng": 17,
+    "comp": 16,
+    "imp": 14,
+    "acc": 10,
+    "ev": 7,
+    "loc": 5,
+    "total": 69,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (stellargym@infostellar.com) + Phone (+91-120-4647500)",
+  "hypotheses": [
+    {
+      "id": "HYP-008-1",
+      "problem": "Manual Banquet Event Order (BEO) coordination between banquet sales inquiries, kitchen F&B, setup, and billing",
+      "process": "Banquet & Corporate Event Operations",
+      "evidence": "Dedicated multi-line banquet & F&B contact channels separate from the Clubman member portal.",
+      "url": "https://stellargym.co.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Digital banquet inquiry, hall-hold calendar, and automated BEO task dispatch across F&B/housekeeping.",
+      "question": "Beyond your Clubman member portal, how are corporate/wedding banquet inquiries, hall holds, and internal BEO sheets coordinated across teams?",
+      "feasibility": "High — focused internal workflow tool"
+    },
+    {
+      "id": "HYP-008-2",
+      "problem": "Preventive maintenance & SLA tracking across 12 acres of courts, swimming pool, gym equipment, and guest suites",
+      "process": "Facilities & Engineering Maintenance",
+      "evidence": "Large multi-sport + lodging estate requiring daily equipment, pool water-quality, and room upkeep.",
+      "url": "https://stellargym.co.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "QR-coded asset & room maintenance ticketing with preventive checklist logs.",
+      "question": "How does your engineering and housekeeping team log and track recurring maintenance across sports courts, pool systems, and rooms?",
+      "feasibility": "High — lightweight CMMS / checklist tool"
+    }
+  ],
+  "source_urls": [
+    "https://stellargym.co.in",
+    "https://apps.apple.com"
+  ]
+}

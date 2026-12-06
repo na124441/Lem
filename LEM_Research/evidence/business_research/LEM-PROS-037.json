@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-037",
+  "business_name": "Dronacharya Group of Institutions",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://gnindia.dronacharya.info/",
+    "official_email": "info@dronacharya.info; registrar@gnindia.dronacharya.info",
+    "official_phone": "0120-2323851; 0120-2323852; 0120-2322022",
+    "decision_maker_name": "Prof. (Dr.) Sangeeta Mangesh Karyakarte (Director); Dr. Satish Yadav (Chairperson)",
+    "decision_maker_designation": "Director / Chairperson",
+    "decision_maker_email": "director@gnindia.dronacharya.info",
+    "contact_source": "Official website (gnindia.dronacharya.info)",
+    "contact_verification": "Verified directly on gnindia.dronacharya.info"
+  },
+  "operational_profile": {
+    "description": "Engineering college located at #27, APJ Abdul Kalam Road, Knowledge Park III, Greater Noida, offering core and emerging engineering branches (CSE, CSIT, IT, ECE, Mechanical) with focus on project-based learning and innovation cells.",
+    "industry": "Educational Institutions / Engineering College",
+    "scale": "Medium-Large (Several hundred annual B.Tech intake across engineering specializations)",
+    "technology_maturity": "Medium (Dedicated DronacharyaERP web portal and DronacharyaERP Student & Parent mobile app on Google Play for attendance, timetables, assignments, exams, and results)",
+    "notes": "Emphasizes innovation cells and project-based engineering mentorship; website and ERP are functional but oriented around standard academic administration."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 14,
+    "ev": 11,
+    "loc": 5,
+    "total": 81,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (director@gnindia.dronacharya.info) + Phone (0120-2323851)",
+  "hypotheses": [
+    {
+      "id": "HYP-037-1",
+      "problem": "Managing innovation-cell prototypes, lab component checkouts, and faculty project review milestones outside standard attendance/exam ERP",
+      "process": "Student Project & Lab Inventory System",
+      "evidence": "Emphasizes innovation cells and project-based engineering mentorship; website and ERP are functional but oriented around standard academic administration.",
+      "url": "https://gnindia.dronacharya.info/",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: managing innovation-cell prototypes, lab component checkouts, and faculty project review milestones outside standard attendance/exam erp",
+      "question": "During your day-to-day operations at Dronacharya Group of Institutions, how does your team currently handle managing innovation-cell prototypes, lab component checkouts, and faculty project review milestones outside standard attendance/exam erp?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-037-2",
+      "problem": "Streamlining external hackathon/publication tracking and NBA/NAAC accreditation evidence collection across HODs",
+      "process": "Accreditation & Outcome Evidence Automation",
+      "evidence": "Emphasizes innovation cells and project-based engineering mentorship; website and ERP are functional but oriented around standard academic administration.",
+      "url": "https://gnindia.dronacharya.info/",
+      "confidence": "Medium-High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: streamlining external hackathon/publication tracking and nba/naac accreditation evidence collection across hods",
+      "question": "During your day-to-day operations at Dronacharya Group of Institutions, how does your team currently handle streamlining external hackathon/publication tracking and nba/naac accreditation evidence collection across hods?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-037-3",
+      "problem": "Connecting student GitHub/project portfolios with placement recruiter shortlisting",
+      "process": "Placement Portfolio Integration",
+      "evidence": "Emphasizes innovation cells and project-based engineering mentorship; website and ERP are functional but oriented around standard academic administration.",
+      "url": "https://gnindia.dronacharya.info/",
+      "confidence": "Medium-High",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: connecting student github/project portfolios with placement recruiter shortlisting",
+      "question": "During your day-to-day operations at Dronacharya Group of Institutions, how does your team currently handle connecting student github/project portfolios with placement recruiter shortlisting?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://gnindia.dronacharya.info/",
+    "https://play.google.com",
+    "https://collegedunia.com"
+  ]
+}

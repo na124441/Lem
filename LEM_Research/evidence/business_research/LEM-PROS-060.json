@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-060",
+  "business_name": "Navin Hospital & Multispecialty Clinic",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Sector Alpha 2, Greater Noida, UP",
+    "official_website": "https://www.navinhospitals.com",
+    "official_email": "info.navinhospitals@gmail.com; info@navinhospitals.com",
+    "official_phone": "+91-9999625102; +91-9999624102; +91-9999623102; +91-8860857401",
+    "decision_maker_name": "Dr. Pradeep Tyagi",
+    "decision_maker_designation": "Director (MBBS, DA, MD Anesthesia)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "navinhospitals.com; jimdosite.com",
+    "contact_verification": "Verified"
+  },
+  "operational_profile": {
+    "description": "100-bedded multispecialty hospital and trauma/emergency center located at NH-3, Pocket-F, Alpha 2, Greater Noida. Provides 24/7 emergency and ICU care, operation theatres, IPD/OPD across Cardiology, Neurology, Urology, Orthopedics, General Surgery, Gynecology, Pediatrics, plus radiology, pathology lab, pharmacy, and ambulance services.",
+    "industry": "Clinics & Healthcare Providers / Multispecialty Hospital",
+    "scale": "Medium-Large (100 beds, ICU, OT, diagnostics, in-house pharmacy)",
+    "technology_maturity": "Medium",
+    "notes": "Maintains an active official website (navinhospitals.com) alongside legacy Jimdo microsite references and uses a Gmail address (info.navinhospitals@gmail.com) as a primary public contact, indicating mid-tier digital infrastructure relative to a 100-bed multispecialty facility."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 19,
+    "imp": 16,
+    "acc": 13,
+    "ev": 13,
+    "loc": 5,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info.navinhospitals@gmail.com) + Phone (+91-9999625102)",
+  "hypotheses": [
+    {
+      "id": "HYP-060-1",
+      "problem": "OPD queue congestion and manual coordination between reception, specialist consultation rooms, radiology, and pathology departments.",
+      "process": "Hospital Information Management System (HIMS)",
+      "evidence": "Maintains an active official website (navinhospitals.com) alongside legacy Jimdo microsite references and uses a Gmail address (info.navinhospitals@gmail.com) as a primary public contact, indicating mid-tier digital infrastructure relative to a 100-bed multispecialty facility.",
+      "url": "https://www.navinhospitals.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: opd queue congestion and manual coordination between reception, specialist consultation rooms, radiology, and pathology departments.",
+      "question": "During your day-to-day operations at Navin Hospital & Multispecialty Clinic, how does your team currently handle opd queue congestion and manual coordination between reception, specialist consultation rooms, radiology, and pathology departments?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-060-2",
+      "problem": "Inpatient bed occupancy tracking, OT scheduling, and discharge billing/TPA insurance reconciliation across 100 beds.",
+      "process": "OPD Queue & Diagnostics Workflow Automation",
+      "evidence": "Maintains an active official website (navinhospitals.com) alongside legacy Jimdo microsite references and uses a Gmail address (info.navinhospitals@gmail.com) as a primary public contact, indicating mid-tier digital infrastructure relative to a 100-bed multispecialty facility.",
+      "url": "https://www.navinhospitals.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: inpatient bed occupancy tracking, ot scheduling, and discharge billing/tpa insurance reconciliation across 100 beds.",
+      "question": "During your day-to-day operations at Navin Hospital & Multispecialty Clinic, how does your team currently handle inpatient bed occupancy tracking, ot scheduling, and discharge billing/tpa insurance reconciliation across 100 beds?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-060-3",
+      "problem": "Fragmented patient communication and reliance on basic Gmail/phone channels for inquiry and follow-up management.",
+      "process": "IPD Billing & TPA Claims Tracking",
+      "evidence": "Maintains an active official website (navinhospitals.com) alongside legacy Jimdo microsite references and uses a Gmail address (info.navinhospitals@gmail.com) as a primary public contact, indicating mid-tier digital infrastructure relative to a 100-bed multispecialty facility.",
+      "url": "https://www.navinhospitals.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: fragmented patient communication and reliance on basic gmail/phone channels for inquiry and follow-up management.",
+      "question": "During your day-to-day operations at Navin Hospital & Multispecialty Clinic, how does your team currently handle fragmented patient communication and reliance on basic gmail/phone channels for inquiry and follow-up management?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.navinhospitals.com",
+    "https://www.navinhealthcare.com"
+  ]
+}

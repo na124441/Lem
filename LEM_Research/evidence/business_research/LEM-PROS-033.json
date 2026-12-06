@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-033",
+  "business_name": "Sharda University",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 32–34, Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://www.sharda.ac.in",
+    "official_email": "admission@sharda.ac.in; global@sharda.ac.in; registrar@sharda.ac.in",
+    "official_phone": "+91 120 4570000; +91 120 4060210; +91 120 4060211",
+    "decision_maker_name": "Prof. (Dr.) Sibaram Khara (Vice-Chancellor); Mr. Ashok Kumar Singh (Registrar); Mr. Pradeep Kumar Gupta (Chancellor/Chairman)",
+    "decision_maker_designation": "Vice-Chancellor / Registrar / Chancellor",
+    "decision_maker_email": "vc@sharda.ac.in; registrar@sharda.ac.in",
+    "contact_source": "Official website (sharda.ac.in)",
+    "contact_verification": "Verified directly on sharda.ac.in"
+  },
+  "operational_profile": {
+    "description": "Large multidisciplinary private university occupying a 63-acre campus at Plot No. 32-34, Knowledge Park III, Greater Noida, with over 19,200 enrolled students including international students from 95+ countries across engineering, medical, dental, law, management, and humanities schools.",
+    "industry": "Educational Institutions / Private University",
+    "scale": "Large (19,200+ students, 63-acre campus, multi-school university)",
+    "technology_maturity": "High (Academic Portal at academicportal.sharda.ac.in, Sharda E-Zone ERP, Sharda Online portal, Sharda Academic Android app with face-detection/geolocation attendance, OTP auth)",
+    "notes": "Highly digitized enterprise campus with dedicated IT infrastructure, though large scale and diverse schools (including Sharda Hospital & international cohorts) create departmental workflow silos."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 19,
+    "imp": 15,
+    "acc": 14,
+    "ev": 6,
+    "loc": 5,
+    "total": 77,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (vc@sharda.ac.in; registrar@sharda.ac.in) + Phone (+91 120 4570000)",
+  "hypotheses": [
+    {
+      "id": "HYP-033-1",
+      "problem": "Cross-department tracking of student capstone projects, patent filings, and lab equipment/consumables across 10+ schools",
+      "process": "Research & Lab Asset Management",
+      "evidence": "Highly digitized enterprise campus with dedicated IT infrastructure, though large scale and diverse schools (including Sharda Hospital & international cohorts) create departmental workflow silos.",
+      "url": "https://www.sharda.ac.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: cross-department tracking of student capstone projects, patent filings, and lab equipment/consumables across 10+ schools",
+      "question": "During your day-to-day operations at Sharda University, how does your team currently handle cross-department tracking of student capstone projects, patent filings, and lab equipment/consumables across 10+ schools?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-033-2",
+      "problem": "Coordinating placement eligibility, internship verification, and employer scheduling for 19,000+ diverse domestic and international students",
+      "process": "Placement & Internship Workflow Integrations",
+      "evidence": "Highly digitized enterprise campus with dedicated IT infrastructure, though large scale and diverse schools (including Sharda Hospital & international cohorts) create departmental workflow silos.",
+      "url": "https://www.sharda.ac.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: coordinating placement eligibility, internship verification, and employer scheduling for 19,000+ diverse domestic and international students",
+      "question": "During your day-to-day operations at Sharda University, how does your team currently handle coordinating placement eligibility, internship verification, and employer scheduling for 19,000+ diverse domestic and international students?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-033-3",
+      "problem": "Integrating international student visa/FRRO compliance reminders with academic ERP & hostel clearance",
+      "process": "International Student Compliance Automation",
+      "evidence": "Highly digitized enterprise campus with dedicated IT infrastructure, though large scale and diverse schools (including Sharda Hospital & international cohorts) create departmental workflow silos.",
+      "url": "https://www.sharda.ac.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: integrating international student visa/frro compliance reminders with academic erp & hostel clearance",
+      "question": "During your day-to-day operations at Sharda University, how does your team currently handle integrating international student visa/frro compliance reminders with academic erp & hostel clearance?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.sharda.ac.in",
+    "https://academicportal.sharda.ac.in",
+    "https://portal.shardaonline.ac.in",
+    "https://iirfranking.com"
+  ]
+}

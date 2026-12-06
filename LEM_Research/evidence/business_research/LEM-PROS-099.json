@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-099",
+  "business_name": "Veekay Industries",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. E-5, E-6 & E-57, Sector-6, Noida, UP 201301",
+    "official_website": "https://veetac.com",
+    "official_email": "veekayindustries@yahoo.com, veekayindustries4@gmail.com",
+    "official_phone": "+91-9811142799, +91-9711142799, +91-9873357545",
+    "decision_maker_name": "Amit Kumar Singla",
+    "decision_maker_designation": "Director & CEO (Co-Director: Rakesh Kumar Singla)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "veetac.com, zaubacorp.com, indiamart.com, tradeindia.com",
+    "contact_verification": "Verified via official website (veetac.com), ZaubaCorp filings, and B2B marketplace listings"
+  },
+  "operational_profile": {
+    "description": "Founded in 1988 and operating across Plots E-5, E-6, E-57 (and C-38) in Sector 6, Noida, Veekay Industries Pvt. Ltd. is an ISO 9001:2015 certified manufacturer of industrial adhesives, coatings, and chemical emulsions under the flagship brands Veetac, Veecure, and Veecoat—serving footwear (PU/rubber/EVA sole & foam lamination), packaging (rigid box, hot-melt EVA/metallocene, PSA, paper straw), woodworking/bookbinding, printing lamination/UV varnishes, textiles, and construction chemicals.",
+    "industry": "Industrial Adhesives, Coatings & Chemical Emulsions Manufacturing",
+    "scale": "Medium",
+    "technology_maturity": "Medium",
+    "notes": "Multi-plot chemical/adhesive manufacturing operation with modern brand website (`veetac.com`), yet still routes official inquiries through free Yahoo/Gmail accounts (`veekayindustries@yahoo.com`, `veekayindustries4@gmail.com`), pointing to legacy internal IT/sales workflows."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 13,
+    "ev": 13,
+    "loc": 4,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (veekayindustries@yahoo.com) + Phone (+91-9811142799)",
+  "hypotheses": [
+    {
+      "id": "HYP-099-1",
+      "problem": "Batch formulation, raw-chemical drum/resin inventory tracking, and QC viscosity/bond-strength COA generation across multiple Sector 6 plots",
+      "process": "Batch Process & COA Traceability",
+      "evidence": "Multi-plot chemical/adhesive manufacturing operation with modern brand website (`veetac.com`), yet still routes official inquiries through free Yahoo/Gmail accounts (`veekayindustries@yahoo.com`, `veekayindustries4@gmail.com`), pointing to legacy internal IT/sales workflows.",
+      "url": "https://veetac.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: batch formulation, raw-chemical drum/resin inventory tracking, and qc viscosity/bond-strength coa generation across multiple sector 6 plots",
+      "question": "During your day-to-day operations at Veekay Industries, how does your team currently handle batch formulation, raw-chemical drum/resin inventory tracking, and qc viscosity/bond-strength coa generation across multiple sector 6 plots?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-099-2",
+      "problem": "Chemical raw-material price volatility impacting dynamic B2B SKU costing and customer quote margins",
+      "process": "Dynamic Chemical Costing",
+      "evidence": "Multi-plot chemical/adhesive manufacturing operation with modern brand website (`veetac.com`), yet still routes official inquiries through free Yahoo/Gmail accounts (`veekayindustries@yahoo.com`, `veekayindustries4@gmail.com`), pointing to legacy internal IT/sales workflows.",
+      "url": "https://veetac.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: chemical raw-material price volatility impacting dynamic b2b sku costing and customer quote margins",
+      "question": "During your day-to-day operations at Veekay Industries, how does your team currently handle chemical raw-material price volatility impacting dynamic b2b sku costing and customer quote margins?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-099-3",
+      "problem": "Consolidating fragmented B2B inquiries from Gmail/Yahoo/IndiaMART into a structured dealer/account CRM with credit and dispatch tracking",
+      "process": "B2B Lead & Dealer CRM",
+      "evidence": "Multi-plot chemical/adhesive manufacturing operation with modern brand website (`veetac.com`), yet still routes official inquiries through free Yahoo/Gmail accounts (`veekayindustries@yahoo.com`, `veekayindustries4@gmail.com`), pointing to legacy internal IT/sales workflows.",
+      "url": "https://veetac.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: consolidating fragmented b2b inquiries from gmail/yahoo/indiamart into a structured dealer/account crm with credit and dispatch tracking",
+      "question": "During your day-to-day operations at Veekay Industries, how does your team currently handle consolidating fragmented b2b inquiries from gmail/yahoo/indiamart into a structured dealer/account crm with credit and dispatch tracking?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://veetac.com",
+    "https://www.zaubacorp.com",
+    "https://www.indiamart.com"
+  ]
+}

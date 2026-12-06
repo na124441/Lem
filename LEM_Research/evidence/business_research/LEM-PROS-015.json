@@ -1,0 +1,78 @@
+{
+  "business_id": "LEM-PROS-015",
+  "business_name": "IILM University (Greater Noida)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 16-18, Knowledge Park II, Greater Noida, UP 201306",
+    "official_website": "https://iilm.edu/greater-noida/",
+    "official_email": "admissions.gn@iilm.edu",
+    "official_phone": "+91-8065905220; +91-8065905222; +91-8065905223; +91-8065905224; +91-8065905225",
+    "decision_maker_name": "Dr. Jayasankar Variyar; Brig. Supreet Singh Gill",
+    "decision_maker_designation": "Vice-Chancellor (Dr. Jayasankar Variyar); Registrar (Brig. Supreet Singh Gill)",
+    "decision_maker_email": "vc.gn@iilm.edu; registrar.gn@iilm.edu",
+    "contact_source": "Official website (iilm.edu)",
+    "contact_verification": "Verified via official iilm.edu Greater Noida contact and leadership directory"
+  },
+  "operational_profile": {
+    "description": "UGC-recognized multi-disciplinary private university campus at Plot No. 16-18, Knowledge Park II offering undergraduate and postgraduate degrees across Engineering (B.Tech), Management (MBA/BBA), Law, and Humanities; featured in NIRF Management 101-125 band.",
+    "industry": "Higher Education (Multidisciplinary Private University)",
+    "scale": "Large (Multi-school university campus with ~270-300 PG management seats plus B.Tech, BBA, and Law cohorts)",
+    "technology_maturity": "High (Uses CampX digital admissions, Salesforce-backed student service portals, enterprise ERP, and Moodle-based MStar LSP learning environment)",
+    "notes": "Operating as a full private university (separate from older IILM institutes) creates high multi-program administrative complexity spanning Engineering labs, Moot Courts, Management case simulations, and residential facilities."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 19,
+    "imp": 15,
+    "acc": 14,
+    "ev": 6,
+    "loc": 5,
+    "total": 77,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (vc.gn@iilm.edu; registrar.gn@iilm.edu) + Phone (+91-8065905220)",
+  "hypotheses": [
+    {
+      "id": "HYP-015-1",
+      "problem": "Synchronization friction across CampX admissions, Salesforce student service cloud, fee portal, and Moodle (MStar LSP)",
+      "process": "University ERP/CRM Integration",
+      "evidence": "Operating as a full private university (separate from older IILM institutes) creates high multi-program administrative complexity spanning Engineering labs, Moot Courts, Management case simulations, and residential facilities.",
+      "url": "https://iilm.edu/greater-noida/",
+      "confidence": "Low-Medium",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: synchronization friction across campx admissions, salesforce student service cloud, fee portal, and moodle (mstar lsp)",
+      "question": "During your day-to-day operations at IILM University (Greater Noida), how does your team currently handle synchronization friction across campx admissions, salesforce student service cloud, fee portal, and moodle (mstar lsp)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-015-2",
+      "problem": "Cross-school interdisciplinary elective scheduling, credit transfer (NEP/ABC compliance), and faculty workload balancing",
+      "process": "Academic Scheduling & Credit Tracking",
+      "evidence": "Operating as a full private university (separate from older IILM institutes) creates high multi-program administrative complexity spanning Engineering labs, Moot Courts, Management case simulations, and residential facilities.",
+      "url": "https://iilm.edu/greater-noida/",
+      "confidence": "Low-Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: cross-school interdisciplinary elective scheduling, credit transfer (nep/abc compliance), and faculty workload balancing",
+      "question": "During your day-to-day operations at IILM University (Greater Noida), how does your team currently handle cross-school interdisciplinary elective scheduling, credit transfer (nep/abc compliance), and faculty workload balancing?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-015-3",
+      "problem": "Engineering lab asset/consumables tracking and internship compliance across diverse schools (Tech, Law, Management)",
+      "process": "Lab & Campus Operations",
+      "evidence": "Operating as a full private university (separate from older IILM institutes) creates high multi-program administrative complexity spanning Engineering labs, Moot Courts, Management case simulations, and residential facilities.",
+      "url": "https://iilm.edu/greater-noida/",
+      "confidence": "Low-Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: engineering lab asset/consumables tracking and internship compliance across diverse schools (tech, law, management)",
+      "question": "During your day-to-day operations at IILM University (Greater Noida), how does your team currently handle engineering lab asset/consumables tracking and internship compliance across diverse schools (tech, law, management)?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://iilm.edu/greater-noida/"
+  ]
+}

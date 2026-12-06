@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-076",
+  "business_name": "The Packaging Solutions",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Udyog Kendra, 358 C, I, Ecotech III, Greater Noida, UP 201318",
+    "official_website": "https://www.thepacksolutions.com",
+    "official_email": "kapil@thepackagingsolutions.com",
+    "official_phone": "+91-9873294760",
+    "decision_maker_name": "Kapil Kumar",
+    "decision_maker_designation": "Founder / Director",
+    "decision_maker_email": "kapil@thepackagingsolutions.com",
+    "contact_source": "Official website (thepacksolutions.com), IndiaMART",
+    "contact_verification": "Verified via official website thepacksolutions.com and IndiaMART profile"
+  },
+  "operational_profile": {
+    "description": "Custom packaging manufacturer and designer at 358C, Udyog Kendra-1, Ecotech-III, Greater Noida. Manufactures 3-ply, 5-ply, and 7-ply printed corrugated boxes, rigid kappa board boxes, mono cartons, honeycomb packaging boxes, paper pallets, BOPP tapes, stretch/shrink films, strap rolls, and angle boards for e-commerce, FMCG, and corporate retail clients.",
+    "industry": "Printing, Packaging & Stationery (Corrugated, Rigid & Sustainable Packaging)",
+    "scale": "Small-Medium",
+    "technology_maturity": "Medium",
+    "notes": "Positions around bespoke structural unboxing design and sustainable packaging (honeycomb, paper pallets, kappa board). Note website domain (thepacksolutions.com) differs from email domain (thepackagingsolutions.com), both publicly listed."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 12,
+    "loc": 5,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (kapil@thepackagingsolutions.com) + Phone (+91-9873294760)",
+  "hypotheses": [
+    {
+      "id": "HYP-076-1",
+      "problem": "Customer artwork, dieline proof approval, and structural spec intake bottlenecks across custom rigid/mono-carton jobs",
+      "process": "Artwork/Dieline Intake & Proofing Portal",
+      "evidence": "Positions around bespoke structural unboxing design and sustainable packaging (honeycomb, paper pallets, kappa board). Note website domain (thepacksolutions.com) differs from email domain (thepackagingsolutions.com), both publicly listed.",
+      "url": "https://www.thepacksolutions.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: customer artwork, dieline proof approval, and structural spec intake bottlenecks across custom rigid/mono-carton jobs",
+      "question": "During your day-to-day operations at The Packaging Solutions, how does your team currently handle customer artwork, dieline proof approval, and structural spec intake bottlenecks across custom rigid/mono-carton jobs?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-076-2",
+      "problem": "Instant multi-parameter quoting friction (ply count, flute, GSM, kappa board thickness, print colors, MOQ tiers)",
+      "process": "Automated Spec Estimation & Quoting",
+      "evidence": "Positions around bespoke structural unboxing design and sustainable packaging (honeycomb, paper pallets, kappa board). Note website domain (thepacksolutions.com) differs from email domain (thepackagingsolutions.com), both publicly listed.",
+      "url": "https://www.thepacksolutions.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: instant multi-parameter quoting friction (ply count, flute, gsm, kappa board thickness, print colors, moq tiers)",
+      "question": "During your day-to-day operations at The Packaging Solutions, how does your team currently handle instant multi-parameter quoting friction (ply count, flute, gsm, kappa board thickness, print colors, moq tiers)?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-076-3",
+      "problem": "Production queue visibility between in-house converted boxes and outsourced/ancillary consumables (tapes, stretch films)",
+      "process": "Order Queue & Fulfillment Tracking",
+      "evidence": "Positions around bespoke structural unboxing design and sustainable packaging (honeycomb, paper pallets, kappa board). Note website domain (thepacksolutions.com) differs from email domain (thepackagingsolutions.com), both publicly listed.",
+      "url": "https://www.thepacksolutions.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: production queue visibility between in-house converted boxes and outsourced/ancillary consumables (tapes, stretch films)",
+      "question": "During your day-to-day operations at The Packaging Solutions, how does your team currently handle production queue visibility between in-house converted boxes and outsourced/ancillary consumables (tapes, stretch films)?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.thepacksolutions.com",
+    "https://www.indiamart.com"
+  ]
+}

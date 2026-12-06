@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-071",
+  "business_name": "Reliable Packaging (Unit 2)",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot 39-40, Ecotech-1 Extension-1, Greater Noida, UP",
+    "official_website": "https://reliablepackaging.com",
+    "official_email": "info@relpackaging.com",
+    "official_phone": "+91 89296 47575, +91 93100 17603",
+    "decision_maker_name": "Nikhil Sipani",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (reliablepackaging.com), TradeIndia, PaperMart",
+    "contact_verification": "Verified via official company website and B2B trade directories (legal entity: Reliable Packaging Industries Limited; Devender listed as marketing contact on TradeIndia)"
+  },
+  "operational_profile": {
+    "description": "Corrugated box and industrial packaging manufacturer (established 1989) operating Unit 2 at Plot 39-40, Kasna, Ecotech-1 Extension-1, Greater Noida. Operates a 2500 mm deckle automatic corrugation plant (~3,500 tons/month capacity), ~100,000 sq ft JIT warehousing, two backward-integrated paper mills, an in-house R&D testing lab, and a dedicated 32-ft dispatch fleet serving 1,500+ clients including Samsung, Britannia, and ITC.",
+    "industry": "Printing, Packaging & Stationery (Corrugated Box Manufacturing)",
+    "scale": "Medium-Large",
+    "technology_maturity": "Medium-High",
+    "notes": "High-volume B2B corrugated converter with backward-integrated paper mills and JIT warehousing. Serves enterprise MNC supply chains (electronics, FMCG, beverages) with strict compression, burst, and moisture-resistance specifications."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 19,
+    "imp": 17,
+    "acc": 13,
+    "ev": 12,
+    "loc": 5,
+    "total": 88,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@relpackaging.com) + Phone (+91 89296 47575)",
+  "hypotheses": [
+    {
+      "id": "HYP-071-1",
+      "problem": "Deckle-width trim loss optimization and multi-ply board reel allocation across 1,500+ custom client box dimensions and rush JIT schedules",
+      "process": "Production Scheduling & Trim Optimization",
+      "evidence": "High-volume B2B corrugated converter with backward-integrated paper mills and JIT warehousing. Serves enterprise MNC supply chains (electronics, FMCG, beverages) with strict compression, burst, and moisture-resistance specifications.",
+      "url": "https://reliablepackaging.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: deckle-width trim loss optimization and multi-ply board reel allocation across 1,500+ custom client box dimensions and rush jit schedules",
+      "question": "During your day-to-day operations at Reliable Packaging (Unit 2), how does your team currently handle deckle-width trim loss optimization and multi-ply board reel allocation across 1,500+ custom client box dimensions and rush jit schedules?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-071-2",
+      "problem": "Real-time WIP and dispatch synchronization between Unit 2 corrugation lines, 100,000 sq ft JIT warehouse stock, and 32-ft fleet deliveries",
+      "process": "Warehouse & JIT Dispatch Telemetry",
+      "evidence": "High-volume B2B corrugated converter with backward-integrated paper mills and JIT warehousing. Serves enterprise MNC supply chains (electronics, FMCG, beverages) with strict compression, burst, and moisture-resistance specifications.",
+      "url": "https://reliablepackaging.com",
+      "confidence": "High",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: real-time wip and dispatch synchronization between unit 2 corrugation lines, 100,000 sq ft jit warehouse stock, and 32-ft fleet deliveries",
+      "question": "During your day-to-day operations at Reliable Packaging (Unit 2), how does your team currently handle real-time wip and dispatch synchronization between unit 2 corrugation lines, 100,000 sq ft jit warehouse stock, and 32-ft fleet deliveries?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-071-3",
+      "problem": "Automated R&D/QC lab test certificate generation (ECT/BCT/burst/moisture) linked to production batch IDs for MNC vendor audits",
+      "process": "Quality Lab & Batch Traceability Automation",
+      "evidence": "High-volume B2B corrugated converter with backward-integrated paper mills and JIT warehousing. Serves enterprise MNC supply chains (electronics, FMCG, beverages) with strict compression, burst, and moisture-resistance specifications.",
+      "url": "https://reliablepackaging.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: automated r&d/qc lab test certificate generation (ect/bct/burst/moisture) linked to production batch ids for mnc vendor audits",
+      "question": "During your day-to-day operations at Reliable Packaging (Unit 2), how does your team currently handle automated r&d/qc lab test certificate generation (ect/bct/burst/moisture) linked to production batch ids for mnc vendor audits?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://reliablepackaging.com",
+    "https://www.tradeindia.com",
+    "https://papermart.in",
+    "https://www.indiamart.com"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-031",
+  "business_name": "EzStays (Knowledge Park 2 & 3)",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park 2 & Knowledge Park 3, Greater Noida, UP",
+    "official_website": "https://ezstays.in",
+    "official_email": "info@ezstays.in; hr@ezstays.in",
+    "official_phone": "+91 9000 699 900",
+    "decision_maker_name": "Kumar Gaurav (Co-Founder & Operational Head); Vaibhav Khanna & Abhishek Kumar (Co-Founders)",
+    "decision_maker_designation": "Co-Founders",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (ezstays.in), Tracxn, Inc42, ZaubaCorp",
+    "contact_verification": "Verified on official website & startup/MCA records"
+  },
+  "operational_profile": {
+    "description": "EzStays (EzStays Living Private Limited / Next2 Door Living Limited, founded 2019) is a proptech-enabled managed student housing network with HQ in Sector 18 Noida and multiple separate boys & girls properties across Knowledge Park II, Knowledge Park III, and Tugalpur (including Einstein House, Neerja Residency, Kalam Cottage II, Mandela Mansion, Picasso Haven, and Aaradhya House). Offers single/double/triple rooms, meals, laundry, biometric/RFID entry, EzConnect events, and EzWellness counseling.",
+    "industry": "Hostels & PG Operators / Proptech Managed Student Housing",
+    "scale": "Medium-Large (Multi-property managed co-living brand across Knowledge Park II, III & Tugalpur)",
+    "technology_maturity": "High (Official web platform, mobile resident app portal, integrated internal ERP, biometric/RFID access control, CCTV)",
+    "notes": "Already operates internal ERP and app infrastructure; however, multi-property expansion across KP-II/KP-III and add-on student wellness/community programs create integration and unit-level operations complexity."
+  },
+  "scoring_100pt": {
+    "eng": 21,
+    "comp": 18,
+    "imp": 16,
+    "acc": 13,
+    "ev": 6,
+    "loc": 5,
+    "total": 79,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (info@ezstays.in) + Phone (+91 9000 699 900)",
+  "hypotheses": [
+    {
+      "id": "HYP-031-1",
+      "problem": "Automating sub-meter utility reconciliation, pro-rata move-in/move-out settlements, and deposit refunds across multiple KP-II/III residences",
+      "process": "Property Ops & Vendor SLA Analytics",
+      "evidence": "Already operates internal ERP and app infrastructure; however, multi-property expansion across KP-II/KP-III and add-on student wellness/community programs create integration and unit-level operations complexity.",
+      "url": "https://ezstays.in",
+      "confidence": "Medium",
+      "category": "IoT / Embedded Systems",
+      "intervention": "Practical iot / embedded systems workflow addressing: automating sub-meter utility reconciliation, pro-rata move-in/move-out settlements, and deposit refunds across multiple kp-ii/iii residences",
+      "question": "During your day-to-day operations at EzStays (Knowledge Park 2 & 3), how does your team currently handle automating sub-meter utility reconciliation, pro-rata move-in/move-out settlements, and deposit refunds across multiple kp-ii/iii residences?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-031-2",
+      "problem": "Vendor & central kitchen SLA tracking for food quality, housekeeping, and laundry across decentralized buildings",
+      "process": "Automated Utility & Deposit Settlement",
+      "evidence": "Already operates internal ERP and app infrastructure; however, multi-property expansion across KP-II/KP-III and add-on student wellness/community programs create integration and unit-level operations complexity.",
+      "url": "https://ezstays.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: vendor & central kitchen sla tracking for food quality, housekeeping, and laundry across decentralized buildings",
+      "question": "During your day-to-day operations at EzStays (Knowledge Park 2 & 3), how does your team currently handle vendor & central kitchen sla tracking for food quality, housekeeping, and laundry across decentralized buildings?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-031-3",
+      "problem": "Optimizing seasonal admission occupancy forecasting and dynamic bed pricing across academic intakes",
+      "process": "Occupancy & Revenue Optimization",
+      "evidence": "Already operates internal ERP and app infrastructure; however, multi-property expansion across KP-II/KP-III and add-on student wellness/community programs create integration and unit-level operations complexity.",
+      "url": "https://ezstays.in",
+      "confidence": "Medium",
+      "category": "AI / Machine Learning",
+      "intervention": "Practical ai / machine learning workflow addressing: optimizing seasonal admission occupancy forecasting and dynamic bed pricing across academic intakes",
+      "question": "During your day-to-day operations at EzStays (Knowledge Park 2 & 3), how does your team currently handle optimizing seasonal admission occupancy forecasting and dynamic bed pricing across academic intakes?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://ezstays.in",
+    "https://inc42.com",
+    "https://tracxn.com",
+    "https://www.zaubacorp.com"
+  ]
+}

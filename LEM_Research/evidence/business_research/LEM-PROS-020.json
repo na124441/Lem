@@ -1,0 +1,84 @@
+{
+  "business_id": "LEM-PROS-020",
+  "business_name": "Fusion By Stellar",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "RELATED_UNIT",
+    "parent": "LEM-PROS-008",
+    "note": "Poolside restaurant inside The Stellar Gymkhana (LEM-PROS-008)"
+  },
+  "verified_facts": {
+    "address": "Near Tugalpur Village, bordering Knowledge Park I/II, Greater Noida, UP",
+    "official_website": "https://stellarfusion.in/",
+    "official_email": "fusion@infostellar.com",
+    "official_phone": "+91-120-4647500; +91-9599816624",
+    "decision_maker_name": "Atul Sethi; Sheetal Goel; Ravi Mohan Sethi",
+    "decision_maker_designation": "Director - The Stellar Gymkhana (Atul Sethi); Vice President (Sheetal Goel); Chairman - Stellar Group (Ravi Mohan Sethi)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official websites (stellarfusion.in, stellargym.co.in)",
+    "contact_verification": "Verified via official stellarfusion.in and stellargym.co.in; note shared-entity relationship with LEM-PROS-008 (The Stellar Gymkhana)"
+  },
+  "operational_profile": {
+    "description": "Multi-cuisine fine-dining restaurant (Indian, Mughlai, Tandoori, Chinese, Continental) offering dine-in, takeaway, party catering, and online delivery via Swiggy/Zomato, located poolside inside The Stellar Gymkhana club.",
+    "industry": "Food & Beverage / Hospitality Restaurant",
+    "scale": "Small-Medium (Flagship restaurant outlet operating inside 12-acre, 70+ room Stellar Gymkhana property)",
+    "technology_maturity": "Medium (Standalone brand website stellarfusion.in, Swiggy and Zomato delivery integrations, and club hospitality POS)",
+    "notes": "SHARED-ENTITY & LOCATION FLAG: Located at R-1, Knowledge Park II inside The Stellar Gymkhana (LEM-PROS-008), not an independent standalone building near Tugalpur border as noted in the raw CSV."
+  },
+  "scoring_100pt": {
+    "eng": 16,
+    "comp": 17,
+    "imp": 13,
+    "acc": 9,
+    "ev": 11,
+    "loc": 5,
+    "total": 71,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Coordinate with Parent Entity (LEM-PROS-008)",
+  "hypotheses": [
+    {
+      "id": "HYP-020-1",
+      "problem": "Split billing and kitchen-ticket (KOT) reconciliation between club-member dining tabs, room service, walk-in guests, and Swiggy/Zomato aggregator orders",
+      "process": "POS & Aggregator Reconciliation",
+      "evidence": "SHARED-ENTITY & LOCATION FLAG: Located at R-1, Knowledge Park II inside The Stellar Gymkhana (LEM-PROS-008), not an independent standalone building near Tugalpur border as noted in the raw CSV.",
+      "url": "https://stellarfusion.in/",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: split billing and kitchen-ticket (kot) reconciliation between club-member dining tabs, room service, walk-in guests, and swiggy/zomato aggregator orders",
+      "question": "During your day-to-day operations at Fusion By Stellar, how does your team currently handle split billing and kitchen-ticket (kot) reconciliation between club-member dining tabs, room service, walk-in guests, and swiggy/zomato aggregator orders?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-020-2",
+      "problem": "Catering and banquet menu costing/inventory forecasting tied to seasonal Stellar Gymkhana events and pool-side dining",
+      "process": "Club/Hospitality Billing Integration",
+      "evidence": "SHARED-ENTITY & LOCATION FLAG: Located at R-1, Knowledge Park II inside The Stellar Gymkhana (LEM-PROS-008), not an independent standalone building near Tugalpur border as noted in the raw CSV.",
+      "url": "https://stellarfusion.in/",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: catering and banquet menu costing/inventory forecasting tied to seasonal stellar gymkhana events and pool-side dining",
+      "question": "During your day-to-day operations at Fusion By Stellar, how does your team currently handle catering and banquet menu costing/inventory forecasting tied to seasonal stellar gymkhana events and pool-side dining?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    },
+    {
+      "id": "HYP-020-3",
+      "problem": "Zomato/Swiggy commission margin tracking vs direct delivery/takeaway ordering via stellarfusion.in",
+      "process": "F&B Inventory & Costing",
+      "evidence": "SHARED-ENTITY & LOCATION FLAG: Located at R-1, Knowledge Park II inside The Stellar Gymkhana (LEM-PROS-008), not an independent standalone building near Tugalpur border as noted in the raw CSV.",
+      "url": "https://stellarfusion.in/",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: zomato/swiggy commission margin tracking vs direct delivery/takeaway ordering via stellarfusion.in",
+      "question": "During your day-to-day operations at Fusion By Stellar, how does your team currently handle zomato/swiggy commission margin tracking vs direct delivery/takeaway ordering via stellarfusion.in?",
+      "feasibility": "Medium-High — validate scope during BTNA"
+    }
+  ],
+  "source_urls": [
+    "https://stellarfusion.in/",
+    "https://stellargym.co.in",
+    "https://stellargroup.in"
+  ]
+}

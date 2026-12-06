@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-036",
+  "business_name": "United Institute of Management (UIM)",
+  "batch": "Batch 3",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Knowledge Park III, Greater Noida, UP 201306",
+    "official_website": "https://www.united.ac.in",
+    "official_email": "infogn@united.ac.in",
+    "official_phone": "1800 103 3171",
+    "decision_maker_name": "Dr. (Prof.) Mona Gulati Puri (CEO, Greater Noida / Prayagraj); Dr. Jagdish Gulati (President, UGI); Mr. G. G. Gulati (Chairman)",
+    "decision_maker_designation": "CEO / President / Chairman (United Group of Institutions)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (united.ac.in) & Greater Noida student portal (student.unitedgn.in)",
+    "contact_verification": "Verified on united.ac.in and student.unitedgn.in; unit-level UIM Greater Noida Principal/Director name not currently listed"
+  },
+  "operational_profile": {
+    "description": "Management institute at 50, Knowledge Park III, Greater Noida, part of the United Group of Institutions (UGI), offering MBA, BBA, and undergraduate professional programs with case-study pedagogy, student clubs, and placement/PD cells.",
+    "industry": "Educational Institutions / Management College",
+    "scale": "Medium-Large (Focused management intake within the larger multi-campus United Group)",
+    "technology_maturity": "Medium (Uses third-party iCampus ERP at student.unitedgn.in by Digital Dreams Systems for attendance, fees, results, and academic records)",
+    "notes": "Relies on a vendor-supplied ERP (iCampus / Digital Dreams Systems) rather than custom in-house platforms, creating opportunity for workflow extensions around placements and alumni/club management."
+  },
+  "scoring_100pt": {
+    "eng": 18,
+    "comp": 18,
+    "imp": 15,
+    "acc": 13,
+    "ev": 11,
+    "loc": 5,
+    "total": 80,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (infogn@united.ac.in) + Phone (1800 103 3171)",
+  "hypotheses": [
+    {
+      "id": "HYP-036-1",
+      "problem": "Tracking MBA/BBA summer internship reports, live corporate projects, and club activity credits outside basic iCampus ERP attendance/fee modules",
+      "process": "Internship & Live Project Tracking",
+      "evidence": "Relies on a vendor-supplied ERP (iCampus / Digital Dreams Systems) rather than custom in-house platforms, creating opportunity for workflow extensions around placements and alumni/club management.",
+      "url": "https://www.united.ac.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: tracking mba/bba summer internship reports, live corporate projects, and club activity credits outside basic icampus erp attendance/fee modules",
+      "question": "During your day-to-day operations at United Institute of Management (UIM), how does your team currently handle tracking mba/bba summer internship reports, live corporate projects, and club activity credits outside basic icampus erp attendance/fee modules?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-036-2",
+      "problem": "Automating mock-interview, aptitude readiness, and recruiter feedback loops for the Professional Development (PD) cell",
+      "process": "Placement Readiness & PD Cell SaaS",
+      "evidence": "Relies on a vendor-supplied ERP (iCampus / Digital Dreams Systems) rather than custom in-house platforms, creating opportunity for workflow extensions around placements and alumni/club management.",
+      "url": "https://www.united.ac.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: automating mock-interview, aptitude readiness, and recruiter feedback loops for the professional development (pd) cell",
+      "question": "During your day-to-day operations at United Institute of Management (UIM), how does your team currently handle automating mock-interview, aptitude readiness, and recruiter feedback loops for the professional development (pd) cell?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-036-3",
+      "problem": "Centralizing alumni mentorship matching and campus event approvals",
+      "process": "Campus Club & Alumni Engagement Portal",
+      "evidence": "Relies on a vendor-supplied ERP (iCampus / Digital Dreams Systems) rather than custom in-house platforms, creating opportunity for workflow extensions around placements and alumni/club management.",
+      "url": "https://www.united.ac.in",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: centralizing alumni mentorship matching and campus event approvals",
+      "question": "During your day-to-day operations at United Institute of Management (UIM), how does your team currently handle centralizing alumni mentorship matching and campus event approvals?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.united.ac.in",
+    "https://student.unitedgn.in/"
+  ]
+}

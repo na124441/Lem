@@ -1,0 +1,81 @@
+{
+  "business_id": "LEM-PROS-025",
+  "business_name": "Surya Hospital (Vedansh Medicare)",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 47, Knowledge Park III, Greater Noida, UP 201308",
+    "official_website": "https://vedanshsuperspecialityhospital.com",
+    "official_email": "vedanshgr@gmail.com",
+    "official_phone": "+91-9650494019; +91-7035670356",
+    "decision_maker_name": "Niraj Kumar Singh; Uma Singh; Rakesh Kumar Thakur",
+    "decision_maker_designation": "Directors (Vedansh Medicare Private Limited)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "CGHS hospital directory (cghshospitals.com), MCA/ZaubaCorp corporate registry (CIN U85100UP2021PTC152769), and I.T.S. campus disclosures",
+    "contact_verification": "Verified Vedansh Medicare Pvt. Ltd. (active, incorporated Sept 25, 2021, registered office Eldeco Arcadia Sector-PI) operates Surya Hospital at Plot No. 47, Knowledge Park III (CGHS & NABH accredited), co-located/associated with ITS Surya Hospital"
+  },
+  "operational_profile": {
+    "description": "100-bedded CGHS-empanelled and NABH-accredited multi-specialty hospital operating as a unit of Vedansh Medicare Pvt. Ltd. at Plot No. 47, Knowledge Park III, offering Cardiology, Neurology, Urology, General Medicine, General Surgery, Ob-Gyn, Pediatrics/NICU, Orthopedics, ENT, Ophthalmology, and 24x7 Emergency Care.",
+    "industry": "Healthcare (100-Bed Multi-Specialty Hospital)",
+    "scale": "Medium (100-bedded multi-specialty hospital with ICU/NICU, private rooms, general wards, labor rooms, and OTs)",
+    "technology_maturity": "Low-Medium (Relies on corporate Gmail vedanshgr@gmail.com, third-party aggregator/CGHS listings, and group domain vedanshsuperspecialityhospital.com; lacks dedicated online patient booking or report portal)",
+    "notes": "SHARED-CAMPUS / CO-LOCATED ENTITY FLAG: Operates on Plot No. 47, Knowledge Park III inside/alongside the I.T.S. Dental College campus (LEM-PROS-024), where it is also branded/referenced as 'ITS Surya Hospital' providing clinical medical exposure and community care in partnership with Vedansh Medicare Pvt. Ltd."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 17,
+    "imp": 16,
+    "acc": 13,
+    "ev": 15,
+    "loc": 5,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (vedanshgr@gmail.com) + Phone (+91-9650494019)",
+  "hypotheses": [
+    {
+      "id": "HYP-025-1",
+      "problem": "CGHS / government-panel referral verification, pre-authorization paperwork, and reimbursement claim reconciliation delays",
+      "process": "CGHS & Insurance Claims Automation",
+      "evidence": "SHARED-CAMPUS / CO-LOCATED ENTITY FLAG: Operates on Plot No. 47, Knowledge Park III inside/alongside the I.T.S. Dental College campus (LEM-PROS-024), where it is also branded/referenced as 'ITS Surya Hospital' providing clinical medical exposure and community care in partnership with Vedansh Medicare Pvt. Ltd.",
+      "url": "https://www.cghshospitals.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: cghs / government-panel referral verification, pre-authorization paperwork, and reimbursement claim reconciliation delays",
+      "question": "During your day-to-day operations at Surya Hospital (Vedansh Medicare), how does your team currently handle cghs / government-panel referral verification, pre-authorization paperwork, and reimbursement claim reconciliation delays?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-025-2",
+      "problem": "Manual patient intake, OPD-to-IPD admission handoffs, and diagnostic report sharing without a dedicated hospital patient portal",
+      "process": "Hospital Management & Patient Portal",
+      "evidence": "SHARED-CAMPUS / CO-LOCATED ENTITY FLAG: Operates on Plot No. 47, Knowledge Park III inside/alongside the I.T.S. Dental College campus (LEM-PROS-024), where it is also branded/referenced as 'ITS Surya Hospital' providing clinical medical exposure and community care in partnership with Vedansh Medicare Pvt. Ltd.",
+      "url": "https://www.cghshospitals.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual patient intake, opd-to-ipd admission handoffs, and diagnostic report sharing without a dedicated hospital patient portal",
+      "question": "During your day-to-day operations at Surya Hospital (Vedansh Medicare), how does your team currently handle manual patient intake, opd-to-ipd admission handoffs, and diagnostic report sharing without a dedicated hospital patient portal?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-025-3",
+      "problem": "Bed occupancy, OT scheduling, and cross-campus referral coordination between I.T.S. Dental/Maxillofacial cases and Surya Hospital's 100-bed medical unit",
+      "process": "Bed/OT Scheduling",
+      "evidence": "SHARED-CAMPUS / CO-LOCATED ENTITY FLAG: Operates on Plot No. 47, Knowledge Park III inside/alongside the I.T.S. Dental College campus (LEM-PROS-024), where it is also branded/referenced as 'ITS Surya Hospital' providing clinical medical exposure and community care in partnership with Vedansh Medicare Pvt. Ltd.",
+      "url": "https://www.cghshospitals.com",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: bed occupancy, ot scheduling, and cross-campus referral coordination between i.t.s. dental/maxillofacial cases and surya hospital's 100-bed medical unit",
+      "question": "During your day-to-day operations at Surya Hospital (Vedansh Medicare), how does your team currently handle bed occupancy, ot scheduling, and cross-campus referral coordination between i.t.s. dental/maxillofacial cases and surya hospital's 100-bed medical unit?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.cghshospitals.com",
+    "https://www.zaubacorp.com",
+    "https://vedanshsuperspecialityhospital.com",
+    "https://www.itsdentalhospitals.com"
+  ]
+}

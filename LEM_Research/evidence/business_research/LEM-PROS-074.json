@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-074",
+  "business_name": "Greno Packaging Industries",
+  "batch": "Batch 6",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 161, Ecotech-II, Udyog Vihar, Greater Noida, UP 201306",
+    "official_website": "Not Found",
+    "official_email": "Not Found",
+    "official_phone": "+91-7949225794",
+    "decision_maker_name": "Reena Bhandari",
+    "decision_maker_designation": "Owner / CEO",
+    "decision_maker_email": "Not Found",
+    "contact_source": "IndiaMART, TradeIndia, Magicpin",
+    "contact_verification": "Verified via IndiaMART and TradeIndia supplier profiles (owner listed as Reena Bhandari / Reena Bhati; phone is IndiaMART listed business helpline; no standalone website or public email found)"
+  },
+  "operational_profile": {
+    "description": "Manufacturer, wholesaler, and supplier of industrial and transit packaging materials (established ~2020) at Plot No. 161, Ecotech-II, Udyog Vihar Extension, Greater Noida. Product range includes wooden pallets (2-way/4-way pinewood, plywood, fumigated, safeda wood), pinewood boxes and heavy-duty crates, air bubble rolls, LLDPE stretch film rolls, PVC rolls/strips, and BOPP packaging tapes.",
+    "industry": "Printing, Packaging & Stationery (Industrial & Wooden Transit Packaging)",
+    "scale": "Small-Medium",
+    "technology_maturity": "Low",
+    "notes": "Relies entirely on B2B marketplace profiles (IndiaMART, TradeIndia) with no independent website or corporate email domain. High-variety mix of made-to-order wooden crating/pallets and stockable consumables (stretch film, bubble rolls, BOPP tapes)."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 11,
+    "ev": 14,
+    "loc": 5,
+    "total": 86,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Phone / In-Person Visit (+91-7949225794) to request official email & BTNA",
+  "hypotheses": [
+    {
+      "id": "HYP-074-1",
+      "problem": "Manual lead capture and fragmented WhatsApp/IndiaMART/TradeIndia quote follow-up without an owned web catalog or CRM",
+      "process": "Lead & Quote Automation (CRM)",
+      "evidence": "Relies entirely on B2B marketplace profiles (IndiaMART, TradeIndia) with no independent website or corporate email domain. High-variety mix of made-to-order wooden crating/pallets and stockable consumables (stretch film, bubble rolls, BOPP tapes).",
+      "url": "https://www.indiamart.com",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: manual lead capture and fragmented whatsapp/indiamart/tradeindia quote follow-up without an owned web catalog or crm",
+      "question": "During your day-to-day operations at Greno Packaging Industries, how does your team currently handle manual lead capture and fragmented whatsapp/indiamart/tradeindia quote follow-up without an owned web catalog or crm?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-074-2",
+      "problem": "Custom wooden pallet/crate dimension estimation (timber board-feet, fumigation compliance, load rating) and margin calculation",
+      "process": "Custom Spec Estimator & BOM Costing",
+      "evidence": "Relies entirely on B2B marketplace profiles (IndiaMART, TradeIndia) with no independent website or corporate email domain. High-variety mix of made-to-order wooden crating/pallets and stockable consumables (stretch film, bubble rolls, BOPP tapes).",
+      "url": "https://www.indiamart.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: custom wooden pallet/crate dimension estimation (timber board-feet, fumigation compliance, load rating) and margin calculation",
+      "question": "During your day-to-day operations at Greno Packaging Industries, how does your team currently handle custom wooden pallet/crate dimension estimation (timber board-feet, fumigation compliance, load rating) and margin calculation?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-074-3",
+      "problem": "Stock-level reconciliation between traded consumables (rolls/tapes) and custom carpentry production orders",
+      "process": "Order & Inventory Management",
+      "evidence": "Relies entirely on B2B marketplace profiles (IndiaMART, TradeIndia) with no independent website or corporate email domain. High-variety mix of made-to-order wooden crating/pallets and stockable consumables (stretch film, bubble rolls, BOPP tapes).",
+      "url": "https://www.indiamart.com",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: stock-level reconciliation between traded consumables (rolls/tapes) and custom carpentry production orders",
+      "question": "During your day-to-day operations at Greno Packaging Industries, how does your team currently handle stock-level reconciliation between traded consumables (rolls/tapes) and custom carpentry production orders?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.indiamart.com",
+    "https://www.tradeindia.com",
+    "https://magicpin.in"
+  ]
+}

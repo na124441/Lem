@@ -1,0 +1,78 @@
+{
+  "business_id": "LEM-PROS-096",
+  "business_name": "Anand Packaging Pvt. Ltd.",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "F-11, Sector-3, Noida, UP 201301",
+    "official_website": "Not Found",
+    "official_email": "rjain@anandpackaging.com",
+    "official_phone": "+91-9810072446, +91-8700596958",
+    "decision_maker_name": "Rakesh Jain",
+    "decision_maker_designation": "Director",
+    "decision_maker_email": "rjain@anandpackaging.com",
+    "contact_source": "scribd.com (UPCBMA regional packaging association directory)",
+    "contact_verification": "Partially verified via regional packaging association directory (UPCBMA); no active corporate website verified for the F-11 Sector 3 entity"
+  },
+  "operational_profile": {
+    "description": "Industrial and corrugated packaging unit listed at F-11, Sector 3, Noida under regional packaging association records (UPCBMA) managed by Rakesh Jain. Note: S. Anand Packaging Pvt. Ltd. (`sapackaging.co.in`, self-adhesive labels/shrink sleeves, Sector 88 Noida, directors Sudhir & Parshav Jain) appears in search results as a separate/expanded entity.",
+    "industry": "Industrial & Corrugated Packaging Manufacturing",
+    "scale": "Small-Medium",
+    "technology_maturity": "Low",
+    "notes": "Very limited digital footprint for the Sector 3 entity (`rjain@anandpackaging.com` from historical UPCBMA directory; active web presence unverified). High likelihood of manual spreadsheets/Tally workflows for job costing and dispatch."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 13,
+    "loc": 4,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (rjain@anandpackaging.com) + Phone (+91-9810072446, +91-8700596958)",
+  "hypotheses": [
+    {
+      "id": "HYP-096-1",
+      "problem": "Manual corrugated box dimension/ply/flute spec costing and paper-rate fluctuation margin tracking",
+      "process": "Quote & BOM Costing Engine",
+      "evidence": "Very limited digital footprint for the Sector 3 entity (`rjain@anandpackaging.com` from historical UPCBMA directory; active web presence unverified). High likelihood of manual spreadsheets/Tally workflows for job costing and dispatch.",
+      "url": "https://www.scribd.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: manual corrugated box dimension/ply/flute spec costing and paper-rate fluctuation margin tracking",
+      "question": "During your day-to-day operations at Anand Packaging Pvt. Ltd., how does your team currently handle manual corrugated box dimension/ply/flute spec costing and paper-rate fluctuation margin tracking?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-096-2",
+      "problem": "Absence of digital RFQ intake, order-status tracking, and dispatch/e-way bill reconciliation for B2B buyers",
+      "process": "Digital Order/RFQ Portal",
+      "evidence": "Very limited digital footprint for the Sector 3 entity (`rjain@anandpackaging.com` from historical UPCBMA directory; active web presence unverified). High likelihood of manual spreadsheets/Tally workflows for job costing and dispatch.",
+      "url": "https://www.scribd.com",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: absence of digital rfq intake, order-status tracking, and dispatch/e-way bill reconciliation for b2b buyers",
+      "question": "During your day-to-day operations at Anand Packaging Pvt. Ltd., how does your team currently handle absence of digital rfq intake, order-status tracking, and dispatch/e-way bill reconciliation for b2b buyers?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-096-3",
+      "problem": "Manual shop-floor job scheduling and raw kraft-paper stock visibility",
+      "process": "Inventory & Dispatch Tracking",
+      "evidence": "Very limited digital footprint for the Sector 3 entity (`rjain@anandpackaging.com` from historical UPCBMA directory; active web presence unverified). High likelihood of manual spreadsheets/Tally workflows for job costing and dispatch.",
+      "url": "https://www.scribd.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual shop-floor job scheduling and raw kraft-paper stock visibility",
+      "question": "During your day-to-day operations at Anand Packaging Pvt. Ltd., how does your team currently handle manual shop-floor job scheduling and raw kraft-paper stock visibility?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.scribd.com"
+  ]
+}

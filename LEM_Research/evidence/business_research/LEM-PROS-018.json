@@ -1,0 +1,79 @@
+{
+  "business_id": "LEM-PROS-018",
+  "business_name": "Kailash Hospital Greater Noida",
+  "batch": "Batch 2",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "Plot No. 23, Knowledge Park I, near Pari Chowk, Greater Noida, UP 201308",
+    "official_website": "https://www.kailashhealthcare.com",
+    "official_email": "kailash.gnoida@kailashhospital.com",
+    "official_phone": "0120-2322222; 0120-2327797; 0120-2327799; 0120-3533333; +91-9990222222",
+    "decision_maker_name": "Mr. Dinesh Sharma; Dr. Mahesh Sharma; Dr. Uma Sharma",
+    "decision_maker_designation": "Director (Mr. Dinesh Sharma, 0120-2327700); Founder Chairman (Dr. Mahesh Sharma); Chairperson (Dr. Uma Sharma)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "Official website (kailashhealthcare.com)",
+    "contact_verification": "Verified via official kailashhealthcare.com Greater Noida contact and leadership pages"
+  },
+  "operational_profile": {
+    "description": "Flagship multi-super specialty tertiary care hospital at Plot No. 23, Knowledge Park I (near Pari Chowk), Greater Noida (unit of Kailash Healthcare Limited, 2,200+ group beds). Equipped with ICUs, NICU, PICU, modular OTs, emergency/ambulance services, and NABL/NABH-aligned diagnostics.",
+    "industry": "Healthcare (Multi-Specialty Tertiary Hospital)",
+    "scale": "Large (Major regional tertiary hospital; part of 2,200+ bed Kailash Healthcare network)",
+    "technology_maturity": "High (Integrated HMS with UHID tracking, Kailash Healthcare mobile app on iOS/Android for doctor booking, online Kailash Path Labs diagnostic report portal, and fraud-prevention payment advisories)",
+    "notes": "Has dedicated Medical Superintendent office (0120-2327258) and Director office (0120-2327700). Publicly warns patients against third-party booking/payment links, indicating digital appointment fraud/leakage concerns."
+  },
+  "scoring_100pt": {
+    "eng": 20,
+    "comp": 19,
+    "imp": 16,
+    "acc": 13,
+    "ev": 6,
+    "loc": 5,
+    "total": 79,
+    "priority": "Medium priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Email (kailash.gnoida@kailashhospital.com) + Phone (0120-2322222)",
+  "hypotheses": [
+    {
+      "id": "HYP-018-1",
+      "problem": "OPD waiting-room congestion and doctor-delay rescheduling communication across high walk-in and app-booked patient volumes",
+      "process": "Hospital Queue & OPD Flow Optimization",
+      "evidence": "Has dedicated Medical Superintendent office (0120-2327258) and Director office (0120-2327700). Publicly warns patients against third-party booking/payment links, indicating digital appointment fraud/leakage concerns.",
+      "url": "https://www.kailashhealthcare.com",
+      "confidence": "Medium",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: opd waiting-room congestion and doctor-delay rescheduling communication across high walk-in and app-booked patient volumes",
+      "question": "During your day-to-day operations at Kailash Hospital Greater Noida, how does your team currently handle opd waiting-room congestion and doctor-delay rescheduling communication across high walk-in and app-booked patient volumes?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-018-2",
+      "problem": "Cross-department handoff friction between ER, diagnostics/Kailash Path Labs, TPA/insurance pre-authorization, and inpatient discharge",
+      "process": "TPA/Discharge Workflow Automation",
+      "evidence": "Has dedicated Medical Superintendent office (0120-2327258) and Director office (0120-2327700). Publicly warns patients against third-party booking/payment links, indicating digital appointment fraud/leakage concerns.",
+      "url": "https://www.kailashhealthcare.com",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: cross-department handoff friction between er, diagnostics/kailash path labs, tpa/insurance pre-authorization, and inpatient discharge",
+      "question": "During your day-to-day operations at Kailash Hospital Greater Noida, how does your team currently handle cross-department handoff friction between er, diagnostics/kailash path labs, tpa/insurance pre-authorization, and inpatient discharge?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-018-3",
+      "problem": "Third-party aggregator lead leakage and unauthorized payment link spoofing requiring verified patient communication channels",
+      "process": "Verified Patient Comms",
+      "evidence": "Has dedicated Medical Superintendent office (0120-2327258) and Director office (0120-2327700). Publicly warns patients against third-party booking/payment links, indicating digital appointment fraud/leakage concerns.",
+      "url": "https://www.kailashhealthcare.com",
+      "confidence": "Medium",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: third-party aggregator lead leakage and unauthorized payment link spoofing requiring verified patient communication channels",
+      "question": "During your day-to-day operations at Kailash Hospital Greater Noida, how does your team currently handle third-party aggregator lead leakage and unauthorized payment link spoofing requiring verified patient communication channels?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.kailashhealthcare.com",
+    "https://www.kailashpathlabs.com"
+  ]
+}

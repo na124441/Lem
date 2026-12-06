@@ -1,0 +1,80 @@
+{
+  "business_id": "LEM-PROS-086",
+  "business_name": "US Printographics",
+  "batch": "Batch 7",
+  "retrieved_date": "2026-12-06",
+  "special_flag": null,
+  "verified_facts": {
+    "address": "G-133, Sector 63, Noida, UP 201301",
+    "official_website": "https://www.usprintographics.co.in",
+    "official_email": "sachinpali@yahoo.com",
+    "official_phone": "+91-120-4257808, +91-9810421135",
+    "decision_maker_name": "Sachin Paliwal",
+    "decision_maker_designation": "Proprietor",
+    "decision_maker_email": "sachinpali@yahoo.com",
+    "contact_source": "usprintographics.co.in, paperindex.com",
+    "contact_verification": "Verified via official website (usprintographics.co.in) and PaperIndex directory"
+  },
+  "operational_profile": {
+    "description": "Established in 2005 in Sector 63, Noida, US Printographics is an ISO 22000 and HACCP certified proprietorship manufacturing food-grade paper and flexible packaging, including hot/cold paper cups (PE and biodegradable coatings), tissue napkins, grease-proof/baking papers, food wraps, paper trays, and POS/POP print collateral for QSRs, coffee chains, multiplexes, and MNCs.",
+    "industry": "Printing & Food-Grade Packaging Manufacturing",
+    "scale": "Small-Medium",
+    "technology_maturity": "Medium",
+    "notes": "Operates under strict food-contact hygiene and ink-migration compliance (ISO 22000 / HACCP) serving QSR and hospitality chains. Still relies on a basic static corporate site and a personal Yahoo email address (`sachinpali@yahoo.com`) for B2B order inquiries, indicating potential gaps in structured pre-press/artwork intake and batch traceability."
+  },
+  "scoring_100pt": {
+    "eng": 22,
+    "comp": 17,
+    "imp": 17,
+    "acc": 14,
+    "ev": 13,
+    "loc": 4,
+    "total": 87,
+    "priority": "High priority"
+  },
+  "outreach_status": "READY_FOR_APPROVAL",
+  "recommended_outreach_channel": "Direct Email (sachinpali@yahoo.com) + Phone (+91-120-4257808, +91-9810421135)",
+  "hypotheses": [
+    {
+      "id": "HYP-086-1",
+      "problem": "Manual artwork spec verification, die-line proofing, and MOQ/coating cost estimation across custom QSR SKUs",
+      "process": "Workflow Automation",
+      "evidence": "Operates under strict food-contact hygiene and ink-migration compliance (ISO 22000 / HACCP) serving QSR and hospitality chains. Still relies on a basic static corporate site and a personal Yahoo email address (`sachinpali@yahoo.com`) for B2B order inquiries, indicating potential gaps in structured pre-press/artwork intake and batch traceability.",
+      "url": "https://www.usprintographics.co.in",
+      "confidence": "High",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: manual artwork spec verification, die-line proofing, and moq/coating cost estimation across custom qsr skus",
+      "question": "During your day-to-day operations at US Printographics, how does your team currently handle manual artwork spec verification, die-line proofing, and moq/coating cost estimation across custom qsr skus?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-086-2",
+      "problem": "ISO 22000 / HACCP lot-level raw-material and food-grade ink traceability from paper reel to finished carton dispatch",
+      "process": "Quality & Compliance Traceability",
+      "evidence": "Operates under strict food-contact hygiene and ink-migration compliance (ISO 22000 / HACCP) serving QSR and hospitality chains. Still relies on a basic static corporate site and a personal Yahoo email address (`sachinpali@yahoo.com`) for B2B order inquiries, indicating potential gaps in structured pre-press/artwork intake and batch traceability.",
+      "url": "https://www.usprintographics.co.in",
+      "confidence": "High",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: iso 22000 / haccp lot-level raw-material and food-grade ink traceability from paper reel to finished carton dispatch",
+      "question": "During your day-to-day operations at US Printographics, how does your team currently handle iso 22000 / haccp lot-level raw-material and food-grade ink traceability from paper reel to finished carton dispatch?",
+      "feasibility": "High — strong SME operational fit"
+    },
+    {
+      "id": "HYP-086-3",
+      "problem": "Production queue scheduling and dispatch SLA visibility for recurring multi-outlet hospitality & multiplex clients",
+      "process": "Customer Order Intake Portal",
+      "evidence": "Operates under strict food-contact hygiene and ink-migration compliance (ISO 22000 / HACCP) serving QSR and hospitality chains. Still relies on a basic static corporate site and a personal Yahoo email address (`sachinpali@yahoo.com`) for B2B order inquiries, indicating potential gaps in structured pre-press/artwork intake and batch traceability.",
+      "url": "https://www.usprintographics.co.in",
+      "confidence": "High",
+      "category": "Web and Mobile Applications",
+      "intervention": "Practical web and mobile applications workflow addressing: production queue scheduling and dispatch sla visibility for recurring multi-outlet hospitality & multiplex clients",
+      "question": "During your day-to-day operations at US Printographics, how does your team currently handle production queue scheduling and dispatch sla visibility for recurring multi-outlet hospitality & multiplex clients?",
+      "feasibility": "High — strong SME operational fit"
+    }
+  ],
+  "source_urls": [
+    "https://www.usprintographics.co.in",
+    "https://www.paperindex.com",
+    "https://www.justdial.com"
+  ]
+}

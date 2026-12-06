@@ -1,0 +1,84 @@
+{
+  "business_id": "LEM-PROS-070",
+  "business_name": "EPACK Prefab",
+  "batch": "Batch 5",
+  "retrieved_date": "2026-12-06",
+  "special_flag": {
+    "type": "ENTERPRISE_LOW_FIT",
+    "note": "EPACK Prefab listed ~INR 1,595 Cr enterprise; existing enterprise IT"
+  },
+  "verified_facts": {
+    "address": "B-13 & 14, Ecotech 1st Ext., Gautam Budh Nagar, Greater Noida, UP 201308",
+    "official_website": "https://www.epack.in",
+    "official_email": "enquiry@epack.in; inquiries@epack.in; prefabinvestors@epack.in; prefabcompliance@epack.in",
+    "official_phone": "+91-8130444466; +91-120-4441080",
+    "decision_maker_name": "Sanjay Singhania; Bajrang Bothra; Nikhil Bothra",
+    "decision_maker_designation": "Managing Director & CEO; Chairman; Whole Time Director (EPACK Prefab Technologies Limited)",
+    "decision_maker_email": "Not Found",
+    "contact_source": "epack.in; epackprefab.com; nseindia.com; bseindia.com",
+    "contact_verification": "Verified"
+  },
+  "operational_profile": {
+    "description": "EPACK Prefab Technologies Limited—major listed manufacturer of pre-engineered steel buildings (PEBs), prefabricated/modular structures, insulated sandwich panels, and EPS packaging. Operates plants in Greater Noida (B-13 & 14 Ecotech 1st Ext. and registered office 61-B Udyog Vihar), Ghiloth (Rajasthan), and Mambattu (Andhra Pradesh), with corporate office in Sector 136, Noida.",
+    "industry": "Manufacturing & Industrial Suppliers / Prefabricated Structures & PEB",
+    "scale": "Large (~2,600-3,500+ employees; FY25-26 revenue ~INR 1,540-1,595 Cr)",
+    "technology_maturity": "High",
+    "notes": "Operates dual domains (epack.in and epackprefab.com) as a rapidly scaling public company (~INR 450 Cr in FY22 to ~INR 1,595 Cr in FY26). Large enterprise IT stack likely exists, so remaining operational friction centers on multi-plant steel-fabrication scheduling, site erection logistics, and subcontractor coordination."
+  },
+  "scoring_100pt": {
+    "eng": 15,
+    "comp": 19,
+    "imp": 10,
+    "acc": 6,
+    "ev": 5,
+    "loc": 2,
+    "total": 57,
+    "priority": "Low priority"
+  },
+  "outreach_status": "ON_HOLD",
+  "recommended_outreach_channel": "Hold for Wave 2+ (Corporate/PSU Procurement Barrier)",
+  "hypotheses": [
+    {
+      "id": "HYP-070-1",
+      "problem": "Multi-plant capacity allocation and real-time synchronization between Greater Noida, Ghiloth, and Mambattu fabrication lines and on-site erection schedules.",
+      "process": "Multi-Plant Manufacturing & Site Erection Sync",
+      "evidence": "Operates dual domains (epack.in and epackprefab.com) as a rapidly scaling public company (~INR 450 Cr in FY22 to ~INR 1,595 Cr in FY26). Large enterprise IT stack likely exists, so remaining operational friction centers on multi-plant steel-fabrication scheduling, site erection logistics, and subcontractor coordination.",
+      "url": "https://www.epack.in",
+      "confidence": "Medium",
+      "category": "Systems Integration",
+      "intervention": "Practical systems integration workflow addressing: multi-plant capacity allocation and real-time synchronization between greater noida, ghiloth, and mambattu fabrication lines and on-site erection schedules.",
+      "question": "During your day-to-day operations at EPACK Prefab, how does your team currently handle multi-plant capacity allocation and real-time synchronization between greater noida, ghiloth, and mambattu fabrication lines and on-site erection schedules?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-070-2",
+      "problem": "Subcontractor progress verification, bill-of-quantities (BOQ) variance tracking, and field site snag-list closure across concurrent PEB projects.",
+      "process": "Field Subcontractor & BOQ Tracking",
+      "evidence": "Operates dual domains (epack.in and epackprefab.com) as a rapidly scaling public company (~INR 450 Cr in FY22 to ~INR 1,595 Cr in FY26). Large enterprise IT stack likely exists, so remaining operational friction centers on multi-plant steel-fabrication scheduling, site erection logistics, and subcontractor coordination.",
+      "url": "https://www.epack.in",
+      "confidence": "Medium",
+      "category": "Software Engineering",
+      "intervention": "Practical software engineering workflow addressing: subcontractor progress verification, bill-of-quantities (boq) variance tracking, and field site snag-list closure across concurrent peb projects.",
+      "question": "During your day-to-day operations at EPACK Prefab, how does your team currently handle subcontractor progress verification, bill-of-quantities (boq) variance tracking, and field site snag-list closure across concurrent peb projects?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    },
+    {
+      "id": "HYP-070-3",
+      "problem": "Steel coil/raw-material price fluctuation and project-margin forecasting across long-cycle turnkey contracts.",
+      "process": "Project Margin Analytics",
+      "evidence": "Operates dual domains (epack.in and epackprefab.com) as a rapidly scaling public company (~INR 450 Cr in FY22 to ~INR 1,595 Cr in FY26). Large enterprise IT stack likely exists, so remaining operational friction centers on multi-plant steel-fabrication scheduling, site erection logistics, and subcontractor coordination.",
+      "url": "https://www.epack.in",
+      "confidence": "Medium",
+      "category": "Data Engineering",
+      "intervention": "Practical data engineering workflow addressing: steel coil/raw-material price fluctuation and project-margin forecasting across long-cycle turnkey contracts.",
+      "question": "During your day-to-day operations at EPACK Prefab, how does your team currently handle steel coil/raw-material price fluctuation and project-margin forecasting across long-cycle turnkey contracts?",
+      "feasibility": "Low-Medium — subject to governance/autonomy"
+    }
+  ],
+  "source_urls": [
+    "https://www.epack.in",
+    "https://epackprefab.com",
+    "https://www.nseindia.com",
+    "https://www.bseindia.com"
+  ]
+}
